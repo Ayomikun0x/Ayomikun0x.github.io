@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Samuel Ajayi — customer support, community management, faceless video and small tools. Lagos-based, remote/hybrid.">
+<link rel="icon" href="data:,">
+<title>Samuel Ajayi — Support, Community, Video, Builds</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#edf2ef; --panel:#f7faf8; --ink:#12211d; --muted:#4d6159;
+  --line:#c3d2cb; --accent:#d94f1e; --teal:#0b7563; --teal-soft:#d7eae3;
+  --marker:#ffb000; --shadow:0 18px 44px rgba(18,33,29,.13);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0b1412;--panel:#111e1a;--ink:#e9f2ed;--muted:#a7bcb2;--line:#2a3d36;
+  --accent:#ff7a45;--teal:#3ec9a7;--teal-soft:#17332b;--shadow:0 18px 44px rgba(0,0,0,.4)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Libre Franklin",system-ui,sans-serif;line-height:1.55;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:56px 56px;background-position:center top}
+body::before{content:"";position:fixed;inset:0;background:var(--bg);opacity:.86;pointer-events:none;z-index:-1}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.mono{font-family:"IBM Plex Mono",monospace}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.brand{font-weight:900;letter-spacing:-.02em;text-decoration:none;font-size:1.05rem;display:flex;align-items:center;gap:10px;min-height:40px}
+.brand i{width:36px;height:36px;flex:none;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;
+  font-style:normal;font-family:"IBM Plex Mono",monospace;font-size:.68rem;position:relative}
+.brand i::after{content:"";width:7px;height:7px;background:var(--accent);border-radius:50%;position:absolute;top:-3px;right:-3px}
+nav{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:600;font-size:.92rem;padding:10px 12px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+nav a:hover{background:var(--teal-soft)}
+.avail{display:inline-flex;align-items:center;gap:8px;font-family:"IBM Plex Mono",monospace;font-size:.74rem;
+  border:1px solid var(--line);border-radius:999px;padding:8px 12px;background:var(--panel)}
+.avail b{width:9px;height:9px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px var(--teal-soft)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;padding:64px 0 52px;align-items:center}
+.coords{font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.08em;color:var(--teal);font-weight:600}
+h1{font-size:clamp(3rem,8.5vw,6.2rem);line-height:.94;letter-spacing:-.045em;margin:14px 0 10px;font-weight:900}
+h1 .surname{color:transparent;-webkit-text-stroke:2px var(--ink)}
+.role-line{font-size:clamp(1.25rem,2.6vw,1.7rem);font-weight:700;letter-spacing:-.02em;line-height:1.25;max-width:34ch}
+.role-line em{font-style:normal;color:var(--accent)}
+.lede{color:var(--muted);font-size:1.06rem;max-width:56ch;margin:18px 0 26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:12px 20px;border-radius:999px;
+  font-weight:700;text-decoration:none;border:2px solid var(--ink);cursor:pointer;font:inherit;font-size:.98rem;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--ink);color:var(--bg)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.accent{background:var(--accent);border-color:var(--accent);color:#fff}
+.hero-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:24px;font-family:"IBM Plex Mono",monospace;font-size:.82rem}
+.hero-links a{padding:8px 2px;min-height:36px;display:inline-flex;align-items:center;text-underline-offset:4px}
+
+/* survey plot */
+.plot{background:var(--panel);border:1.5px solid var(--ink);border-radius:18px;box-shadow:var(--shadow);padding:18px;position:relative}
+.plot-head{display:flex;justify-content:space-between;gap:10px;font-family:"IBM Plex Mono",monospace;font-size:.72rem;color:var(--muted);margin-bottom:8px}
+.plot svg{width:100%;height:auto;display:block}
+.plot .pt{cursor:pointer}
+.plot .pt circle.core{fill:var(--panel);stroke:var(--ink);stroke-width:2}
+.plot .pt.active circle.core{fill:var(--accent);stroke:var(--accent)}
+.plot .pt text{font-family:"IBM Plex Mono",monospace;font-size:11px;fill:var(--ink);font-weight:600}
+.plot-readout{border-top:1px dashed var(--line);padding-top:12px;margin-top:6px;min-height:74px}
+.plot-readout strong{display:block;font-size:1.02rem}
+.plot-readout span{color:var(--muted);font-size:.94rem}
+.plot-hint{font-family:"IBM Plex Mono",monospace;font-size:.7rem;color:var(--muted)}
+
+/* proof strip */
+.proof{display:grid;grid-template-columns:repeat(4,1fr);border:1.5px solid var(--ink);border-radius:18px;overflow:hidden;background:var(--panel)}
+.proof div{padding:22px 20px;border-left:1px solid var(--line)}
+.proof div:first-child{border-left:0}
+.proof b{display:block;font-size:clamp(1.7rem,3.4vw,2.5rem);letter-spacing:-.04em;line-height:1}
+.proof b sup{color:var(--accent);font-size:.55em}
+.proof span{color:var(--muted);font-size:.9rem;display:block;margin-top:8px}
+
+/* sections */
+section{padding:64px 0 8px}
+.sec-head{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+.sec-head .no{font-family:"IBM Plex Mono",monospace;color:var(--accent);font-weight:600}
+h2{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-.035em;line-height:1.05;margin:0;font-weight:900}
+.sec-sub{color:var(--muted);max-width:62ch;margin:10px 0 26px}
+
+/* filters + work */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.filters button{min-height:42px;padding:9px 16px;border-radius:999px;border:1.5px solid var(--line);
+  background:var(--panel);color:var(--ink);font:inherit;font-weight:600;font-size:.92rem;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+.work{border-top:1.5px solid var(--ink)}
+.job{display:grid;grid-template-columns:52px 1fr auto;gap:18px;padding:24px 4px;border-bottom:1px solid var(--line);align-items:start}
+.job[hidden]{display:none}
+.job .idx{font-family:"IBM Plex Mono",monospace;color:var(--muted);padding-top:5px;white-space:nowrap;font-size:.85rem}
+.job h3{margin:0;font-size:1.32rem;letter-spacing:-.02em}
+.job .meta{font-family:"IBM Plex Mono",monospace;font-size:.78rem;color:var(--teal);font-weight:600;margin:3px 0 8px}
+.job p{margin:0;color:var(--muted);max-width:68ch}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.tags span{font-family:"IBM Plex Mono",monospace;font-size:.7rem;border:1px solid var(--line);
+  border-radius:999px;padding:4px 9px;background:var(--panel)}
+.job .go{white-space:nowrap;font-weight:700;text-decoration:none;border:1.5px solid var(--ink);
+  border-radius:999px;padding:10px 15px;min-height:42px;display:inline-flex;align-items:center;font-size:.9rem;background:var(--panel)}
+.job .go:hover{background:var(--marker);color:#12211d}
+.edu{margin-top:18px;background:var(--teal-soft);border-radius:14px;padding:18px 20px;display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.edu strong{letter-spacing:-.01em}
+.edu span{color:var(--muted)}
+
+/* video */
+.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.vid{background:#0d1714;border-radius:16px;overflow:hidden;border:1.5px solid var(--ink);color:#e9f2ed}
+.vid .screen{aspect-ratio:16/9;display:grid;place-items:center;position:relative;
+  background:radial-gradient(circle at 78% 18%,rgba(255,176,0,.35),transparent 42%),
+             radial-gradient(circle at 15% 90%,rgba(62,201,167,.4),transparent 48%),#10201b}
+.vid .screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.play{width:64px;height:64px;border-radius:50%;border:2px solid #e9f2ed;background:rgba(13,23,20,.55);
+  color:#fff;cursor:pointer;display:grid;place-items:center;font-size:1.3rem}
+.play:hover{background:var(--accent);border-color:var(--accent)}
+.vid .cap{padding:14px 16px 16px}
+.vid .cap b{display:block}
+.vid .cap span{color:#a7bcb2;font-size:.88rem}
+.vid .cap a{color:#ffb000;font-weight:700;text-decoration:none;display:inline-flex;min-height:36px;align-items:center}
+
+/* honest */
+.honest{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.honest article{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+.honest h3{margin:0 0 14px;font-size:1.2rem;letter-spacing:-.02em}
+.honest ul{margin:0;padding:0;list-style:none}
+.honest li{padding:9px 0 9px 28px;position:relative;border-top:1px dashed var(--line);color:var(--muted)}
+.honest li:first-child{border-top:0}
+.honest li::before{content:"✓";position:absolute;left:2px;color:var(--teal);font-weight:900}
+.honest .limits li::before{content:"—";color:var(--accent)}
+.honest li b{color:var(--ink)}
+
+/* rates + form */
+.rates{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:16px}
+.rate{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
+.rate.featured{border:2px solid var(--accent)}
+.rate .price{font-size:2.1rem;font-weight:900;letter-spacing:-.04em;line-height:1}
+.rate .what{font-weight:700;margin-top:6px}
+.rate p{color:var(--muted);font-size:.9rem;margin:6px 0 0}
+.sample{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;background:var(--ink);color:var(--bg);
+  border-radius:20px;padding:32px;margin-top:8px}
+.sample h3{font-size:1.7rem;letter-spacing:-.03em;margin:0 0 10px;line-height:1.15}
+.sample p{opacity:.82;margin:0 0 16px}
+.sample .steps{font-family:"IBM Plex Mono",monospace;font-size:.82rem;line-height:2}
+form{display:grid;gap:12px}
+label{font-weight:600;font-size:.9rem;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:12px 14px;border-radius:12px;border:1.5px solid transparent;
+  background:var(--panel);color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:96px;resize:vertical}
+.form-actions{display:flex;gap:10px;flex-wrap:wrap}
+.form-note{font-size:.85rem;opacity:.75;margin:0}
+#copyMsg{font-family:"IBM Plex Mono",monospace;font-size:.8rem;min-height:1.2em}
+
+/* footer */
+footer{margin-top:72px;border-top:1.5px solid var(--ink);padding:40px 0 56px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-end}
+.foot .big{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:900;letter-spacing:-.035em;line-height:1.08;max-width:16ch}
+.foot-links{display:grid;gap:4px;font-family:"IBM Plex Mono",monospace;font-size:.88rem}
+.foot-links a,.foot-links button{color:inherit;background:none;border:0;font:inherit;text-align:left;cursor:pointer;
+  padding:8px 2px;min-height:38px;text-underline-offset:4px;text-decoration:underline}
+.fine{color:var(--muted);font-size:.84rem;margin-top:28px;font-family:"IBM Plex Mono",monospace}
+
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;padding-top:42px;gap:30px}
+  .proof{grid-template-columns:1fr 1fr}
+  .proof div{border-top:1px solid var(--line)}
+  .proof div:nth-child(-n+2){border-top:0}
+  .proof div:nth-child(3){border-left:0}
+  .vids{grid-template-columns:1fr}
+  .honest,.sample{grid-template-columns:1fr}
+  .rates{grid-template-columns:1fr 1fr}
+  .job{grid-template-columns:38px 1fr}
+  .job .go{grid-column:2;justify-self:start}
+  nav{order:3;width:100%;margin-left:0}
+  .avail{margin-left:auto}
+}
+@media (max-width:480px){
+  .rates{grid-template-columns:1fr}
+  .sample{padding:24px 20px}
+  .proof div{padding:18px 14px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><i>SA</i> Samuel Ajayi</a>
+    <nav aria-label="Sections">
+      <a href="#proof">Proof</a><a href="#work">Work</a><a href="#watch">Watch</a>
+      <a href="#rates">Rates</a><a href="#contact">Contact</a>
+    </nav>
+    <span class="avail"><b></b> AVAILABLE · REMOTE / HYBRID</span>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div>
+      <p class="coords">LAGOS, NIGERIA · 6.5244° N, 3.3792° E · WORKING REMOTE</p>
+      <h1>Samuel<br><span class="surname">Ajayi</span></h1>
+      <p class="role-line">I keep <em>users, communities and channels</em> moving.</p>
+      <p class="lede">Two years of customer-facing and community work — 2,549 support cases resolved at a
+        fintech, communities run day to day, and a faceless video channel produced end to end.
+        Surveying graduate, so records are structured, follow-through is tracked, and nothing is left
+        half-measured.</p>
+      <div class="cta">
+        <a class="btn primary" href="#proof">See the proof ↓</a>
+        <a class="btn accent" href="#sample">Request a free sample</a>
+      </div>
+      <div class="hero-links">
+        <a href="https://www.linkedin.com/in/ajayitomiwa" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/Ayomikun0x" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://www.youtube.com/@AIPaysOff" target="_blank" rel="noopener">AI Pays Off ↗</a>
+        <a href="mailto:ajayisamueltomiwa@yahoo.com">ajayisamueltomiwa@yahoo.com</a>
+      </div>
+    </div>
+
+    <div class="plot" aria-label="Interactive plot of four areas of work">
+      <div class="plot-head"><span>PLOT 01 — AREAS OF WORK</span><span>SCALE 1 : PROOF</span></div>
+      <svg viewBox="0 0 420 300" role="group" aria-label="Tap a point to read about that area">
+        <defs><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse">
+          <path d="M28 0H0V28" fill="none" stroke="var(--line)" stroke-width="1"/></pattern></defs>
+        <rect width="420" height="300" fill="url(#g)"/>
+        <path d="M-10 250 C90 190 120 280 220 215 S360 120 430 150" fill="none" stroke="var(--teal)" stroke-width="1.6" stroke-dasharray="5 5"/>
+        <path d="M-10 90 C110 140 210 40 320 95 S400 60 430 70" fill="none" stroke="var(--teal)" stroke-width="1.2" opacity=".55"/>
+        <polygon points="80,205 150,80 300,60 345,190 215,245" fill="color-mix(in srgb,var(--teal) 10%,transparent)"
+                 stroke="var(--ink)" stroke-width="1.8"/>
+        <g class="pt active" data-pt="0" tabindex="0" role="button" aria-label="Support and operations">
+          <circle cx="80" cy="205" r="17" fill="transparent"/><circle class="core" cx="80" cy="205" r="8"/>
+          <text x="52" y="232">SUPPORT</text></g>
+        <g class="pt" data-pt="1" tabindex="0" role="button" aria-label="Community and social">
+          <circle cx="150" cy="80" r="17" fill="transparent"/><circle class="core" cx="150" cy="80" r="8"/>
+          <text x="118" y="62">COMMUNITY</text></g>
+        <g class="pt" data-pt="2" tabindex="0" role="button" aria-label="Video and design">
+          <circle cx="300" cy="60" r="17" fill="transparent"/><circle class="core" cx="300" cy="60" r="8"/>
+          <text x="278" y="42">VIDEO</text></g>
+        <g class="pt" data-pt="3" tabindex="0" role="button" aria-label="Builds and data">
+          <circle cx="345" cy="190" r="17" fill="transparent"/><circle class="core" cx="345" cy="190" r="8"/>
+          <text x="326" y="218">BUILDS</text></g>
+        <text x="14" y="24" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--muted)">N ↑</text>
+      </svg>
+      <div class="plot-readout" id="readout" aria-live="polite">
+        <strong>Support &amp; operations</strong>
+        <span>2,549 user account issues resolved at IXS Swap — full details collected, every case
+          recorded and followed through to resolution.</span>
+      </div>
+      <p class="plot-hint">TAP A SURVEY POINT ↑</p>
+    </div>
+  </div>
+
+  <!-- PROOF -->
+  <div class="proof" id="proof">
+    <div><b>2,549</b><span>user account issues resolved at IXS Swap</span></div>
+    <div><b>2 yrs</b><span>continuous community &amp; customer-facing work</span></div>
+    <div><b>8<sup> dishes</sup></b><span>Chef Padi recipe assistant, English &amp; Pidgin</span></div>
+    <div><b>2,010</b><span>Solana pools pooled &amp; analysed in a survivorship backtest</span></div>
+  </div>
+
+  <!-- WORK -->
+  <section id="work">
+    <div class="sec-head"><span class="no">01</span><h2>The work, on record</h2></div>
+    <p class="sec-sub">Roles held, channels run and things built — filter by what you're hiring for.
+      Dates and numbers are as they stand; gaps are stated plainly further down.</p>
+
+    <div class="filters" role="group" aria-label="Filter work">
+      <button data-filter="all" aria-pressed="true">Everything</button>
+      <button data-filter="support" aria-pressed="false">Support &amp; Ops</button>
+      <button data-filter="community" aria-pressed="false">Community &amp; Social</button>
+      <button data-filter="video" aria-pressed="false">Video &amp; Design</button>
+      <button data-filter="build" aria-pressed="false">Builds &amp; Data</button>
+    </div>
+
+    <div class="work" id="workList">
+      <article class="job" data-cat="support">
+        <span class="idx">A.01</span>
+        <div>
+          <h3>IXS Swap — Technical &amp; Dev Assistant</h3>
+          <p class="meta">FINTECH · AUG 2023 – MAR 2024</p>
+          <p>Resolved <b>2,549 user account issues</b> over email, chat and messages: collecting full
+            details from each user, keeping a structured record of every case, handling sensitive
+            account information with care, and following each one through to resolution.</p>
+          <div class="tags"><span>customer support</span><span>case records</span><span>account issues</span><span>follow-through</span></div>
+        </div>
+      </article>
+
+      <article class="job" data-cat="community">
+        <span class="idx">A.02</span>
+        <div>
+          <h3>Trippy Trunkz — Community Manager</h3>
+          <p class="meta">FEB 2025 – FEB 2026</p>
+          <p>Ran the community day to day for a year: member questions answered, conversations kept
+            moving, issues spotted early and escalated with the details already gathered.</p>
+          <div class="tags"><span>community management</span><span>moderation</span><span>member support</span></div>
+        </div>
+      </article>
+
+      <article class="job" data-cat="community video">
+        <span class="idx">A.03</span>
+        <div>
+          <h3>Manekine Ko Labs — Social Media Manager</h3>
+          <p class="meta">DEC 2023 – DEC 2024</p>
+          <p>A year of planning, creating and publishing social content — graphics, captions and
+            scheduling handled behind the scenes, consistently, week after week.</p>
+          <div class="tags"><span>social media</span><span>content planning</span><span>graphics</span><span>scheduling</span></div>
+        </div>
+      </article>
+
+      <article class="job" data-cat="video">
+        <span class="idx">A.04</span>
+        <div>
+          <h3>AI Pays Off — faceless YouTube channel</h3>
+          <p class="meta">OWN CHANNEL · 2026 — PRESENT</p>
+          <p>Scripted, voiced, edited, captioned and thumbnailed end to end in CapCut and Canva.
+            Real in-tool demos on screen, honest verdicts, no fake earnings claims. Long-form videos
+            plus Shorts, published on a schedule.</p>
+          <div class="tags"><span>CapCut</span><span>captions</span><span>thumbnails</span><span>Shorts</span><span>faceless</span></div>
+        </div>
+        <a class="go" href="#watch">Watch ↓</a>
+      </article>
+
+      <article class="job" data-cat="build">
+        <span class="idx">A.05</span>
+        <div>
+          <h3>Chef Padi — Nigerian recipe assistant</h3>
+          <p class="meta">OPEN SOURCE · GITHUB</p>
+          <p>Eight dishes — jollof rice, egusi, efo riro, pepper soup and more — with step-by-step
+            guidance in English and Pidgin. Structured recipe data, tested end to end.</p>
+          <div class="tags"><span>English / Pidgin</span><span>structured data</span><span>tested</span></div>
+        </div>
+        <a class="go" href="https://github.com/Ayomikun0x/chef-padi" target="_blank" rel="noopener">Repo ↗</a>
+      </article>
+
+      <article class="job" data-cat="build">
+        <span class="idx">A.06</span>
+        <div>
+          <h3>Solana survivorship backtester</h3>
+          <p class="meta">DATA ANALYSIS · GITHUB</p>
+          <p>Pooled <b>2,010 token pools</b> and measured how long they actually survive — about 13%
+            were still alive at 48 hours, median lifetime around a minute. Reported with the cohort
+            caveats attached, not a single headline number.</p>
+          <div class="tags"><span>data analysis</span><span>backtesting</span><span>honest reporting</span></div>
+        </div>
+        <a class="go" href="https://github.com/Ayomikun0x/solana-survivorship" target="_blank" rel="noopener">Repo ↗</a>
+      </article>
+
+      <article class="job" data-cat="build support">
+        <span class="idx">A.07</span>
+        <div>
+          <h3>The Relay — hackathon build</h3>
+          <p class="meta">SUBMITTED · DEVPOST</p>
+          <p>A working product built and submitted under deadline, with a 99-second demo video
+            recorded and edited to show exactly what it does.</p>
+          <div class="tags"><span>rapid build</span><span>demo video</span><span>deadline delivery</span></div>
+        </div>
+        <a class="go" href="https://devpost.com/software/the-relay" target="_blank" rel="noopener">Devpost ↗</a>
+      </article>
+    </div>
+
+    <div class="edu">
+      <div><strong>B.Tech Surveying &amp; Geo-Informatics</strong> <span>— FUTMINNA, 2025 · NYSC completed</span></div>
+      <span class="mono" style="font-size:.8rem">GIS · CAD · MEASUREMENT · RECORDS</span>
+    </div>
+  </section>
+
+  <!-- WATCH -->
+  <section id="watch">
+    <div class="sec-head"><span class="no">02</span><h2>Watch the video work</h2></div>
+    <p class="sec-sub">The latest uploads from AI Pays Off, my own faceless channel — the same
+      workflow I'd run for a client: script, voice, real in-tool demo on screen, captions.
+      Tap play to load each video.</p>
+    <div class="vids">
+      <article class="vid">
+        <div class="screen" data-yt="yZUtm8hVdG4">
+          <button class="play" aria-label="Play Canva Free Replaces Canva Pro">▶</button>
+        </div>
+        <div class="cap"><b>Canva Free Replaces Canva Pro ($18/mo)</b><span>Short · screen-recorded demo · 14 Dec 2026</span><br>
+          <a href="https://youtube.com/shorts/yZUtm8hVdG4" target="_blank" rel="noopener">Open on YouTube ↗</a></div>
+      </article>
+      <article class="vid">
+        <div class="screen" data-yt="_UYDsn6-ezw">
+          <button class="play" aria-label="Play CapCut Replaces Premiere">▶</button>
+        </div>
+        <div class="cap"><b>CapCut Replaces Premiere ($34.49/mo) — Free</b><span>Short · screen-recorded demo · 14 Dec 2026</span><br>
+          <a href="https://youtube.com/shorts/_UYDsn6-ezw" target="_blank" rel="noopener">Open on YouTube ↗</a></div>
+      </article>
+      <article class="vid">
+        <div class="screen" data-yt="w9atV59GPec">
+          <button class="play" aria-label="Play DeepSeek Replaces ChatGPT Plus">▶</button>
+        </div>
+        <div class="cap"><b>DeepSeek Replaces ChatGPT Plus — For $0?</b><span>Short · screen-recorded demo · 14 Dec 2026</span><br>
+          <a href="https://youtube.com/shorts/w9atV59GPec" target="_blank" rel="noopener">Open on YouTube ↗</a></div>
+      </article>
+    </div>
+    <p class="mono" style="font-size:.85rem;margin:18px 0 0">LATEST LONG-FORM:
+      <a href="https://youtu.be/meL845iH2W4" target="_blank" rel="noopener"
+         style="text-underline-offset:4px">The $0 AI Toolkit: 9 Free Tools That Replace Paid Ones ↗</a>
+      · 13 DEC 2026</p>
+  </section>
+
+  <!-- HONEST -->
+  <section id="honest">
+    <div class="sec-head"><span class="no">03</span><h2>Straight about the fit</h2></div>
+    <p class="sec-sub">No inflated claims. Here's what you get, and where the edges are — so a
+      conversation starts from the truth.</p>
+    <div class="honest">
+      <article>
+        <h3>What you get</h3>
+        <ul>
+          <li><b>Structured follow-through</b> — every case, task or post recorded and chased to done</li>
+          <li><b>Fast pickup</b> — new tools and products learned quickly, without needing to be shown twice</li>
+          <li><b>End-to-end video</b> — script to thumbnail, behind the scenes, on schedule</li>
+          <li><b>Proficient in MS Office &amp; Google Workspace</b>, CapCut, Canva and Illustrator</li>
+          <li><b>Available now</b> — Lagos-based, remote or hybrid</li>
+        </ul>
+      </article>
+      <article class="limits">
+        <h3>Honest limits</h3>
+        <ul>
+          <li>Support history is <b>email, chat and messages</b> — open to phone work, not claiming past phone experience</li>
+          <li>Editing is <b>CapCut-based</b>, not Premiere Pro or After Effects</li>
+          <li>Video portfolio is <b>my own channel</b>, not client logos — judge the work itself</li>
+          <li>I create <b>behind the scenes</b>; I don't appear on camera as the face of a brand</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- RATES -->
+  <section id="rates">
+    <div class="sec-head"><span class="no">04</span><h2>Rates &amp; a free sample</h2></div>
+    <p class="sec-sub">For freelance video and design work. Start with the free sample — judge the
+      output before any money moves. Full-time and contract roles: let's talk.</p>
+    <div class="rates">
+      <div class="rate featured">
+        <div class="price">Free</div>
+        <div class="what">First sample</div>
+        <p>One thumbnail redesign or a short sample edit of your content, before you commit.</p>
+      </div>
+      <div class="rate">
+        <div class="price">$15</div>
+        <div class="what">Per Short</div>
+        <p>Vertical edit with captions and hook, ready to post.</p>
+      </div>
+      <div class="rate">
+        <div class="price">$50</div>
+        <div class="what">Per long-form video</div>
+        <p>Full edit: structure, captions, pacing and thumbnail.</p>
+      </div>
+      <div class="rate">
+        <div class="price">$10</div>
+        <div class="what">Per thumbnail</div>
+        <p>Designed to be read at phone size, with the before/after shown.</p>
+      </div>
+    </div>
+
+    <div class="sample" id="sample">
+      <div>
+        <h3>Request the free sample</h3>
+        <p>Send a link to your channel or a video you think underperformed. I'll return a redesigned
+          thumbnail or sample edit with a short note on what was off and what I changed.</p>
+        <p class="steps">1 · YOU SEND THE LINK<br>2 · I RETURN THE SAMPLE<br>3 · YOU DECIDE — NO OBLIGATION</p>
+      </div>
+      <form id="sampleForm">
+        <label>Your name
+          <input name="name" autocomplete="name" placeholder="e.g. Alex from TechDaily" required>
+        </label>
+        <label>What do you want sampled?
+          <select name="service">
+            <option>Free thumbnail redesign</option>
+            <option>Free Short sample edit</option>
+            <option>Paid Short ($15)</option>
+            <option>Paid long-form edit ($50)</option>
+            <option>Support / community role</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label>Channel or video link
+          <input name="link" type="url" placeholder="https://youtube.com/…" inputmode="url">
+        </label>
+        <label>Anything I should know?
+          <textarea name="details" placeholder="Audience, style you like, deadline…"></textarea>
+        </label>
+        <div class="form-actions">
+          <button class="btn accent" type="submit">Email Samuel →</button>
+          <button class="btn ghost" type="button" id="copyBtn" style="border-color:var(--bg);color:var(--bg)">Copy message</button>
+        </div>
+        <p class="form-note">Opens your email app with the message ready — nothing is sent until you press send.</p>
+        <p id="copyMsg" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <div class="foot">
+      <p class="big">One link, all the proof. Let's talk.</p>
+      <div class="foot-links">
+        <button id="copyEmail" type="button">Copy email — ajayisamueltomiwa@yahoo.com</button>
+        <a href="https://www.linkedin.com/in/ajayitomiwa" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/Ayomikun0x" target="_blank" rel="noopener">GitHub — Ayomikun0x ↗</a>
+        <a href="https://www.youtube.com/@AIPaysOff" target="_blank" rel="noopener">YouTube — AI Pays Off ↗</a>
+      </div>
+    </div>
+    <p class="fine">SAMUEL AJAYI · LAGOS, NIGERIA · REMOTE / HYBRID · SURVEYED &amp; MEASURED, NOT ESTIMATED</p>
+  </footer>
+</main>
+
+<script>
+// Survey-plot points
+var points=[
+ ["Support & operations","2,549 user account issues resolved at IXS Swap — full details collected, every case recorded and followed through to resolution."],
+ ["Community & social","A year running Trippy Trunkz's community and a year of social content at Manekine Ko Labs — consistent, behind the scenes."],
+ ["Video & design","AI Pays Off produced end to end: script, voice, screen demo, captions, thumbnail. CapCut, Canva, Illustrator."],
+ ["Builds & data","Chef Padi, a 2,010-pool survivorship backtest and The Relay — small tools built, tested and shipped in the open."]
+];
+var readout=document.getElementById('readout');
+function setPoint(i){
+  document.querySelectorAll('.plot .pt').forEach(function(p){
+    p.classList.toggle('active',+p.dataset.pt===i);
+  });
+  readout.innerHTML='<strong></strong><span></span>';
+  readout.querySelector('strong').textContent=points[i][0];
+  readout.querySelector('span').textContent=points[i][1];
+}
+document.querySelectorAll('.plot .pt').forEach(function(p){
+  p.addEventListener('click',function(){setPoint(+p.dataset.pt)});
+  p.addEventListener('keydown',function(e){
+    if(e.key==='Enter'||e.key===' '){e.preventDefault();setPoint(+p.dataset.pt)}
+  });
+});
+
+// Work filter
+document.querySelectorAll('.filters button').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    document.querySelectorAll('.filters button').forEach(function(b){
+      b.setAttribute('aria-pressed',b===btn?'true':'false');
+    });
+    var f=btn.dataset.filter;
+    document.querySelectorAll('#workList .job').forEach(function(job){
+      job.hidden=!(f==='all'||job.dataset.cat.split(' ').indexOf(f)>-1);
+    });
+  });
+});
+
+// Click-to-play video facades
+document.querySelectorAll('.vid .screen').forEach(function(screen){
+  screen.querySelector('.play').addEventListener('click',function(){
+    var id=screen.dataset.yt;
+    var frame=document.createElement('iframe');
+    frame.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+    frame.title='AI Pays Off video player';
+    frame.allow='accelerometer; autoplay; encrypted-media; picture-in-picture';
+    frame.allowFullscreen=true;
+    screen.innerHTML='';screen.appendChild(frame);
+  });
+});
+
+// Sample request -> mailto / copy
+var form=document.getElementById('sampleForm');
+function message(){
+  var d=new FormData(form);
+  var lines=['Hi Samuel,','',
+    'I\'d like: '+d.get('service')];
+  if(d.get('link'))lines.push('Link: '+d.get('link'));
+  if(d.get('details'))lines.push('','Details: '+d.get('details'));
+  lines.push('','Thanks,',d.get('name')||'');
+  return lines.join('\n');
+}
+form.addEventListener('submit',function(e){
+  e.preventDefault();
+  var d=new FormData(form);
+  var subject=encodeURIComponent(d.get('service')+' — from '+(d.get('name')||'your portfolio'));
+  var a=document.createElement('a');
+  a.href='mailto:ajayisamueltomiwa@yahoo.com?subject='+subject+'&body='+encodeURIComponent(message());
+  document.body.appendChild(a);a.click();a.remove();
+});
+function copyText(text,done){
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done,function(){fallback()});
+  }else fallback();
+  function fallback(){
+    var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);
+    ta.select();try{document.execCommand('copy')}catch(e){}ta.remove();done();
+  }
+}
+document.getElementById('copyBtn').addEventListener('click',function(){
+  copyText(message(),function(){
+    document.getElementById('copyMsg').textContent='MESSAGE COPIED — PASTE IT INTO ANY EMAIL OR DM.';
+  });
+});
+document.getElementById('copyEmail').addEventListener('click',function(){
+  var btn=this;
+  copyText('ajayisamueltomiwa@yahoo.com',function(){
+    btn.textContent='Copied — ajayisamueltomiwa@yahoo.com';
+    setTimeout(function(){btn.textContent='Copy email — ajayisamueltomiwa@yahoo.com'},2500);
+  });
+});
+</script>
+</body>
+</html>
