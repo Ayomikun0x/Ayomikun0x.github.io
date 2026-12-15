@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Samuel Ajayi — customer support, community management, faceless video and small tools. Lagos-based, remote/hybrid.">
+<meta name="description" content="Samuel Ajayi — customer support, community management, video editing and small tools. Lagos-based, remote/hybrid.">
 <link rel="icon" href="data:,">
 <title>Samuel Ajayi — Support, Community, Video, Builds</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -131,6 +131,11 @@ h2{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-.035em;line-height:1.05;ma
 .vid .cap span{color:#a7bcb2;font-size:.88rem}
 .vid .cap a{color:#ffb000;font-weight:700;text-decoration:none;display:inline-flex;min-height:36px;align-items:center}
 
+.showcase{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.showcase article{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.showcase img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.showcase .cap{padding:14px 16px 16px}.showcase b{display:block}.showcase span{color:var(--muted);font-size:.88rem}
+@media(max-width:760px){.showcase{grid-template-columns:1fr}}
 /* honest */
 .honest{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .honest article{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
@@ -215,9 +220,9 @@ footer{margin-top:72px;border-top:1.5px solid var(--ink);padding:40px 0 56px}
       <h1>Samuel<br><span class="surname">Ajayi</span></h1>
       <p class="role-line">I keep <em>users, communities and channels</em> moving.</p>
       <p class="lede">Two years of customer-facing and community work — 2,549 support cases resolved at a
-        fintech, communities run day to day, and a faceless video channel produced end to end.
-        Surveying graduate, so records are structured, follow-through is tracked, and nothing is left
-        half-measured.</p>
+        fintech, communities run day to day, video editing for Shorts, Reels, lessons and thumbnails,
+        and a faceless video channel produced end to end. Surveying graduate, so records are structured,
+        follow-through is tracked, and nothing is left half-measured.</p>
       <div class="cta">
         <a class="btn primary" href="#proof">See the proof ↓</a>
         <a class="btn accent" href="#sample">Request a free sample</a>
@@ -410,6 +415,17 @@ footer{margin-top:72px;border-top:1.5px solid var(--ink);padding:40px 0 56px}
       <a href="https://youtu.be/meL845iH2W4" target="_blank" rel="noopener"
          style="text-underline-offset:4px">The $0 AI Toolkit: 9 Free Tools That Replace Paid Ones ↗</a>
       · 13 DEC 2026</p>
+
+    <h3 style="margin:34px 0 6px">Editing work beyond my channel</h3>
+    <p class="sec-sub">Client-style tests and educational editing, done to brief and deadline.</p>
+    <div class="showcase">
+      <article><img src="assets/verdant-lesson12.svg" alt="Lesson 12 educational video edit"><div class="cap"><b>Educational lesson — Pollution &amp; Environmental Conservation</b><span>11:43 long-form · green-screen composite, timed infographics, corrected captions, practice questions with answer reveals · Dec 2026</span></div></article>
+      <article><img src="assets/reel-miss-your-ex.svg" alt="Comedy reel edit with word-by-word captions"><div class="cap"><b>Instagram comedy reels — test edits</b><span>Word-by-word captions, zooms, SFX/music, comedic timing and hooks matched to reference edits · Dec 2026</span></div></article>
+      <article><img src="assets/01-seven-ways.svg" alt="YouTube thumbnail design sample"><div class="cap"><b>Thumbnails — Canva / Illustrator / Photoshop</b><span>Designed to be read at phone size, with before/after redesigns · $10 per thumbnail</span></div></article>
+    </div>
+
+    <h3 style="margin:34px 0 6px">Tools &amp; skills we work in</h3>
+    <p class="sec-sub">Video: CapCut editing, hooks, captions, pacing, clipping, SFX/music, green-screen compositing and infographics. Design: Photoshop, Canva, Illustrator and CorelDRAW for thumbnails and graphics. Voice &amp; motion: ElevenLabs voiceover and Blender animation. Build &amp; test: Python, Node.js and APIs, automation, QA testing with test cases, bug reproduction and documentation. Operations: MS Office, Google Workspace, customer support, community management and structured case records.</p>
   </section>
 
   <!-- HONEST -->
@@ -433,7 +449,7 @@ footer{margin-top:72px;border-top:1.5px solid var(--ink);padding:40px 0 56px}
         <ul>
           <li>Support history is <b>email, chat and messages</b> — open to phone work, not claiming past phone experience</li>
           <li>Editing is <b>CapCut-based</b>, not Premiere Pro or After Effects</li>
-          <li>Video portfolio is <b>my own channel</b>, not client logos — judge the work itself</li>
+          <li>Video work includes <b>my own channel plus client-style test edits</b> — judge the work itself</li>
           <li>I create <b>behind the scenes</b>; I don't appear on camera as the face of a brand</li>
         </ul>
       </article>
@@ -525,7 +541,7 @@ footer{margin-top:72px;border-top:1.5px solid var(--ink);padding:40px 0 56px}
 var points=[
  ["Support & operations","2,549 user account issues resolved at IXS Swap — full details collected, every case recorded and followed through to resolution."],
  ["Community & social","A year running Trippy Trunkz's community and a year of social content at Manekine Ko Labs — consistent, behind the scenes."],
- ["Video & design","AI Pays Off produced end to end: script, voice, screen demo, captions, thumbnail. CapCut, Canva, Illustrator."],
+ ["Video editing & design","Shorts, Reels, an 11:43 educational lesson and thumbnails — hooks, captions, SFX, green-screen and infographics in CapCut, Canva, Illustrator and Photoshop."],
  ["Builds & data","Chef Padi, a 2,010-pool survivorship backtest and The Relay — small tools built, tested and shipped in the open."]
 ];
 var readout=document.getElementById('readout');
