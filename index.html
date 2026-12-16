@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Samuel Ajayi — customer support, community management, video editing and small tools. Lagos-based, remote/hybrid.">
+<meta name="description" content="Samuel Ajayi — customer support, community management, video editing, UI/UX concept case studies and small tools. Lagos-based, remote/hybrid.">
 <link rel="icon" href="data:,">
-<title>Samuel Ajayi — Support, Community, Video, Builds</title>
+<title>Samuel Ajayi — Support, Community, Video, UI/UX, Builds</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -136,6 +136,16 @@ h2{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-.035em;line-height:1.05;ma
 .showcase img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
 .showcase .cap{padding:14px 16px 16px}.showcase b{display:block}.showcase span{color:var(--muted);font-size:.88rem}
 @media(max-width:760px){.showcase{grid-template-columns:1fr}}
+.cases{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.case{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.case.featured{grid-column:1/-1}
+.case img{width:100%;aspect-ratio:1600/1120;object-fit:cover;display:block;background:#0f1f17}
+.case .cap{padding:16px 18px 18px}.case b{display:block;font-size:1.08rem;letter-spacing:-.01em}
+.case span{color:var(--muted);font-size:.92rem;display:block;margin-top:6px}
+.case .badge{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:600;
+  border:1px solid var(--teal);color:var(--teal);border-radius:999px;padding:3px 9px;margin-bottom:10px}
+.case a{color:var(--teal);font-weight:700;text-decoration:none;display:inline-flex;min-height:38px;align-items:center;margin-top:6px}
+@media(max-width:760px){.cases{grid-template-columns:1fr}}
 /* honest */
 .honest{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .honest article{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
@@ -204,7 +214,7 @@ footer{margin-top:72px;border-top:1.5px solid var(--ink);padding:40px 0 56px}
   <div class="wrap bar">
     <a class="brand" href="#top"><i>SA</i> Samuel Ajayi</a>
     <nav aria-label="Sections">
-      <a href="#proof">Proof</a><a href="#work">Work</a><a href="#watch">Watch</a>
+      <a href="#proof">Proof</a><a href="#work">Work</a><a href="#watch">Watch</a><a href="#design">UI/UX</a>
       <a href="#rates">Rates</a><a href="#contact">Contact</a>
     </nav>
     <span class="avail"><b></b> AVAILABLE · REMOTE / HYBRID</span>
@@ -220,7 +230,7 @@ footer{margin-top:72px;border-top:1.5px solid var(--ink);padding:40px 0 56px}
       <h1>Samuel<br><span class="surname">Ajayi</span></h1>
       <p class="role-line">I keep <em>users, communities and channels</em> moving.</p>
       <p class="lede">Two years of customer-facing and community work — 2,549 support cases resolved at a
-        fintech, communities run day to day, video editing for Shorts, Reels, lessons and thumbnails,
+        fintech, communities run day to day, video editing for Shorts, Reels, lessons and thumbnails, UI/UX concept case studies for my own products,
         and a faceless video channel produced end to end. Surveying graduate, so records are structured,
         follow-through is tracked, and nothing is left half-measured.</p>
       <div class="cta">
@@ -288,6 +298,7 @@ footer{margin-top:72px;border-top:1.5px solid var(--ink);padding:40px 0 56px}
       <button data-filter="community" aria-pressed="false">Community &amp; Social</button>
       <button data-filter="video" aria-pressed="false">Video &amp; Design</button>
       <button data-filter="build" aria-pressed="false">Builds &amp; Data</button>
+      <button data-filter="design" aria-pressed="false">UI/UX Design</button>
     </div>
 
     <div class="work" id="workList">
@@ -336,7 +347,7 @@ footer{margin-top:72px;border-top:1.5px solid var(--ink);padding:40px 0 56px}
         <a class="go" href="#watch">Watch ↓</a>
       </article>
 
-      <article class="job" data-cat="build">
+      <article class="job" data-cat="build design">
         <span class="idx">A.05</span>
         <div>
           <h3>Chef Padi — Nigerian recipe assistant</h3>
@@ -394,12 +405,63 @@ footer{margin-top:72px;border-top:1.5px solid var(--ink);padding:40px 0 56px}
     </div>
 
     <h3 style="margin:34px 0 6px">Tools &amp; skills we work in</h3>
-    <p class="sec-sub">Video: CapCut editing, hooks, captions, pacing, clipping, SFX/music, green-screen compositing and infographics. Design: Photoshop, Canva, Illustrator and CorelDRAW for thumbnails and graphics. Voice &amp; motion: ElevenLabs voiceover and Blender animation. Build &amp; test: Python, Node.js and APIs, automation, QA testing with test cases, bug reproduction and documentation. Operations: MS Office, Google Workspace, customer support, community management and structured case records.</p>
+    <p class="sec-sub">Video: CapCut editing, hooks, captions, pacing, clipping, SFX/music, green-screen compositing and infographics. Design: UI/UX flows, wireframes, prototypes and case studies, plus Photoshop, Canva, Illustrator and CorelDRAW for thumbnails and graphics. Voice &amp; motion: ElevenLabs voiceover and Blender animation. Build &amp; test: Python, Node.js and APIs, automation, QA testing with test cases, bug reproduction and documentation. Operations: MS Office, Google Workspace, customer support, community management and structured case records.</p>
+  </section>
+
+  <!-- DESIGN / UI-UX -->
+  <section id="design">
+    <div class="sec-head"><span class="no">03</span><h2>UI/UX case studies</h2></div>
+    <p class="sec-sub">Concept screens for my own GitHub products — labelled honestly as concept work,
+      not client work. Each board shows the problem, a three-screen flow, and the design decision
+      behind every screen. Tap a board to view it full size.</p>
+    <div class="cases">
+      <article class="case featured">
+        <a href="assets/uiux-chef-padi.svg" target="_blank" rel="noopener"><img src="assets/uiux-chef-padi.svg" alt="Chef Padi UI/UX case study board: language first, ingredient check, one step at a time" loading="lazy"></a>
+        <div class="cap"><span class="badge">CONCEPT SCREENS · OWN PRODUCT</span>
+        <b>Chef Padi — WhatsApp recipe flow</b>
+        <span>Language first (English/Pidgin locked in one tap), ingredients checked before cooking,
+          one short step at a time with a voice note for busy hands. Designed for low-data phones
+          and first-time users.</span>
+        <a href="https://github.com/Ayomikun0x/chef-padi" target="_blank" rel="noopener">Repo ↗</a></div>
+      </article>
+      <article class="case">
+        <a href="assets/uiux-salary-or-gamble.svg" target="_blank" rel="noopener"><img src="assets/uiux-salary-or-gamble.svg" alt="Salary or Gamble UI/UX case study board" loading="lazy"></a>
+        <div class="cap"><span class="badge">CONCEPT SCREENS · OWN PRODUCT</span>
+        <b>Salary or Gamble? — token-salary stress test</b>
+        <span>Paste the offer, see median and worst month side by side — and a refusal screen when
+          denomination or vesting is missing, because a guessed verdict is worse than none.</span>
+        <a href="https://github.com/Ayomikun0x/salary-or-gamble" target="_blank" rel="noopener">Repo ↗</a></div>
+      </article>
+      <article class="case">
+        <a href="assets/uiux-surveyors-map.svg" target="_blank" rel="noopener"><img src="assets/uiux-surveyors-map.svg" alt="Surveyor's Map of Solana UI/UX case study board" loading="lazy"></a>
+        <div class="cap"><span class="badge">CONCEPT SCREENS · OWN PRODUCT</span>
+        <b>Surveyor's Map of Solana — read it like land</b>
+        <span>Tokens as parcels: area is market cap, elevation is turnover, missing data hatched
+          "unsurveyed" instead of guessed, with a dated daily change log.</span>
+        <a href="https://github.com/Ayomikun0x/surveyors-map-of-solana" target="_blank" rel="noopener">Repo ↗</a></div>
+      </article>
+      <article class="case">
+        <a href="assets/uiux-honest-backtester.svg" target="_blank" rel="noopener"><img src="assets/uiux-honest-backtester.svg" alt="Honest Backtester UI/UX case study board" loading="lazy"></a>
+        <div class="cap"><span class="badge">CONCEPT SCREENS · OWN PRODUCT</span>
+        <b>Honest Backtester — median before mean</b>
+        <span>Birth cohort frozen with dead pools kept in, results shown with and without
+          survivorship bias, and the cost mechanism explained on the result screen.</span>
+        <a href="https://github.com/Ayomikun0x/solana-survivorship" target="_blank" rel="noopener">Repo ↗</a></div>
+      </article>
+      <article class="case">
+        <a href="assets/uiux-the-relay.svg" target="_blank" rel="noopener"><img src="assets/uiux-the-relay.svg" alt="The Relay UI/UX case study board" loading="lazy"></a>
+        <div class="cap"><span class="badge">CONCEPT SCREENS · OWN PRODUCT</span>
+        <b>The Relay — show the agent's work</b>
+        <span>A living novel by strangers: guardrails while writing, then a visible agent trace —
+          moderation, continuity, stitching, publishing — instead of a black box.</span>
+        <a href="https://github.com/Ayomikun0x/the-relay" target="_blank" rel="noopener">Repo ↗</a></div>
+      </article>
+    </div>
   </section>
 
   <!-- HONEST -->
   <section id="honest">
-    <div class="sec-head"><span class="no">03</span><h2>Straight about the fit</h2></div>
+    <div class="sec-head"><span class="no">04</span><h2>Straight about the fit</h2></div>
     <p class="sec-sub">No inflated claims. Here's what you get, and where the edges are — so a
       conversation starts from the truth.</p>
     <div class="honest">
@@ -409,6 +471,7 @@ footer{margin-top:72px;border-top:1.5px solid var(--ink);padding:40px 0 56px}
           <li><b>Structured follow-through</b> — every case, task or post recorded and chased to done</li>
           <li><b>Fast pickup</b> — new tools and products learned quickly, without needing to be shown twice</li>
           <li><b>End-to-end video</b> — script to thumbnail, behind the scenes, on schedule</li>
+          <li><b>UI/UX concept work</b> — flows, wireframes, prototypes and case studies for my own products</li>
           <li><b>Proficient in MS Office &amp; Google Workspace</b>, CapCut, Canva and Illustrator</li>
           <li><b>Available now</b> — Lagos-based, remote or hybrid</li>
         </ul>
@@ -419,6 +482,7 @@ footer{margin-top:72px;border-top:1.5px solid var(--ink);padding:40px 0 56px}
           <li>Support history is <b>email, chat and messages</b> — open to phone work, not claiming past phone experience</li>
           <li>Editing workflow covers <b>CapCut, Premiere Pro and After Effects</b>, plus Canva / Photoshop thumbnails</li>
           <li>Video samples are <b>client-style test edits and a lesson edit</b> — judge the work itself</li>
+          <li>UI/UX boards are <b>concept screens for my own products</b>, labelled as such — not client work</li>
           <li>I create <b>behind the scenes</b>; I don't appear on camera as the face of a brand</li>
         </ul>
       </article>
@@ -427,7 +491,7 @@ footer{margin-top:72px;border-top:1.5px solid var(--ink);padding:40px 0 56px}
 
   <!-- RATES -->
   <section id="rates">
-    <div class="sec-head"><span class="no">04</span><h2>Rates &amp; a free sample</h2></div>
+    <div class="sec-head"><span class="no">05</span><h2>Rates &amp; a free sample</h2></div>
     <p class="sec-sub">For freelance video and design work. Start with the free sample — judge the
       output before any money moves. Full-time and contract roles: let's talk.</p>
     <div class="rates">
