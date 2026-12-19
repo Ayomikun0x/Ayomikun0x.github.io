@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#10201b"/>
+  <circle cx="1050" cy="120" r="260" fill="#ffb000" opacity="0.20"/>
+  <circle cx="180" cy="640" r="300" fill="#3ec9a7" opacity="0.16"/>
+  <text x="90" y="190" font-family="Georgia, serif" font-size="54" fill="#ffb000" letter-spacing="6">WISE &amp; WELL</text>
+  <text x="86" y="330" font-family="Georgia, serif" font-size="118" font-weight="bold" fill="#e9f2ed">The Porch Light</text>
+  <text x="90" y="425" font-family="Georgia, serif" font-size="46" fill="#a7bcb2">A daily story for the 50+ audience</text>
+  <circle cx="640" cy="575" r="52" fill="none" stroke="#e9f2ed" stroke-width="5"/>
+  <polygon points="622,545 622,605 675,575" fill="#e9f2ed"/>
+  <text x="90" y="655" font-family="monospace" font-size="32" fill="#3ec9a7">FACEBOOK REEL · EPISODE 2</text>
+</svg>
