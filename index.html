@@ -1,589 +1,178 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
-<meta name="description" content="Samuel Ajayi — video editor and UI/UX designer for fintech and creator teams, backed by 2 years customer/community operations. Lagos-based, remote/hybrid.">
-<link rel="icon" href="data:,">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Samuel Ajayi — Video Editor & UI/UX Designer</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="description" content="Samuel Ajayi edits top quality videos and designs fintech/product UI/UX flows. Lagos-based, remote/hybrid.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#edf2ef; --panel:#f7faf8; --ink:#12211d; --muted:#4d6159;
-  --line:#c3d2cb; --accent:#d94f1e; --teal:#0b7563; --teal-soft:#d7eae3;
-  --marker:#ffb000; --shadow:0 18px 44px rgba(18,33,29,.13);
-}
-@media (prefers-color-scheme:dark){
-  :root{--bg:#0b1412;--panel:#111e1a;--ink:#e9f2ed;--muted:#a7bcb2;--line:#2a3d36;
-  --accent:#ff7a45;--teal:#3ec9a7;--teal-soft:#17332b;--shadow:0 18px 44px rgba(0,0,0,.4)}
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-body{margin:0;background:var(--bg);color:var(--ink);
-  font-family:"Libre Franklin",system-ui,sans-serif;line-height:1.55;
-  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
-  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
-  background-size:56px 56px;background-position:center top}
-body::before{content:"";position:fixed;inset:0;background:var(--bg);opacity:.86;pointer-events:none;z-index:-1}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
-.mono{font-family:"IBM Plex Mono",monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0a0f0d;color:#eef5f0;font-family:Archivo,system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:inherit}:focus-visible{outline:3px solid #ffb000;outline-offset:3px}
+.wrap{max-width:1240px;margin:auto;padding:0 24px}
+header{position:fixed;inset:0 0 auto;z-index:50;background:rgba(10,15,13,.82);backdrop-filter:blur(14px);border-bottom:1px solid #ffffff1f}
+.bar{display:flex;align-items:center;gap:18px;min-height:64px}.brand{font-weight:900;letter-spacing:-.03em;text-decoration:none;font-size:1.1rem}.brand b{color:#ffb000}
+nav{margin-left:auto;display:flex;gap:4px}nav a{text-decoration:none;font-weight:700;font-size:.92rem;padding:10px 13px;border-radius:999px}nav a:hover{background:#ffffff14}
+.avail{font-family:"IBM Plex Mono",monospace;font-size:.72rem;border:1px solid #ffffff33;border-radius:999px;padding:8px 12px}.avail i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#2ee6a8;margin-right:7px;box-shadow:0 0 0 4px #2ee6a833}
+.hero{padding:150px 0 70px;position:relative;background:radial-gradient(900px 500px at 85% -10%,#0b756355,transparent 60%),radial-gradient(700px 420px at -10% 20%,#d94f1e33,transparent 60%)}
+.kicker{font-family:"IBM Plex Mono",monospace;letter-spacing:.14em;font-size:.78rem;color:#2ee6a8;font-weight:600}
+h1{font-size:clamp(3.4rem,9vw,7.6rem);line-height:.9;letter-spacing:-.05em;margin:18px 0;font-weight:900;text-transform:uppercase}
+h1 .out{color:transparent;-webkit-text-stroke:2px #eef5f0}h1 .acc{color:#ffb000}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:end}
+.lede{font-size:clamp(1.1rem,2vw,1.35rem);color:#c4d6cc;max-width:52ch;margin:0 0 30px}.lede strong{color:#fff}
+.cta{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:9px;min-height:52px;padding:14px 24px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid #eef5f0;transition:.18s}
+.btn:hover{transform:translateY(-3px)}.btn.primary{background:#ffb000;border-color:#ffb000;color:#14100a}.btn.ghost:hover{background:#ffffff14}
+.hero-card{position:relative;border-radius:22px;overflow:hidden;border:1px solid #ffffff2e;box-shadow:0 40px 90px #000c;transform:rotate(2deg);transition:.35s}
+.hero-card:hover{transform:rotate(0) scale(1.015)}.hero-card img{width:100%;height:520px;object-fit:cover;object-position:top;display:block}
+.hero-card figcaption{position:absolute;inset:auto 0 0;padding:44px 20px 18px;background:linear-gradient(transparent,#000d);font-weight:800}
+.hero-card figcaption span{display:block;font-family:"IBM Plex Mono",monospace;font-size:.72rem;color:#ffb000;letter-spacing:.1em}
+.marquee{border-block:1px solid #ffffff24;padding:14px 0;overflow:hidden;white-space:nowrap;font-weight:900;text-transform:uppercase;letter-spacing:.04em}
+.marquee div{display:inline-block;animation:mq 26s linear infinite}.marquee b{color:#ffb000;margin:0 18px}@keyframes mq{to{transform:translateX(-50%)}}
+.proof{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#ffffff24;border:1px solid #ffffff24;border-radius:20px;overflow:hidden;margin:56px 0 0}
+.proof div{background:#101713;padding:28px 24px}.proof b{font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-.04em;display:block;line-height:1}.proof b sup{color:#ffb000;font-size:.5em}
+.proof span{color:#a9beb2;font-size:.92rem;display:block;margin-top:9px}.proof b span{color:inherit;font-size:inherit;display:inline;margin:0}
+section{padding:96px 0 10px}.sec-no{font-family:"IBM Plex Mono",monospace;color:#ffb000;font-weight:600}
+h2{font-size:clamp(2.4rem,5.5vw,4.4rem);letter-spacing:-.045em;line-height:.98;margin:10px 0 14px;font-weight:900;text-transform:uppercase}
+.sub{color:#a9beb2;max-width:64ch;font-size:1.06rem;margin:0 0 40px}
+.feature{display:grid;grid-template-columns:1.5fr 1fr;gap:34px;align-items:center;background:#101713;border:1px solid #ffffff22;border-radius:26px;padding:26px;margin-bottom:26px}
+.embed{aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000}.embed iframe{width:100%;height:100%;border:0}.facade{position:relative;padding:0;cursor:pointer;width:100%}.facade img{width:100%;height:100%;object-fit:cover;display:block;transition:.4s}.facade:hover img{transform:scale(1.03)}.bigplay{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;background:#ffb000;color:#14100a;display:grid;place-items:center;font-size:1.9rem;box-shadow:0 18px 44px #000a}
+.tag{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.12em;color:#2ee6a8;font-weight:600}
+h3{font-size:clamp(1.6rem,3vw,2.3rem);letter-spacing:-.03em;line-height:1.05;margin:10px 0 12px}
+.feature p,.card p,.case p{color:#a9beb2;margin:0 0 18px}
+.chips{display:flex;gap:7px;flex-wrap:wrap;margin:16px 0 22px}.chips span{font-family:"IBM Plex Mono",monospace;font-size:.7rem;border:1px solid #ffffff33;border-radius:999px;padding:5px 10px}
+.link{font-weight:800;text-decoration:none;border-bottom:3px solid #ffb000;padding-bottom:3px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#101713;border:1px solid #ffffff22;border-radius:22px;overflow:hidden;transition:.25s}.card:hover{transform:translateY(-6px);border-color:#ffb00088}
+.card .ph{overflow:hidden;position:relative}.card img{width:100%;height:340px;object-fit:cover;object-position:top;display:block;transition:.45s}.card:hover img{transform:scale(1.05)}
+.play{position:absolute;left:16px;bottom:16px;background:#ffb000;color:#14100a;font-weight:900;border-radius:999px;padding:9px 15px;font-size:.85rem}
+.card .bd{padding:22px}.card h3{font-size:1.35rem}
+.case{display:grid;grid-template-columns:1.35fr 1fr;gap:40px;align-items:center;padding:44px 0;border-top:1px solid #ffffff22}
+.case.rev{grid-template-columns:1fr 1.35fr}.case.rev .board{order:2}
+.board{border-radius:20px;overflow:hidden;border:1px solid #ffffff2e;box-shadow:0 30px 70px #000a;transition:.3s}.board:hover{transform:scale(1.012)}
+.board img{width:100%;display:block}
+.steps{display:grid;gap:12px;margin:20px 0}.steps div{display:flex;gap:14px;background:#101713;border:1px solid #ffffff1c;border-radius:14px;padding:14px 16px}
+.steps b{font-family:"IBM Plex Mono",monospace;color:#ffb000}.steps span{color:#c4d6cc;font-size:.95rem}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}.grid2 .board img{height:auto}
+.mini{background:#101713;border:1px solid #ffffff22;border-radius:20px;overflow:hidden}.mini .bd{padding:20px}.mini h3{font-size:1.25rem}
+.exp{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.exp article{background:#101713;border:1px solid #ffffff22;border-radius:20px;padding:26px}
+.exp .meta{font-family:"IBM Plex Mono",monospace;font-size:.74rem;color:#2ee6a8}.exp p{color:#a9beb2}
+.tools{display:flex;gap:9px;flex-wrap:wrap}.tools span{border:1.5px solid #ffffff33;border-radius:999px;padding:10px 16px;font-weight:700}
+.final{margin:100px 0 70px;background:linear-gradient(135deg,#ffb000,#ff7a45);color:#181106;border-radius:30px;padding:clamp(34px,6vw,70px);text-align:left}
+.final h2{color:#181106}.final p{font-size:1.15rem;max-width:56ch;font-weight:600}
+.final .btn{border-color:#181106}.final .btn.primary{background:#181106;color:#fff;border-color:#181106}
+footer{border-top:1px solid #ffffff22;padding:28px 0 44px;color:#a9beb2;font-family:"IBM Plex Mono",monospace;font-size:.8rem;display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
+.rv{opacity:0;transform:translateY(26px);transition:.7s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media(max-width:900px){nav,.avail{display:none}.hero{padding-top:118px}.hero-grid,.feature,.case,.case.rev{grid-template-columns:1fr}.case.rev .board{order:0}
+.cards,.exp,.grid2{grid-template-columns:1fr}.proof{grid-template-columns:1fr 1fr}.hero-card img{height:420px}.card img{height:300px}section{padding-top:70px}}
+</style></head><body>
+<header><div class="wrap bar"><a class="brand" href="#top">SAMUEL<b>.</b>AJAYI</a>
+<nav><a href="#watch">Watch</a><a href="#design">UI/UX</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<span class="avail"><i></i>AVAILABLE NOW · REMOTE / HYBRID</span></div></header>
 
-/* header */
-header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
-  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
-.brand{font-weight:900;letter-spacing:-.02em;text-decoration:none;font-size:1.05rem;display:flex;align-items:center;gap:10px;min-height:40px}
-.brand i{width:36px;height:36px;flex:none;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;
-  font-style:normal;font-family:"IBM Plex Mono",monospace;font-size:.68rem;position:relative}
-.brand i::after{content:"";width:7px;height:7px;background:var(--accent);border-radius:50%;position:absolute;top:-3px;right:-3px}
-nav{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}
-nav a{text-decoration:none;font-weight:600;font-size:.92rem;padding:10px 12px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
-nav a:hover{background:var(--teal-soft)}
-.avail{display:inline-flex;align-items:center;gap:8px;font-family:"IBM Plex Mono",monospace;font-size:.74rem;
-  border:1px solid var(--line);border-radius:999px;padding:8px 12px;background:var(--panel)}
-.avail b{width:9px;height:9px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px var(--teal-soft)}
+<main id="top"><div class="wrap hero"><div class="hero-grid"><div>
+<p class="kicker">LAGOS, NIGERIA · WORKING REMOTE · VIDEO + PRODUCT DESIGN</p>
+<h1>Samuel<br><span class="out">Ajayi</span><span class="acc">.</span></h1>
+<p class="lede">I edit <strong>top quality videos</strong> people finish — and design <strong>product flows</strong> people can actually follow. Faceless films, engineering Shorts, Reels and lesson edits; fintech UI/UX case studies with working prototypes.</p>
+<div class="cta"><a class="btn primary" href="#watch">▶ Watch the work</a><a class="btn ghost" href="#design">View UI/UX case studies</a><a class="btn ghost" href="mailto:ajayisamueltomiwa@yahoo.com">Email Samuel</a></div>
+</div>
+<figure class="hero-card" style="margin:0"><img src="assets/bridge-frame.svg" alt="Real frame from Measure Twice, Build Once bridge Short: 2cm off, it never meets">
+<figcaption><span>FEATURED SHORT · DEC 2026</span>Measure Twice, Build Once — Bridge</figcaption></figure>
+</div>
+<div class="proof">
+<div><b><span data-n="2549">0</span></b><span>user account issues resolved at IXS Swap</span></div>
+<div><b>2<sup>yrs</sup></b><span>continuous customer &amp; community work</span></div>
+<div><b>7</b><span>video projects — films, Shorts, Reels, lessons, thumbnails</span></div>
+<div><b>7</b><span>UI/UX case studies — fintech, food, data, support</span></div>
+</div></div>
 
-/* hero */
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;padding:64px 0 52px;align-items:center}
-.coords{font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.08em;color:var(--teal);font-weight:600}
-h1{font-size:clamp(3rem,8.5vw,6.2rem);line-height:.94;letter-spacing:-.045em;margin:14px 0 10px;font-weight:900}
-h1 .surname{color:var(--teal)}
-.role-line{font-size:clamp(1.25rem,2.6vw,1.7rem);font-weight:700;letter-spacing:-.02em;line-height:1.25;max-width:34ch}
-.role-line em{font-style:normal;color:var(--accent)}
-.lede{color:var(--muted);font-size:1.06rem;max-width:56ch;margin:18px 0 26px}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:12px 20px;border-radius:999px;
-  font-weight:700;text-decoration:none;border:2px solid var(--ink);cursor:pointer;font:inherit;font-size:.98rem;transition:transform .15s,background .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn.primary{background:var(--ink);color:var(--bg)}
-.btn.ghost{background:transparent;color:var(--ink)}
-.btn.accent{background:var(--accent);border-color:var(--accent);color:#fff}
-.hero-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:24px;font-family:"IBM Plex Mono",monospace;font-size:.82rem}
-.hero-links a{padding:8px 2px;min-height:36px;display:inline-flex;align-items:center;text-underline-offset:4px}
+<div class="marquee" aria-hidden="true"><div>Video editing<b>✦</b>UI/UX design<b>✦</b>Faceless YouTube<b>✦</b>Shorts &amp; Reels<b>✦</b>Fintech flows<b>✦</b>Thumbnails<b>✦</b>Customer operations<b>✦</b>Video editing<b>✦</b>UI/UX design<b>✦</b>Faceless YouTube<b>✦</b>Shorts &amp; Reels<b>✦</b>Fintech flows<b>✦</b>Thumbnails<b>✦</b>Customer operations<b>✦</b></div></div>
 
-/* survey plot */
-.plot{background:var(--panel);border:1.5px solid var(--ink);border-radius:18px;box-shadow:var(--shadow);padding:18px;position:relative}
-.plot-head{display:flex;justify-content:space-between;gap:10px;font-family:"IBM Plex Mono",monospace;font-size:.72rem;color:var(--muted);margin-bottom:8px}
-.plot svg{width:100%;height:auto;display:block}
-.plot .pt{cursor:pointer}
-.plot .pt circle.core{fill:var(--panel);stroke:var(--ink);stroke-width:2}
-.plot .pt.active circle.core{fill:var(--accent);stroke:var(--accent)}
-.plot .pt text{font-family:"IBM Plex Mono",monospace;font-size:11px;fill:var(--ink);font-weight:600}
-.plot-readout{border-top:1px dashed var(--line);padding-top:12px;margin-top:6px;min-height:74px}
-.plot-readout strong{display:block;font-size:1.02rem}
-.plot-readout span{color:var(--muted);font-size:.94rem}
-.plot-hint{font-family:"IBM Plex Mono",monospace;font-size:.7rem;color:var(--muted)}
+<section id="watch"><div class="wrap">
+<p class="sec-no">01 — WATCH</p><h2>Video work,<br>playing here.</h2>
+<p class="sub">Published project work, openable in one tap. Hooks in the first two seconds, captions synced to narration, pacing that holds to the end.</p>
 
-/* proof strip */
-.proof{display:grid;grid-template-columns:repeat(4,1fr);border:1.5px solid var(--ink);border-radius:18px;overflow:hidden;background:var(--panel)}
-.proof div{padding:22px 20px;border-left:1px solid var(--line)}
-.proof div:first-child{border-left:0}
-.proof b{display:block;font-size:clamp(1.7rem,3.4vw,2.5rem);letter-spacing:-.04em;line-height:1}
-.proof b sup{color:var(--accent);font-size:.55em}
-.proof span{color:var(--muted);font-size:.9rem;display:block;margin-top:8px}
+<article class="feature rv"><button class="embed facade" data-yt="NL19luDlc9A" aria-label="Play Jennifer Kesse film"><img src="assets/kesse-frame.svg" alt="Real frame from Jennifer Kesse film"><span class="bigplay">▶</span></button>
+<div><p class="tag">FACELESS TRUE-CRIME FILM · THE MISSING FRAME · DEC 2026</p>
+<h3>Jennifer Kesse — missing, no one charged</h3>
+<p>Long-form faceless film produced end to end: script, voice, edit and thumbnail. Real visuals only, every image held and synced to the exact narration line it illustrates.</p>
+<div class="chips"><span>Script</span><span>Voice</span><span>Edit</span><span>Thumbnail</span><span>Long-form</span></div>
+<a class="link" href="https://youtu.be/NL19luDlc9A">Watch on YouTube ↗</a></div></article>
 
-/* sections */
-section{padding:64px 0 8px}
-.sec-head{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:8px}
-.sec-head .no{font-family:"IBM Plex Mono",monospace;color:var(--accent);font-weight:600}
-h2{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:-.035em;line-height:1.05;margin:0;font-weight:900}
-.sec-sub{color:var(--muted);max-width:62ch;margin:10px 0 26px}
+<div class="cards">
+<article class="card rv"><div class="ph"><img src="assets/bridge-frame2.svg" alt="Real frame from the bridge engineering Short"><span class="play">▶ SHORT</span></div>
+<div class="bd"><p class="tag">3D CUTAWAY SHORT · MEASURE TWICE, BUILD ONCE</p><h3>“2cm off and this bridge never meets”</h3>
+<p>Surveying precision, alignment and load path explained in a vertical engineering Short — hook first, proof on screen.</p>
+<a class="link" href="https://www.tiktok.com/@aipaysoff/video/7721110412778835222">TikTok ↗</a> &nbsp; <a class="link" href="https://www.facebook.com/reel/1462516502617767">Facebook ↗</a></div></article>
 
-/* filters + work */
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
-.filters button{min-height:42px;padding:9px 16px;border-radius:999px;border:1.5px solid var(--line);
-  background:var(--panel);color:var(--ink);font:inherit;font-weight:600;font-size:.92rem;cursor:pointer}
-.filters button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
-.work{border-top:1.5px solid var(--ink)}
-.job{display:grid;grid-template-columns:52px 1fr auto;gap:18px;padding:24px 4px;border-bottom:1px solid var(--line);align-items:start}
-.job[hidden]{display:none}
-.job .idx{font-family:"IBM Plex Mono",monospace;color:var(--muted);padding-top:5px;white-space:nowrap;font-size:.85rem}
-.job h3{margin:0;font-size:1.32rem;letter-spacing:-.02em}
-.job .meta{font-family:"IBM Plex Mono",monospace;font-size:.78rem;color:var(--teal);font-weight:600;margin:3px 0 8px}
-.job p{margin:0;color:var(--muted);max-width:68ch}
-.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
-.tags span{font-family:"IBM Plex Mono",monospace;font-size:.7rem;border:1px solid var(--line);
-  border-radius:999px;padding:4px 9px;background:var(--panel)}
-.job .go{white-space:nowrap;font-weight:700;text-decoration:none;border:1.5px solid var(--ink);
-  border-radius:999px;padding:10px 15px;min-height:42px;display:inline-flex;align-items:center;font-size:.9rem;background:var(--panel)}
-.job .go:hover{background:var(--marker);color:#12211d}
-.edu{margin-top:18px;background:var(--teal-soft);border-radius:14px;padding:18px 20px;display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between}
-.edu strong{letter-spacing:-.01em}
-.edu span{color:var(--muted)}
+<article class="card rv"><div class="ph"><img src="assets/lesson-frame.svg" alt="Real frame from the educational lesson edit"><span class="play">▶ 11:43</span></div>
+<div class="bd"><p class="tag">EDUCATIONAL LESSON EDIT</p><h3>Pollution &amp; Environmental Conservation</h3>
+<p>Green-screen composite, timed infographics, corrected captions and practice questions with answer reveals.</p>
+<a class="link" href="https://drive.google.com/drive/folders/1WF9DDkV4KCpjJVxJHDncY6w0VQ-olWyA?usp=drive_link" target="_blank" rel="noopener">Watch lesson on Google Drive ↗</a></div></article>
 
-/* video */
-.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.vid{background:#0d1714;border-radius:16px;overflow:hidden;border:1.5px solid var(--ink);color:#e9f2ed}
-.vid .screen{aspect-ratio:16/9;display:grid;place-items:center;position:relative;
-  background:radial-gradient(circle at 78% 18%,rgba(255,176,0,.35),transparent 42%),
-             radial-gradient(circle at 15% 90%,rgba(62,201,167,.4),transparent 48%),#10201b}
-.vid .screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.play{width:64px;height:64px;border-radius:50%;border:2px solid #e9f2ed;background:rgba(13,23,20,.55);
-  color:#fff;cursor:pointer;display:grid;place-items:center;font-size:1.3rem}
-.play:hover{background:var(--accent);border-color:var(--accent)}
-.vid .cap{padding:14px 16px 16px}
-.vid .cap b{display:block}
-.vid .cap span{color:#a7bcb2;font-size:.88rem}
-.vid .cap a{color:#ffb000;font-weight:700;text-decoration:none;display:inline-flex;min-height:36px;align-items:center}
+<article class="card rv"><div class="ph"><img src="assets/reel-frame.svg" alt="Real frame from a short-form reel edit with word-by-word captions"><span class="play">▶ REELS</span></div>
+<div class="bd"><p class="tag">SHORT-FORM REEL EDITS</p><h3>Comedy reels, cut to the reference</h3>
+<p>Word-by-word captions, zooms, SFX/music and comedic timing matched frame-for-frame to reference edits.</p>
+<a class="link" href="https://drive.google.com/drive/folders/13gcDC8G3-pqd6KRCzCkPGX19322N3JJC" target="_blank" rel="noopener">Watch reels on Google Drive ↗</a></div></article>
+</div></div></section>
 
-.showcase{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
-.showcase article{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.showcase img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
-.showcase .cap{padding:14px 16px 16px}.showcase b{display:block}.showcase span{color:var(--muted);font-size:.88rem}
-@media(max-width:760px){.showcase{grid-template-columns:1fr}}
-.cases{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.case{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.case.featured{grid-column:1/-1}
-.case img{width:100%;aspect-ratio:1600/1120;object-fit:cover;display:block;background:#0f1f17}
-.case .cap{padding:16px 18px 18px}.case b{display:block;font-size:1.08rem;letter-spacing:-.01em}
-.case span{color:var(--muted);font-size:.92rem;display:block;margin-top:6px}
-.case .badge{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:600;
-  border:1px solid var(--teal);color:var(--teal);border-radius:999px;padding:3px 9px;margin-bottom:10px}
-.case a{color:var(--teal);font-weight:700;text-decoration:none;display:inline-flex;min-height:38px;align-items:center;margin-top:6px}
-@media(max-width:760px){.cases{grid-template-columns:1fr}}
-/* honest */
-.honest{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.honest article{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
-.honest h3{margin:0 0 14px;font-size:1.2rem;letter-spacing:-.02em}
-.honest ul{margin:0;padding:0;list-style:none}
-.honest li{padding:9px 0 9px 28px;position:relative;border-top:1px dashed var(--line);color:var(--muted)}
-.honest li:first-child{border-top:0}
-.honest li::before{content:"✓";position:absolute;left:2px;color:var(--teal);font-weight:900}
-.honest .limits li::before{content:"—";color:var(--accent)}
-.honest li b{color:var(--ink)}
+<section id="design"><div class="wrap">
+<p class="sec-no">02 — UI/UX</p><h2>Case studies,<br>screen by screen.</h2>
+<p class="sub">Product design case studies across fintech, food, data and support operations. Each board shows the problem, the flow, and the decision behind every screen.</p>
 
-/* rates + form */
-.rates{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:16px}
-.rate{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
-.rate.featured{border:2px solid var(--accent)}
-.rate .price{font-size:2.1rem;font-weight:900;letter-spacing:-.04em;line-height:1}
-.rate .what{font-weight:700;margin-top:6px}
-.rate p{color:var(--muted);font-size:.9rem;margin:6px 0 0}
-.sample{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;background:var(--ink);color:var(--bg);
-  border-radius:20px;padding:32px;margin-top:8px}
-.sample h3{font-size:1.7rem;letter-spacing:-.03em;margin:0 0 10px;line-height:1.15}
-.sample p{opacity:.82;margin:0 0 16px}
-.sample .steps{font-family:"IBM Plex Mono",monospace;font-size:.82rem;line-height:2}
-form{display:grid;gap:12px}
-label{font-weight:600;font-size:.9rem;display:grid;gap:6px}
-input,select,textarea{font:inherit;padding:12px 14px;border-radius:12px;border:1.5px solid transparent;
-  background:var(--panel);color:var(--ink);min-height:48px;width:100%}
-textarea{min-height:96px;resize:vertical}
-.form-actions{display:flex;gap:10px;flex-wrap:wrap}
-.form-note{font-size:.85rem;opacity:.75;margin:0}
-#copyMsg{font-family:"IBM Plex Mono",monospace;font-size:.8rem;min-height:1.2em}
+<article class="case rv"><a class="board" href="assets/uiux-ratelock.svg"><img src="assets/uiux-ratelock.svg" alt="RateLock case-study board"></a>
+<div><p class="tag">FINTECH UI/UX · CASE STUDY</p><h3>RateLock — send money without the surprise</h3>
+<p>Transparent quote with fee, locked rate and total debit on one screen, recipient name-match with a human confirmation check, and payout tracking that carries its timeline into support.</p>
+<div class="steps"><div><b>01</b><span><strong>Problem</strong> — senders discover the real cost after committing.</span></div>
+<div><b>02</b><span><strong>Flow</strong> — quote → verify recipient → track payout, maths reconciled on screen.</span></div>
+<div><b>03</b><span><strong>Edge states</strong> — expired rate, name mismatch, delayed payout, all designed.</span></div></div>
+<a class="link" href="assets/uiux-ratelock.svg">View full board ↗</a></div></article>
 
-/* footer */
-footer{margin-top:72px;border-top:1.5px solid var(--ink);padding:40px 0 56px}
-.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-end}
-.foot .big{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:900;letter-spacing:-.035em;line-height:1.08;max-width:16ch}
-.foot-links{display:grid;gap:4px;font-family:"IBM Plex Mono",monospace;font-size:.88rem}
-.foot-links a,.foot-links button{color:inherit;background:none;border:0;font:inherit;text-align:left;cursor:pointer;
-  padding:8px 2px;min-height:38px;text-underline-offset:4px;text-decoration:underline}
-.fine{color:var(--muted);font-size:.84rem;margin-top:28px;font-family:"IBM Plex Mono",monospace}
+<article class="case rev rv"><a class="board" href="assets/uiux-supportops.svg"><img src="assets/uiux-supportops.svg" alt="SupportOps case-study board"></a>
+<div><p class="tag">UI/UX CASE STUDY · SUPPORT OPERATIONS</p><h3>SupportOps — customer case command centre</h3>
+<p>Triage queue sorted by SLA risk and detail completeness, one case timeline from first message to resolution, and escalation handoff with QA guardrails — designed from 2,549 resolved account cases.</p>
+<div class="steps"><div><b>01</b><span><strong>Problem</strong> — cases stall when details arrive incomplete.</span></div>
+<div><b>02</b><span><strong>Flow</strong> — triage → timeline → handoff, nothing re-asked twice.</span></div></div>
+<a class="link" href="assets/uiux-supportops.svg">View full board ↗</a></div></article>
 
-@media (max-width:900px){
-  .hero{grid-template-columns:1fr;padding-top:42px;gap:30px}
-  .proof{grid-template-columns:1fr 1fr}
-  .proof div{border-top:1px solid var(--line)}
-  .proof div:nth-child(-n+2){border-top:0}
-  .proof div:nth-child(3){border-left:0}
-  .vids{grid-template-columns:1fr}
-  .honest,.sample{grid-template-columns:1fr}
-  .rates{grid-template-columns:1fr 1fr}
-  .job{grid-template-columns:38px 1fr}
-  .job .go{grid-column:2;justify-self:start}
-  nav{order:3;width:100%;margin-left:0;flex-wrap:nowrap;overflow-x:auto}
-  nav a{white-space:nowrap}
-  .avail{display:none}
-  .hero{padding-top:30px}
-  .avail{margin-left:auto}
-}
-@media (max-width:480px){
-  .rates{grid-template-columns:1fr}
-  .sample{padding:24px 20px}
-  .proof div{padding:18px 14px}
-}
-</style>
-</head>
-<body>
+<article class="case rv"><a class="board" href="assets/uiux-chef-padi.svg"><img src="assets/uiux-chef-padi.svg" alt="Chef Padi case-study board"></a>
+<div><p class="tag">UI/UX CASE STUDY · PRODUCT DESIGN</p><h3>Chef Padi — WhatsApp recipe flow</h3>
+<p>Language first (English/Pidgin locked in one tap), ingredients checked before cooking, one short step at a time with a voice note for busy hands. Designed for low-data phones and first-time users.</p>
+<a class="link" href="assets/uiux-chef-padi.svg">View full board ↗</a></div></article>
 
-<header>
-  <div class="wrap bar">
-    <a class="brand" href="#top"><i>SA</i> Samuel Ajayi</a>
-    <nav aria-label="Sections">
-      <a href="#watch">Watch</a><a href="#design">UI/UX</a><a href="#work">Experience</a><a href="#tools">Tools</a><a href="#contact">Contact</a>
-    </nav>
-    <span class="avail"><b></b> AVAILABLE · REMOTE / HYBRID</span>
-  </div>
-</header>
+<div class="grid2">
+<article class="mini rv"><a class="board" style="border:0;border-radius:0;box-shadow:none" href="assets/uiux-salary-or-gamble.svg"><img src="assets/uiux-salary-or-gamble.svg" alt="Salary or Gamble board"></a>
+<div class="bd"><p class="tag">CASE STUDY</p><h3>Salary or Gamble? — token-salary stress test</h3><p>Median and worst month side by side — and a refusal screen when denomination or vesting is missing.</p></div></article>
+<article class="mini rv"><a class="board" style="border:0;border-radius:0;box-shadow:none" href="assets/uiux-surveyors-map.svg"><img src="assets/uiux-surveyors-map.svg" alt="Surveyor's Map board"></a>
+<div class="bd"><p class="tag">CASE STUDY</p><h3>Surveyor's Map — read it like land</h3><p>Tokens as parcels: area is market cap, elevation is turnover, missing data hatched “unsurveyed”, never guessed.</p></div></article>
+<article class="mini rv"><a class="board" style="border:0;border-radius:0;box-shadow:none" href="assets/uiux-honest-backtester.svg"><img src="assets/uiux-honest-backtester.svg" alt="Honest Backtester board"></a>
+<div class="bd"><p class="tag">CASE STUDY</p><h3>Honest Backtester — median before mean</h3><p>Dead pools kept in, results shown with and without survivorship bias, cost mechanism on the result screen.</p></div></article>
+<article class="mini rv"><a class="board" style="border:0;border-radius:0;box-shadow:none" href="assets/uiux-the-relay.svg"><img src="assets/uiux-the-relay.svg" alt="The Relay board"></a>
+<div class="bd"><p class="tag">CASE STUDY</p><h3>The Relay — show the agent's work</h3><p>Guardrails while writing, then a visible agent trace — moderation, continuity, stitching, publishing.</p></div></article>
+</div></div></section>
 
-<main class="wrap" id="top">
+<section id="experience"><div class="wrap">
+<p class="sec-no">03 — EXPERIENCE</p><h2>Operations<br>behind the craft.</h2>
+<p class="sub">Two years of continuous customer/community work — structured records, follow-through, escalation with details already gathered.</p>
+<div class="exp">
+<article class="rv"><p class="meta">FINTECH · AUG 2023 – MAR 2024</p><h3>IXS Swap — Technical &amp; Dev Assistant</h3><p>Resolved <strong style="color:#fff">2,549 user account issues</strong> over email, chat and messages — full details collected, every case recorded and followed through to resolution.</p></article>
+<article class="rv"><p class="meta">FEB 2025 – FEB 2026</p><h3>Trippy Trunkz — Community Manager</h3><p>Ran the community day to day for a year: member questions answered, conversations kept moving, issues escalated with details already gathered.</p></article>
+<article class="rv"><p class="meta">DEC 2023 – DEC 2024</p><h3>Manekine Ko Labs — Social Media Manager</h3><p>A year of planning, creating and publishing social content — graphics, captions and scheduling, consistently, week after week.</p></article>
+</div>
+<p style="color:#a9beb2;margin-top:26px"><strong style="color:#fff">B.Tech Surveying &amp; Geo-Informatics</strong> — FUTMINNA, 2025 · NYSC completed · GIS · CAD · Measurement · Records</p>
+<div class="tools" style="margin-top:34px"><span>CapCut</span><span>Premiere Pro</span><span>After Effects</span><span>DaVinci Resolve</span><span>Figma</span><span>Photoshop</span><span>Canva</span><span>Illustrator</span><span>CorelDRAW</span><span>ElevenLabs</span><span>Blender</span><span>MS Office</span><span>Google Workspace</span></div>
+</div></section>
 
-  <!-- HERO -->
-  <div class="hero">
-    <div>
-      <p class="coords">LAGOS, NIGERIA · 6.5244° N, 3.3792° E · WORKING REMOTE</p>
-      <h1>Samuel<br><span class="surname">Ajayi</span></h1>
-      <p class="role-line">I edit <em>top quality videos</em> and design product flows people can actually follow.</p>
-      <p class="lede">Samuel Ajayi — Lagos-based, remote/hybrid. Faceless true-crime films, engineering Shorts, Reels and lesson edits; fintech/product UI/UX case studies with prototypes; and 2,549 customer cases resolved with structured follow-through.</p>
-      <div class="cta">
-        <a class="btn primary" href="#watch">Watch video work ↓</a>
-        <a class="btn accent" href="#design">View UI/UX case studies</a>
-        <a class="btn ghost" href="mailto:ajayisamueltomiwa@yahoo.com">Email Samuel</a>
-      </div>
-      <div class="hero-links">
-        <a href="https://www.linkedin.com/in/ajayitomiwa" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a href="https://github.com/Ayomikun0x" target="_blank" rel="noopener">GitHub ↗</a>
-        <a href="mailto:ajayisamueltomiwa@yahoo.com">ajayisamueltomiwa@yahoo.com</a>
-      </div>
-    </div>
-
-    <div class="plot" aria-label="Interactive plot of four areas of work">
-      <div class="plot-head"><span>PLOT 01 — AREAS OF WORK</span><span>SCALE 1 : PROOF</span></div>
-      <svg viewBox="0 0 420 300" role="group" aria-label="Tap a point to read about that area">
-        <defs><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse">
-          <path d="M28 0H0V28" fill="none" stroke="var(--line)" stroke-width="1"/></pattern></defs>
-        <rect width="420" height="300" fill="url(#g)"/>
-        <path d="M-10 250 C90 190 120 280 220 215 S360 120 430 150" fill="none" stroke="var(--teal)" stroke-width="1.6" stroke-dasharray="5 5"/>
-        <path d="M-10 90 C110 140 210 40 320 95 S400 60 430 70" fill="none" stroke="var(--teal)" stroke-width="1.2" opacity=".55"/>
-        <polygon points="80,205 150,80 300,60 345,190 215,245" fill="color-mix(in srgb,var(--teal) 10%,transparent)"
-                 stroke="var(--ink)" stroke-width="1.8"/>
-        <g class="pt active" data-pt="0" tabindex="0" role="button" aria-label="Support and operations">
-          <circle cx="80" cy="205" r="17" fill="transparent"/><circle class="core" cx="80" cy="205" r="8"/>
-          <text x="52" y="232">SUPPORT</text></g>
-        <g class="pt" data-pt="1" tabindex="0" role="button" aria-label="Community and social">
-          <circle cx="150" cy="80" r="17" fill="transparent"/><circle class="core" cx="150" cy="80" r="8"/>
-          <text x="118" y="62">COMMUNITY</text></g>
-        <g class="pt" data-pt="2" tabindex="0" role="button" aria-label="Video and design">
-          <circle cx="300" cy="60" r="17" fill="transparent"/><circle class="core" cx="300" cy="60" r="8"/>
-          <text x="278" y="42">VIDEO</text></g>
-        <g class="pt" data-pt="3" tabindex="0" role="button" aria-label="Builds and data">
-          <circle cx="345" cy="190" r="17" fill="transparent"/><circle class="core" cx="345" cy="190" r="8"/>
-          <text x="326" y="218">BUILDS</text></g>
-        <text x="14" y="24" font-family="IBM Plex Mono,monospace" font-size="11" fill="var(--muted)">N ↑</text>
-      </svg>
-      <div class="plot-readout" id="readout" aria-live="polite">
-        <strong>Support &amp; operations</strong>
-        <span>2,549 user account issues resolved at IXS Swap — full details collected, every case
-          recorded and followed through to resolution.</span>
-      </div>
-      <p class="plot-hint">TAP A SURVEY POINT ↑</p>
-    </div>
-  </div>
-
-  <!-- PROOF -->
-  <div class="proof" id="proof">
-    <div><b>2,549</b><span>user account issues resolved at IXS Swap</span></div>
-    <div><b>2 yrs</b><span>continuous community &amp; customer-facing work</span></div>
-    <div><b>7</b><span>video projects — films, Shorts, Reels, lesson &amp; thumbnails</span></div>
-    <div><b>7</b><span>UI/UX case studies across fintech, food, data &amp; support</span></div>
-  </div>
-
-  <!-- WATCH -->
-  <section id="watch">
-    <div class="sec-head"><span class="no">01</span><h2>Watch the video work</h2></div>
-    <p class="sec-sub">Video projects, openable in one tap: Measure Twice, Build Once engineering Shorts, short-form reel edits and an educational lesson edit, published Facebook Reels and The Missing Frame true-crime film, plus thumbnails — hooks, captions, pacing, SFX and clean delivery throughout.</p>
-
-    <h3 style="margin:10px 0 6px">Video projects — reels, lesson edit &amp; published films</h3>
-    <p class="sec-sub">Short-form and educational editing delivered to brief and deadline, plus published engineering, story and true-crime video projects.</p>
-    <div class="showcase">
-      <article><img loading="lazy" src="assets/measure-twice-bridge.svg" alt="Measure Twice, Build Once bridge engineering Short"><div class="cap"><b>Measure Twice, Build Once — Bridge</b><span>3D cutaway engineering Short: “2cm off and this bridge never meets.” Surveying precision, alignment and load path explained in a vertical short-form edit · Dec 2026</span><br><a href="https://www.tiktok.com/@aipaysoff/video/7721110412778835222" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Watch on TikTok ↗</a><br><a href="https://www.facebook.com/reel/1462516502617767" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Watch on Facebook ↗</a></div></article>
-      <article><img loading="lazy" src="assets/missing-frame-jennifer-kesse.svg" alt="The Missing Frame Jennifer Kesse true-crime film"><div class="cap"><b>The Missing Frame — Jennifer Kesse</b><span>Featured faceless true-crime long-form film: real visuals only, narration-synced image holds, script, voice, edit and thumbnail produced end to end · Dec 2026</span><br><a href="https://youtu.be/NL19luDlc9A" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Watch the film on YouTube ↗</a><br><a href="https://www.youtube.com/@TheMissingFrameTrueCrime" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">The Missing Frame ↗</a></div></article>
-      <article><img loading="lazy" src="assets/verdant-lesson12.svg" alt="Lesson 12 educational video edit"><div class="cap"><b>Educational lesson — Pollution &amp; Environmental Conservation</b><span>11:43 long-form · green-screen composite, timed infographics, corrected captions, practice questions with answer reveals · Dec 2026</span><br><a href="https://drive.google.com/drive/folders/1WF9DDkV4KCpjJVxJHDncY6w0VQ-olWyA?usp=drive_link" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Watch on Google Drive ↗</a></div></article>
-      <article><img loading="lazy" src="assets/reel-miss-your-ex.svg" alt="Comedy reel edit with word-by-word captions"><div class="cap"><b>Instagram comedy reels — short-form edits</b><span>Word-by-word captions, zooms, SFX/music, comedic timing and hooks matched to reference edits · Dec 2026</span><br><a href="https://drive.google.com/drive/folders/13gcDC8G3-pqd6KRCzCkPGX19322N3JJC" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Watch the reels on Google Drive ↗</a></div></article>
-      <article><img loading="lazy" src="assets/wise-well-tuesday-soup.svg" alt="Measure Twice, Build Once Tuesday Soup Facebook Reel"><div class="cap"><b>Measure Twice, Build Once — “Tuesday Soup” (archive Episode 1)</b><span>Daily story Reel for a US/UK 50+ audience on Facebook: script, warm voiceover, animated scenes and synced captions · Dec 2026</span><br><a href="https://www.facebook.com/reel/29328543270122151" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Watch the Reel on Facebook ↗</a><br><a href="https://www.facebook.com/Wiseandwelldaily" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Measure Twice, Build Once on Facebook ↗</a></div></article>
-      <article><img loading="lazy" src="assets/wise-well-porch-light.svg" alt="Measure Twice, Build Once The Porch Light Facebook Reel"><div class="cap"><b>Measure Twice, Build Once — “The Porch Light” (archive Episode 2)</b><span>Daily story Reel for a US/UK 50+ audience on Facebook: script, warm voiceover, animated scenes and synced captions, with a stronger first-two-seconds hook · Dec 2026</span><br><a href="https://www.facebook.com/reel/2612176665951229" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Watch the Reel on Facebook ↗</a><br><a href="https://www.facebook.com/Wiseandwelldaily" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Measure Twice, Build Once on Facebook ↗</a></div></article>
-      <article><img loading="lazy" src="assets/01-seven-ways.svg" alt="YouTube thumbnail design project"><div class="cap"><b>Thumbnails — Canva / Illustrator / Photoshop</b><span>Designed to be read at phone size, with before/after redesigns · Dec 2026</span><br><a href="assets/01-seven-ways.svg" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">View thumbnail board ↗</a></div></article>
-    </div>
-
-  </section>
-
-  <!-- DESIGN / UI-UX -->
-  <section id="design">
-    <div class="sec-head"><span class="no">02</span><h2>UI/UX case studies</h2></div>
-    <p class="sec-sub">Product design case studies across fintech, food, data and community products.
-      Each board shows the problem, a three-screen flow, and the design decision
-      behind every screen. Tap a board to view it full size.</p>
-    <div class="cases">
-      <article class="case featured">
-        <a href="assets/uiux-ratelock.svg" target="_blank" rel="noopener"><img src="assets/uiux-ratelock.svg" alt="RateLock fintech UI/UX case study board: transparent quote, recipient verification and payout tracking" loading="lazy"></a>
-        <div class="cap"><span class="badge">FINTECH UI/UX · CASE STUDY</span>
-        <b>RateLock — send money without the surprise</b>
-        <span>Transparent quote with fee, locked rate and total debit on one screen, recipient
-          name-match with a human confirmation check, and payout tracking that carries its
-          timeline into support.</span>
-        <a href="assets/ratelock-prototype.html" target="_blank" rel="noopener">Interactive prototype ↗</a></div>
-      </article>
-      <article class="case">
-        <a href="assets/uiux-supportops.svg" target="_blank" rel="noopener"><img src="assets/uiux-supportops.svg" alt="SupportOps customer case command centre UI/UX case study board" loading="lazy"></a>
-        <div class="cap"><span class="badge">UI/UX CASE STUDY · SUPPORT OPERATIONS</span>
-        <b>SupportOps — customer case command centre</b>
-        <span>Triage queue sorted by SLA risk and detail completeness, one case timeline from first
-          message to resolution, and escalation handoff with QA guardrails. Built from 2,549
-          resolved account cases.</span>
-        <a href="assets/uiux-supportops.svg" target="_blank" rel="noopener">View case-study board ↗</a></div>
-      </article>
-      <article class="case">
-        <a href="assets/uiux-chef-padi.svg" target="_blank" rel="noopener"><img src="assets/uiux-chef-padi.svg" alt="Chef Padi UI/UX case study board: language first, ingredient check, one step at a time" loading="lazy"></a>
-        <div class="cap"><span class="badge">UI/UX CASE STUDY · PRODUCT DESIGN</span>
-        <b>Chef Padi — WhatsApp recipe flow</b>
-        <span>Language first (English/Pidgin locked in one tap), ingredients checked before cooking,
-          one short step at a time with a voice note for busy hands. Designed for low-data phones
-          and first-time users.</span>
-        <a href="https://github.com/Ayomikun0x/chef-padi" target="_blank" rel="noopener">Repo ↗</a></div>
-      </article>
-
-
-      <article class="case">
-        <a href="assets/uiux-salary-or-gamble.svg" target="_blank" rel="noopener"><img src="assets/uiux-salary-or-gamble.svg" alt="Salary or Gamble UI/UX case study board" loading="lazy"></a>
-        <div class="cap"><span class="badge">UI/UX CASE STUDY · PRODUCT DESIGN</span>
-        <b>Salary or Gamble? — token-salary stress test</b>
-        <span>Paste the offer, see median and worst month side by side — and a refusal screen when
-          denomination or vesting is missing, because a guessed verdict is worse than none.</span>
-        <a href="https://github.com/Ayomikun0x/salary-or-gamble" target="_blank" rel="noopener">Repo ↗</a></div>
-      </article>
-      <article class="case">
-        <a href="assets/uiux-surveyors-map.svg" target="_blank" rel="noopener"><img src="assets/uiux-surveyors-map.svg" alt="Surveyor's Map of Solana UI/UX case study board" loading="lazy"></a>
-        <div class="cap"><span class="badge">UI/UX CASE STUDY · PRODUCT DESIGN</span>
-        <b>Surveyor's Map of Solana — read it like land</b>
-        <span>Tokens as parcels: area is market cap, elevation is turnover, missing data hatched
-          "unsurveyed" instead of guessed, with a dated daily change log.</span>
-        <a href="https://github.com/Ayomikun0x/surveyors-map-of-solana" target="_blank" rel="noopener">Repo ↗</a></div>
-      </article>
-      <article class="case">
-        <a href="assets/uiux-honest-backtester.svg" target="_blank" rel="noopener"><img src="assets/uiux-honest-backtester.svg" alt="Honest Backtester UI/UX case study board" loading="lazy"></a>
-        <div class="cap"><span class="badge">UI/UX CASE STUDY · PRODUCT DESIGN</span>
-        <b>Honest Backtester — median before mean</b>
-        <span>Birth cohort frozen with dead pools kept in, results shown with and without
-          survivorship bias, and the cost mechanism explained on the result screen.</span>
-        <a href="https://github.com/Ayomikun0x/solana-survivorship" target="_blank" rel="noopener">Repo ↗</a></div>
-      </article>
-      <article class="case">
-        <a href="assets/uiux-the-relay.svg" target="_blank" rel="noopener"><img src="assets/uiux-the-relay.svg" alt="The Relay UI/UX case study board" loading="lazy"></a>
-        <div class="cap"><span class="badge">UI/UX CASE STUDY · PRODUCT DESIGN</span>
-        <b>The Relay — show the agent's work</b>
-        <span>A living novel by strangers: guardrails while writing, then a visible agent trace —
-          moderation, continuity, stitching, publishing — instead of a black box.</span>
-        <a href="https://github.com/Ayomikun0x/the-relay" target="_blank" rel="noopener">Repo ↗</a></div>
-      </article>
-    </div>
-  </section>
-
-  <!-- WORK -->
-  <section id="work">
-    <div class="sec-head"><span class="no">03</span><h2>Experience on record</h2></div>
-    <p class="sec-sub">Two years continuous customer/community operations behind the creative work — structured records, follow-through and escalation with details already gathered.</p>
-
-    <div class="filters" role="group" aria-label="Filter work">
-      <button data-filter="all" aria-pressed="true">Everything</button>
-      <button data-filter="support" aria-pressed="false">Support &amp; Ops</button>
-      <button data-filter="community" aria-pressed="false">Community &amp; Social</button>
-    </div>
-
-    <div class="work" id="workList">
-      <article class="job" data-cat="support">
-        <span class="idx">A.01</span>
-        <div>
-          <h3>IXS Swap — Technical &amp; Dev Assistant</h3>
-          <p class="meta">FINTECH · AUG 2023 – MAR 2024</p>
-          <p>Resolved <b>2,549 user account issues</b> over email, chat and messages: collecting full
-            details from each user, keeping a structured record of every case, handling sensitive
-            account information with care, and following each one through to resolution.</p>
-          <div class="tags"><span>customer support</span><span>case records</span><span>account issues</span><span>follow-through</span></div>
-        </div>
-      </article>
-
-      <article class="job" data-cat="community">
-        <span class="idx">A.02</span>
-        <div>
-          <h3>Trippy Trunkz — Community Manager</h3>
-          <p class="meta">FEB 2025 – FEB 2026</p>
-          <p>Ran the community day to day for a year: member questions answered, conversations kept
-            moving, issues spotted early and escalated with the details already gathered.</p>
-          <div class="tags"><span>community management</span><span>moderation</span><span>member support</span></div>
-        </div>
-      </article>
-
-      <article class="job" data-cat="community video">
-        <span class="idx">A.03</span>
-        <div>
-          <h3>Manekine Ko Labs — Social Media Manager</h3>
-          <p class="meta">DEC 2023 – DEC 2024</p>
-          <p>A year of planning, creating and publishing social content — graphics, captions and
-            scheduling handled behind the scenes, consistently, week after week.</p>
-          <div class="tags"><span>social media</span><span>content planning</span><span>graphics</span><span>scheduling</span></div>
-        </div>
-      </article>
-    </div>
-
-    <div class="edu">
-      <div><strong>B.Tech Surveying &amp; Geo-Informatics</strong> <span>— FUTMINNA, 2025 · NYSC completed</span></div>
-      <span class="mono" style="font-size:.8rem">GIS · CAD · MEASUREMENT · RECORDS</span>
-    </div>
-  </section>
-
-  <!-- TOOLS -->
-  <section id="tools">
-    <div class="sec-head"><span class="no">04</span><h2>Tools &amp; skills</h2></div>
-    <p class="sec-sub">Video: CapCut editing, hooks, captions, pacing, clipping, SFX/music, green-screen compositing and infographics. Design: UI/UX flows, wireframes, prototypes and case studies, plus Photoshop, Canva, Illustrator and CorelDRAW for thumbnails and graphics. Voice &amp; motion: ElevenLabs voiceover and Blender animation. Build &amp; test: Python, Node.js and APIs, automation, QA testing with test cases, bug reproduction and documentation. Operations: MS Office, Google Workspace, customer support, community management and structured case records.</p>
-  </section>
-
-  <!-- HONEST -->
-  <section id="honest">
-    <div class="sec-head"><span class="no">05</span><h2>Fit &amp; contact</h2></div>
-    <p class="sec-sub">Video editor + UI/UX designer for fintech and creator teams, backed by customer/community operations. Project rates on request; paid test available.</p>
-    <div class="honest" style="grid-template-columns:1fr">
-      <article>
-        <h3>What you get</h3>
-        <ul>
-          <li><b>Structured follow-through</b> — every case, task or post recorded and chased to done</li>
-          <li><b>Fast pickup</b> — new tools and products learned quickly, without needing to be shown twice</li>
-          <li><b>End-to-end video</b> — script to thumbnail, behind the scenes, on schedule</li>
-          <li><b>UI/UX project work</b> — flows, wireframes, prototypes and case studies across fintech and product design</li>
-          <li><b>Proficient in MS Office &amp; Google Workspace</b>, CapCut, Canva and Illustrator</li>
-          <li><b>Available now</b> — Lagos-based, remote or hybrid</li>
-        </ul>
-      </article>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="rates">
-    <div class="sample" id="sample">
-      <div>
-        <h3>Start a project</h3>
-        <p>Send a link to your channel, product or role. Project rates on request; paid test available
-          so quality is judged on real work.</p>
-        <p class="steps">1 · YOU SEND THE BRIEF<br>2 · WE AGREE SCOPE &amp; RATE<br>3 · PAID TEST OR PROJECT STARTS</p>
-      </div>
-      <form id="sampleForm">
-        <label>Your name
-          <input name="name" autocomplete="name" placeholder="e.g. Alex from TechDaily" required>
-        </label>
-        <label>What do you need?
-          <select name="service">
-            <option>Video editing project</option>
-            <option>UI/UX design project</option>
-            <option>Thumbnail design</option>
-            <option>Support / community role</option>
-            <option>Something else</option>
-          </select>
-        </label>
-        <label>Channel, product or role link
-          <input name="link" type="url" placeholder="https://…" inputmode="url">
-        </label>
-        <label>Anything I should know?
-          <textarea name="details" placeholder="Audience, style you like, deadline…"></textarea>
-        </label>
-        <div class="form-actions">
-          <button class="btn accent" type="submit">Email Samuel →</button>
-          <button class="btn ghost" type="button" id="copyBtn" style="border-color:var(--bg);color:var(--bg)">Copy message</button>
-        </div>
-        <p class="form-note">Opens your email app with the message ready — nothing is sent until you press send.</p>
-        <p id="copyMsg" aria-live="polite"></p>
-      </form>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer id="contact">
-    <div class="foot">
-      <p class="big">One link, all the proof. Let's talk.</p>
-      <div class="foot-links">
-        <button id="copyEmail" type="button">Copy email — ajayisamueltomiwa@yahoo.com</button>
-        <a href="https://www.linkedin.com/in/ajayitomiwa" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a href="https://github.com/Ayomikun0x" target="_blank" rel="noopener">GitHub — Ayomikun0x ↗</a>
-        <a href="https://www.youtube.com/@TheMissingFrameTrueCrime" target="_blank" rel="noopener">YouTube — The Missing Frame ↗</a>
-      </div>
-    </div>
-    <p class="fine">SAMUEL AJAYI · LAGOS, NIGERIA · REMOTE / HYBRID · SURVEYED &amp; MEASURED, NOT ESTIMATED</p>
-  </footer>
+<div class="wrap"><div class="final rv" id="contact">
+<p class="sec-no" style="color:#181106">04 — START A PROJECT</p>
+<h2>Send the brief.<br>Judge the work.</h2>
+<p>Video editor + UI/UX designer for fintech and creator teams. Project rates on request; paid test available so quality is judged on real work.</p>
+<div class="cta"><a class="btn primary" href="mailto:ajayisamueltomiwa@yahoo.com">ajayisamueltomiwa@yahoo.com</a><a class="btn" href="https://www.linkedin.com/in/ajayitomiwa">LinkedIn ↗</a></div>
+</div>
+<footer><span>© 2026 SAMUEL AJAYI · LAGOS, NIGERIA</span><span>VIDEO · UI/UX · OPERATIONS</span></footer></div>
 </main>
-
 <script>
-// Survey-plot points
-var points=[
- ["Support & operations","2,549 user account issues resolved at IXS Swap — full details collected, every case recorded and followed through to resolution."],
- ["Community & social","A year running Trippy Trunkz's community and a year of social content at Manekine Ko Labs — consistent, behind the scenes."],
- ["Video editing & design","Shorts, Reels, an 11:43 educational lesson and thumbnails — hooks, captions, SFX, green-screen and infographics in CapCut, Canva, Illustrator and Photoshop."],
- ["Builds & data","Chef Padi, a 2,010-pool survivorship backtest and The Relay — small tools built, tested and shipped in the open."]
-];
-var readout=document.getElementById('readout');
-function setPoint(i){
-  document.querySelectorAll('.plot .pt').forEach(function(p){
-    p.classList.toggle('active',+p.dataset.pt===i);
-  });
-  readout.innerHTML='<strong></strong><span></span>';
-  readout.querySelector('strong').textContent=points[i][0];
-  readout.querySelector('span').textContent=points[i][1];
-}
-document.querySelectorAll('.plot .pt').forEach(function(p){
-  p.addEventListener('click',function(){setPoint(+p.dataset.pt)});
-  p.addEventListener('keydown',function(e){
-    if(e.key==='Enter'||e.key===' '){e.preventDefault();setPoint(+p.dataset.pt)}
-  });
-});
-
-// Work filter
-document.querySelectorAll('.filters button').forEach(function(btn){
-  btn.addEventListener('click',function(){
-    document.querySelectorAll('.filters button').forEach(function(b){
-      b.setAttribute('aria-pressed',b===btn?'true':'false');
-    });
-    var f=btn.dataset.filter;
-    document.querySelectorAll('#workList .job').forEach(function(job){
-      job.hidden=!(f==='all'||job.dataset.cat.split(' ').indexOf(f)>-1);
-    });
-  });
-});
-
-// Sample request -> mailto / copy
-var form=document.getElementById('sampleForm');
-function message(){
-  var d=new FormData(form);
-  var lines=['Hi Samuel,','',
-    'I\'d like: '+d.get('service')];
-  if(d.get('link'))lines.push('Link: '+d.get('link'));
-  if(d.get('details'))lines.push('','Details: '+d.get('details'));
-  lines.push('','Thanks,',d.get('name')||'');
-  return lines.join('\n');
-}
-form.addEventListener('submit',function(e){
-  e.preventDefault();
-  var d=new FormData(form);
-  var subject=encodeURIComponent(d.get('service')+' — from '+(d.get('name')||'your portfolio'));
-  var a=document.createElement('a');
-  a.href='mailto:ajayisamueltomiwa@yahoo.com?subject='+subject+'&body='+encodeURIComponent(message());
-  document.body.appendChild(a);a.click();a.remove();
-});
-function copyText(text,done){
-  if(navigator.clipboard&&navigator.clipboard.writeText){
-    navigator.clipboard.writeText(text).then(done,function(){fallback()});
-  }else fallback();
-  function fallback(){
-    var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);
-    ta.select();try{document.execCommand('copy')}catch(e){}ta.remove();done();
-  }
-}
-document.getElementById('copyBtn').addEventListener('click',function(){
-  copyText(message(),function(){
-    document.getElementById('copyMsg').textContent='MESSAGE COPIED — PASTE IT INTO ANY EMAIL OR DM.';
-  });
-});
-document.getElementById('copyEmail').addEventListener('click',function(){
-  var btn=this;
-  copyText('ajayisamueltomiwa@yahoo.com',function(){
-    btn.textContent='Copied — ajayisamueltomiwa@yahoo.com';
-    setTimeout(function(){btn.textContent='Copy email — ajayisamueltomiwa@yahoo.com'},2500);
-  });
-});
-</script>
-</body>
-</html>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelector('.facade').addEventListener('click',e=>{const b=e.currentTarget;b.outerHTML='<div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1" title="Jennifer Kesse film" allowfullscreen allow="autoplay;encrypted-media"></iframe></div>'});
+setTimeout(()=>document.querySelectorAll('.rv').forEach(el=>el.classList.add('in')),2800);
+const n=document.querySelector('[data-n]'),target=+n.dataset.n;let t0;
+const step=t=>{t0??=t;const p=Math.min((t-t0)/1400,1);n.textContent=Math.round(target*(1-Math.pow(1-p,3))).toLocaleString();if(p<1)requestAnimationFrame(step)};
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){requestAnimationFrame(step);o.disconnect()}}).observe(n);
+</script></body></html>
