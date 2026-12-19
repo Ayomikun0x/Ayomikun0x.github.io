@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RateLock — fintech UI/UX prototype</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:#08201a;color:#e9f2ed}
+.wrap{max-width:1120px;margin:auto;padding:48px 20px 72px}.eyebrow{color:#ffb000;font:700 13px ui-monospace,monospace;letter-spacing:.12em}
+h1{font-size:clamp(44px,7vw,84px);line-height:.95;letter-spacing:-.05em;margin:14px 0}.lede{color:#b7cdbf;font-size:19px;max-width:68ch}
+.grid{display:grid;grid-template-columns:1fr 420px;gap:48px;align-items:start;margin-top:42px}.notes{display:grid;gap:16px}
+.note{border-top:2px solid #2b574a;padding-top:16px}.note b{display:block;font-size:20px}.note p{color:#b7cdbf;margin:6px 0}
+.phone{background:#f7f3e8;color:#12211d;border-radius:44px;padding:26px;box-shadow:0 30px 80px #0008;min-height:760px}
+.top{display:flex;justify-content:space-between;align-items:center}.brand{color:#0b7563;font-weight:900;font-size:22px}.step{color:#5d7067;font-family:ui-monospace,monospace}
+.progress{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0}.progress i{height:6px;border-radius:99px;background:#d8d2c2}.progress i.on{background:#0b7563}
+h2{font-size:38px;line-height:1.05;letter-spacing:-.04em;margin:10px 0 24px}.card{background:#fff;border:1px solid #ddd6c6;border-radius:24px;padding:20px;margin:14px 0}
+.card.green{background:#e8f4ee;border-color:#8fd2bd}.label{font:700 12px ui-monospace,monospace;letter-spacing:.1em;color:#5d7067}
+.amount{display:flex;justify-content:space-between;align-items:center;gap:12px}.amount strong{font-size:42px;letter-spacing:-.04em}.cur{background:#e7eee6;color:#0b7563;font-weight:900;border-radius:99px;padding:7px 13px}
+input[type=number]{width:220px;border:0;background:transparent;font:900 42px inherit;letter-spacing:-.04em;color:inherit;padding:0}input:focus{outline:3px solid #ffb000;border-radius:8px}
+.rows{display:grid;gap:12px;margin:22px 2px}.row{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #ddd6c6;padding-bottom:10px}.row span{color:#5d7067}
+.lock{display:inline-block;background:#fff1cc;color:#7a4d00;border-radius:99px;padding:10px 16px;font:700 14px ui-monospace,monospace}
+button{width:100%;border:0;border-radius:20px;padding:18px;background:#0b7563;color:#fff;font:800 18px inherit;cursor:pointer;margin-top:18px}button:disabled{background:#9db4aa;cursor:not-allowed}
+button.secondary{background:#fff;color:#12211d;border:1px solid #ddd6c6}.warn{background:#fff8e2;border-color:#eec969}.person{display:flex;gap:16px;align-items:center}.avatar{width:72px;height:72px;border-radius:50%;background:#0b7563;color:#fff;display:grid;place-items:center;font-weight:900;font-size:24px;flex:none}
+.muted{color:#5d7067}.check{display:flex;gap:12px;align-items:flex-start;font-weight:700;margin:20px 2px}.check input{width:24px;height:24px;accent-color:#0b7563;flex:none}
+.dark{background:#12211d;color:#fff;border-color:#12211d}.dark .label{color:#b7cdbf}.eta{background:#ffb000;color:#12211d;border-radius:99px;padding:7px 12px;font-weight:900}
+.timeline{display:grid;gap:0;margin:24px 0}.event{display:grid;grid-template-columns:42px 1fr;gap:14px;position:relative;padding-bottom:28px}.event:before{content:"";position:absolute;left:20px;top:42px;bottom:0;width:4px;background:#0b7563}.event:last-child:before{display:none}
+.dot{width:42px;height:42px;border-radius:50%;background:#0b7563;color:#fff;display:grid;place-items:center;font-weight:900;z-index:1}.dot.wait{background:#fff;border:4px solid #ffb000;color:#ffb000}
+.event b{display:block;font-size:19px}.event span{color:#5d7067}.actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}.hidden{display:none}
+@media(max-width:860px){.grid{grid-template-columns:1fr}.phone{max-width:460px;margin:auto;width:100%}}
+</style></head><body><main class="wrap">
+<p class="eyebrow">FINTECH UI/UX · ORIGINAL CONCEPT · 19 DEC 2026</p>
+<h1>RateLock.<br>Send money without the surprise.</h1>
+<p class="lede">A three-step transfer flow built around the moments that create support tickets: unclear totals, recipient-name doubt, and “where is my money?”</p>
+<div class="grid"><section class="notes">
+<div class="note"><b>01 · Total before trust</b><p>Converted amount, fee, exchange rate and total debit stay on the quote screen. Try changing the send amount.</p></div>
+<div class="note"><b>02 · Name match, human check</b><p>The bank match is shown, but a similar spelling still asks the sender to confirm the last four digits.</p></div>
+<div class="note"><b>03 · Support with context</b><p>Reference, locked rate, timeline and ETA travel into help, so the user does not repeat the story.</p></div>
+<div class="note"><b>Honest label</b><p>Original concept work. Fictional recipient, bank details, rate and reference; no client claim.</p></div>
+</section>
+<section class="phone" aria-label="RateLock interactive prototype">
+<div class="top"><span class="brand">RateLock</span><span class="step" id="stepLabel">1 of 3</span></div>
+<div class="progress"><i class="on"></i><i></i><i></i></div>
+
+<div id="screen1">
+<h2>Quote first.<br>No hidden maths.</h2>
+<div class="card"><span class="label">YOU SEND</span><div class="amount"><span>₦<input id="send" type="number" min="10000" step="1000" value="500000" aria-label="Amount in naira"></span><span class="cur">NGN</span></div></div>
+<div class="card green"><span class="label">THEY RECEIVE</span><div class="amount"><strong id="receive" aria-live="polite">$312.46</strong><span class="cur">USD</span></div></div>
+<div class="rows">
+<div class="row"><span>Converted amount</span><b id="converted">₦498,750</b></div>
+<div class="row"><span>Transfer fee</span><b>₦1,250</b></div>
+<div class="row"><span>Exchange rate</span><b>1 USD = ₦1,596.20</b></div>
+<div class="row"><span>Total debit</span><b id="total">₦500,000</b></div></div>
+<span class="lock">● RATE LOCKED · <span id="timer">04:59</span></span>
+<button data-next="2">Continue to recipient</button>
+</div>
+
+<div id="screen2" class="hidden">
+<h2>Is this the<br>right person?</h2>
+<div class="card person"><div class="avatar">AO</div><div><b style="font-size:24px">Adaeze Okafor</b><div class="muted">Chase Bank · •••• 4821</div><div style="color:#0b7563;font-weight:800;margin-top:6px">Bank name match confirmed</div></div></div>
+<div class="card warn"><span class="label">CHECK THE SPELLING</span>
+<div class="rows"><div class="row"><span>You entered</span><b>Adaeze O.</b></div><div class="row"><span>Bank record</span><b>Adaeze Okafor</b></div></div>
+<p>Similar names can still be the wrong account. Confirm the last 4 digits with the recipient.</p></div>
+<label class="check"><input id="confirm" type="checkbox"> I confirmed these details with Adaeze.</label>
+<button id="sendBtn" data-next="3" disabled>Review and send</button>
+<button class="secondary" data-next="1">Back to quote</button>
+</div>
+
+<div id="screen3" class="hidden">
+<h2>On its way.<br>Nothing to guess.</h2>
+<div class="card dark"><span class="label">ADAEZE RECEIVES</span><div class="amount"><strong id="finalReceive">$312.46</strong><span class="eta">ETA 18 MIN</span></div><div>Reference RL-8421 · Rate locked</div></div>
+<div class="timeline">
+<div class="event"><div class="dot">✓</div><div><b>Payment received</b><span id="debitLine">₦500,000 debited · 9:41</span></div></div>
+<div class="event"><div class="dot">✓</div><div><b>Converted at locked rate</b><span>1 USD = ₦1,596.20 · 9:43</span></div></div>
+<div class="event"><div class="dot wait">●</div><div><b>Payout to Chase Bank</b><span>Expected by 10:01</span></div></div></div>
+<p class="muted">Support sees this timeline — no repeat story.</p>
+<div class="actions"><button class="secondary">Receipt</button><button class="secondary" style="color:#0b7563">Get help</button></div>
+<button class="secondary" data-next="1">Restart prototype</button>
+</div>
+</section></div>
+<section style="margin-top:56px"><p class="eyebrow">EDGE STATES</p><h2 style="color:#fff">Designed for the awkward moments too.</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px">
+<div class="note"><b>Rate expires</b><p>Quote refreshes before debit. The old total is crossed out, the new total needs a fresh tap — never a silent change.</p></div>
+<div class="note"><b>Name mismatch</b><p>Send stays blocked, the differing name parts are highlighted, and “ask recipient to confirm” is the primary action.</p></div>
+<div class="note"><b>Payout delayed</b><p>ETA changes with a reason, reference stays visible, and help opens with the full timeline already attached.</p></div>
+</div></section></main>
+<script>
+const rate=1596.20, fee=1250, fmt=n=>'₦'+Math.round(n).toLocaleString('en-NG');
+const send=document.querySelector('#send');
+function quote(){const total=Math.max(10000,+send.value||0), converted=Math.max(0,total-fee), usd=converted/rate;
+document.querySelector('#receive').textContent='$'+usd.toFixed(2);
+document.querySelector('#finalReceive').textContent='$'+usd.toFixed(2);
+document.querySelector('#converted').textContent=fmt(converted);
+document.querySelector('#total').textContent=fmt(total);
+document.querySelector('#debitLine').textContent=fmt(total)+' debited · 9:41';}
+send.addEventListener('input',quote);quote();
+let left=299;setInterval(()=>{left=left>0?left-1:299;document.querySelector('#timer').textContent=String(Math.floor(left/60)).padStart(2,'0')+':'+String(left%60).padStart(2,'0')},1000);
+document.querySelector('#confirm').addEventListener('change',e=>document.querySelector('#sendBtn').disabled=!e.target.checked);
+document.querySelectorAll('[data-next]').forEach(b=>b.addEventListener('click',()=>{const n=b.dataset.next;
+[1,2,3].forEach(i=>document.querySelector('#screen'+i).classList.toggle('hidden',i!=n));
+document.querySelector('#stepLabel').textContent=n+' of 3';
+document.querySelectorAll('.progress i').forEach((el,i)=>el.classList.toggle('on',i<n));}));
+</script></body></html>
