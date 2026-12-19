@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Samuel Ajayi — customer support, community management, video editing, UI/UX case studies and small tools. Lagos-based, remote/hybrid.">
+<meta name="description" content="Samuel Ajayi — video editor and UI/UX designer for fintech and creator teams, backed by 2 years customer/community operations. Lagos-based, remote/hybrid.">
 <link rel="icon" href="data:,">
-<title>Samuel Ajayi — Support, Community, Video, UI/UX, Builds</title>
+<title>Samuel Ajayi — Video Editor & UI/UX Designer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -30,6 +30,7 @@ body{margin:0;background:var(--bg);color:var(--ink);
   background-size:56px 56px;background-position:center top}
 body::before{content:"";position:fixed;inset:0;background:var(--bg);opacity:.86;pointer-events:none;z-index:-1}
 a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
 .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
 .mono{font-family:"IBM Plex Mono",monospace}
 
@@ -52,7 +53,7 @@ nav a:hover{background:var(--teal-soft)}
 .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;padding:64px 0 52px;align-items:center}
 .coords{font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.08em;color:var(--teal);font-weight:600}
 h1{font-size:clamp(3rem,8.5vw,6.2rem);line-height:.94;letter-spacing:-.045em;margin:14px 0 10px;font-weight:900}
-h1 .surname{color:transparent;-webkit-text-stroke:2px var(--ink)}
+h1 .surname{color:var(--teal)}
 .role-line{font-size:clamp(1.25rem,2.6vw,1.7rem);font-weight:700;letter-spacing:-.02em;line-height:1.25;max-width:34ch}
 .role-line em{font-style:normal;color:var(--accent)}
 .lede{color:var(--muted);font-size:1.06rem;max-width:56ch;margin:18px 0 26px}
@@ -198,7 +199,10 @@ footer{margin-top:72px;border-top:1.5px solid var(--ink);padding:40px 0 56px}
   .rates{grid-template-columns:1fr 1fr}
   .job{grid-template-columns:38px 1fr}
   .job .go{grid-column:2;justify-self:start}
-  nav{order:3;width:100%;margin-left:0}
+  nav{order:3;width:100%;margin-left:0;flex-wrap:nowrap;overflow-x:auto}
+  nav a{white-space:nowrap}
+  .avail{display:none}
+  .hero{padding-top:30px}
   .avail{margin-left:auto}
 }
 @media (max-width:480px){
@@ -214,8 +218,7 @@ footer{margin-top:72px;border-top:1.5px solid var(--ink);padding:40px 0 56px}
   <div class="wrap bar">
     <a class="brand" href="#top"><i>SA</i> Samuel Ajayi</a>
     <nav aria-label="Sections">
-      <a href="#proof">Proof</a><a href="#work">Work</a><a href="#watch">Watch</a><a href="#design">UI/UX</a>
-      <a href="#rates">Rates</a><a href="#contact">Contact</a>
+      <a href="#watch">Watch</a><a href="#design">UI/UX</a><a href="#work">Experience</a><a href="#tools">Tools</a><a href="#contact">Contact</a>
     </nav>
     <span class="avail"><b></b> AVAILABLE · REMOTE / HYBRID</span>
   </div>
@@ -228,20 +231,16 @@ footer{margin-top:72px;border-top:1.5px solid var(--ink);padding:40px 0 56px}
     <div>
       <p class="coords">LAGOS, NIGERIA · 6.5244° N, 3.3792° E · WORKING REMOTE</p>
       <h1>Samuel<br><span class="surname">Ajayi</span></h1>
-      <p class="role-line">I keep <em>users, communities and channels</em> moving.</p>
-      <p class="lede">Two years of customer-facing and community work — 2,549 support cases resolved at a
-        fintech, communities run day to day, video editing for Shorts, Reels, lessons and thumbnails, UI/UX case studies and product design projects,
-        and a faceless video channel produced end to end. Surveying graduate, so records are structured,
-        follow-through is tracked, and nothing is left half-measured.</p>
+      <p class="role-line">I edit <em>top quality videos</em> and design product flows people can actually follow.</p>
+      <p class="lede">Samuel Ajayi — Lagos-based, remote/hybrid. Faceless true-crime films, engineering Shorts, Reels and lesson edits; fintech/product UI/UX case studies with prototypes; and 2,549 customer cases resolved with structured follow-through.</p>
       <div class="cta">
-        <a class="btn primary" href="#proof">See the proof ↓</a>
-        <a class="btn accent" href="#sample">Request a free sample</a>
+        <a class="btn primary" href="#watch">Watch video work ↓</a>
+        <a class="btn accent" href="#design">View UI/UX case studies</a>
+        <a class="btn ghost" href="mailto:ajayisamueltomiwa@yahoo.com">Email Samuel</a>
       </div>
       <div class="hero-links">
         <a href="https://www.linkedin.com/in/ajayitomiwa" target="_blank" rel="noopener">LinkedIn ↗</a>
         <a href="https://github.com/Ayomikun0x" target="_blank" rel="noopener">GitHub ↗</a>
-        <a href="https://www.youtube.com/@TheMissingFrameTrueCrime" target="_blank" rel="noopener">The Missing Frame ↗</a>
-        <a href="https://www.facebook.com/Wiseandwelldaily" target="_blank" rel="noopener">Wise &amp; Well on Facebook ↗</a>
         <a href="mailto:ajayisamueltomiwa@yahoo.com">ajayisamueltomiwa@yahoo.com</a>
       </div>
     </div>
@@ -283,23 +282,109 @@ footer{margin-top:72px;border-top:1.5px solid var(--ink);padding:40px 0 56px}
   <div class="proof" id="proof">
     <div><b>2,549</b><span>user account issues resolved at IXS Swap</span></div>
     <div><b>2 yrs</b><span>continuous community &amp; customer-facing work</span></div>
-    <div><b>8<sup> dishes</sup></b><span>Chef Padi recipe assistant, English &amp; Pidgin</span></div>
-    <div><b>2,010</b><span>Solana pools pooled &amp; analysed in a survivorship backtest</span></div>
+    <div><b>7</b><span>video projects — films, Shorts, Reels, lesson &amp; thumbnails</span></div>
+    <div><b>7</b><span>UI/UX case studies across fintech, food, data &amp; support</span></div>
   </div>
+
+  <!-- WATCH -->
+  <section id="watch">
+    <div class="sec-head"><span class="no">01</span><h2>Watch the video work</h2></div>
+    <p class="sec-sub">Video projects, openable in one tap: Measure Twice, Build Once engineering Shorts, short-form reel edits and an educational lesson edit, published Facebook Reels and The Missing Frame true-crime film, plus thumbnails — hooks, captions, pacing, SFX and clean delivery throughout.</p>
+
+    <h3 style="margin:10px 0 6px">Video projects — reels, lesson edit &amp; published films</h3>
+    <p class="sec-sub">Short-form and educational editing delivered to brief and deadline, plus published engineering, story and true-crime video projects.</p>
+    <div class="showcase">
+      <article><img loading="lazy" src="assets/measure-twice-bridge.svg" alt="Measure Twice, Build Once bridge engineering Short"><div class="cap"><b>Measure Twice, Build Once — Bridge</b><span>3D cutaway engineering Short: “2cm off and this bridge never meets.” Surveying precision, alignment and load path explained in a vertical short-form edit · Dec 2026</span><br><a href="https://www.tiktok.com/@aipaysoff/video/7721110412778835222" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Watch on TikTok ↗</a><br><a href="https://www.facebook.com/reel/1462516502617767" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Watch on Facebook ↗</a></div></article>
+      <article><img loading="lazy" src="assets/missing-frame-jennifer-kesse.svg" alt="The Missing Frame Jennifer Kesse true-crime film"><div class="cap"><b>The Missing Frame — Jennifer Kesse</b><span>Featured faceless true-crime long-form film: real visuals only, narration-synced image holds, script, voice, edit and thumbnail produced end to end · Dec 2026</span><br><a href="https://youtu.be/NL19luDlc9A" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Watch the film on YouTube ↗</a><br><a href="https://www.youtube.com/@TheMissingFrameTrueCrime" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">The Missing Frame ↗</a></div></article>
+      <article><img loading="lazy" src="assets/verdant-lesson12.svg" alt="Lesson 12 educational video edit"><div class="cap"><b>Educational lesson — Pollution &amp; Environmental Conservation</b><span>11:43 long-form · green-screen composite, timed infographics, corrected captions, practice questions with answer reveals · Dec 2026</span><br><a href="https://drive.google.com/drive/folders/1WF9DDkV4KCpjJVxJHDncY6w0VQ-olWyA?usp=drive_link" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Watch on Google Drive ↗</a></div></article>
+      <article><img loading="lazy" src="assets/reel-miss-your-ex.svg" alt="Comedy reel edit with word-by-word captions"><div class="cap"><b>Instagram comedy reels — short-form edits</b><span>Word-by-word captions, zooms, SFX/music, comedic timing and hooks matched to reference edits · Dec 2026</span><br><a href="https://drive.google.com/drive/folders/13gcDC8G3-pqd6KRCzCkPGX19322N3JJC" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Watch the reels on Google Drive ↗</a></div></article>
+      <article><img loading="lazy" src="assets/wise-well-tuesday-soup.svg" alt="Measure Twice, Build Once Tuesday Soup Facebook Reel"><div class="cap"><b>Measure Twice, Build Once — “Tuesday Soup” (archive Episode 1)</b><span>Daily story Reel for a US/UK 50+ audience on Facebook: script, warm voiceover, animated scenes and synced captions · Dec 2026</span><br><a href="https://www.facebook.com/reel/29328543270122151" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Watch the Reel on Facebook ↗</a><br><a href="https://www.facebook.com/Wiseandwelldaily" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Measure Twice, Build Once on Facebook ↗</a></div></article>
+      <article><img loading="lazy" src="assets/wise-well-porch-light.svg" alt="Measure Twice, Build Once The Porch Light Facebook Reel"><div class="cap"><b>Measure Twice, Build Once — “The Porch Light” (archive Episode 2)</b><span>Daily story Reel for a US/UK 50+ audience on Facebook: script, warm voiceover, animated scenes and synced captions, with a stronger first-two-seconds hook · Dec 2026</span><br><a href="https://www.facebook.com/reel/2612176665951229" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Watch the Reel on Facebook ↗</a><br><a href="https://www.facebook.com/Wiseandwelldaily" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Measure Twice, Build Once on Facebook ↗</a></div></article>
+      <article><img loading="lazy" src="assets/01-seven-ways.svg" alt="YouTube thumbnail design project"><div class="cap"><b>Thumbnails — Canva / Illustrator / Photoshop</b><span>Designed to be read at phone size, with before/after redesigns · Dec 2026</span><br><a href="assets/01-seven-ways.svg" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">View thumbnail board ↗</a></div></article>
+    </div>
+
+  </section>
+
+  <!-- DESIGN / UI-UX -->
+  <section id="design">
+    <div class="sec-head"><span class="no">02</span><h2>UI/UX case studies</h2></div>
+    <p class="sec-sub">Product design case studies across fintech, food, data and community products.
+      Each board shows the problem, a three-screen flow, and the design decision
+      behind every screen. Tap a board to view it full size.</p>
+    <div class="cases">
+      <article class="case featured">
+        <a href="assets/uiux-ratelock.svg" target="_blank" rel="noopener"><img src="assets/uiux-ratelock.svg" alt="RateLock fintech UI/UX case study board: transparent quote, recipient verification and payout tracking" loading="lazy"></a>
+        <div class="cap"><span class="badge">FINTECH UI/UX · CASE STUDY</span>
+        <b>RateLock — send money without the surprise</b>
+        <span>Transparent quote with fee, locked rate and total debit on one screen, recipient
+          name-match with a human confirmation check, and payout tracking that carries its
+          timeline into support.</span>
+        <a href="assets/ratelock-prototype.html" target="_blank" rel="noopener">Interactive prototype ↗</a></div>
+      </article>
+      <article class="case">
+        <a href="assets/uiux-supportops.svg" target="_blank" rel="noopener"><img src="assets/uiux-supportops.svg" alt="SupportOps customer case command centre UI/UX case study board" loading="lazy"></a>
+        <div class="cap"><span class="badge">UI/UX CASE STUDY · SUPPORT OPERATIONS</span>
+        <b>SupportOps — customer case command centre</b>
+        <span>Triage queue sorted by SLA risk and detail completeness, one case timeline from first
+          message to resolution, and escalation handoff with QA guardrails. Built from 2,549
+          resolved account cases.</span>
+        <a href="assets/uiux-supportops.svg" target="_blank" rel="noopener">View case-study board ↗</a></div>
+      </article>
+      <article class="case">
+        <a href="assets/uiux-chef-padi.svg" target="_blank" rel="noopener"><img src="assets/uiux-chef-padi.svg" alt="Chef Padi UI/UX case study board: language first, ingredient check, one step at a time" loading="lazy"></a>
+        <div class="cap"><span class="badge">UI/UX CASE STUDY · PRODUCT DESIGN</span>
+        <b>Chef Padi — WhatsApp recipe flow</b>
+        <span>Language first (English/Pidgin locked in one tap), ingredients checked before cooking,
+          one short step at a time with a voice note for busy hands. Designed for low-data phones
+          and first-time users.</span>
+        <a href="https://github.com/Ayomikun0x/chef-padi" target="_blank" rel="noopener">Repo ↗</a></div>
+      </article>
+
+
+      <article class="case">
+        <a href="assets/uiux-salary-or-gamble.svg" target="_blank" rel="noopener"><img src="assets/uiux-salary-or-gamble.svg" alt="Salary or Gamble UI/UX case study board" loading="lazy"></a>
+        <div class="cap"><span class="badge">UI/UX CASE STUDY · PRODUCT DESIGN</span>
+        <b>Salary or Gamble? — token-salary stress test</b>
+        <span>Paste the offer, see median and worst month side by side — and a refusal screen when
+          denomination or vesting is missing, because a guessed verdict is worse than none.</span>
+        <a href="https://github.com/Ayomikun0x/salary-or-gamble" target="_blank" rel="noopener">Repo ↗</a></div>
+      </article>
+      <article class="case">
+        <a href="assets/uiux-surveyors-map.svg" target="_blank" rel="noopener"><img src="assets/uiux-surveyors-map.svg" alt="Surveyor's Map of Solana UI/UX case study board" loading="lazy"></a>
+        <div class="cap"><span class="badge">UI/UX CASE STUDY · PRODUCT DESIGN</span>
+        <b>Surveyor's Map of Solana — read it like land</b>
+        <span>Tokens as parcels: area is market cap, elevation is turnover, missing data hatched
+          "unsurveyed" instead of guessed, with a dated daily change log.</span>
+        <a href="https://github.com/Ayomikun0x/surveyors-map-of-solana" target="_blank" rel="noopener">Repo ↗</a></div>
+      </article>
+      <article class="case">
+        <a href="assets/uiux-honest-backtester.svg" target="_blank" rel="noopener"><img src="assets/uiux-honest-backtester.svg" alt="Honest Backtester UI/UX case study board" loading="lazy"></a>
+        <div class="cap"><span class="badge">UI/UX CASE STUDY · PRODUCT DESIGN</span>
+        <b>Honest Backtester — median before mean</b>
+        <span>Birth cohort frozen with dead pools kept in, results shown with and without
+          survivorship bias, and the cost mechanism explained on the result screen.</span>
+        <a href="https://github.com/Ayomikun0x/solana-survivorship" target="_blank" rel="noopener">Repo ↗</a></div>
+      </article>
+      <article class="case">
+        <a href="assets/uiux-the-relay.svg" target="_blank" rel="noopener"><img src="assets/uiux-the-relay.svg" alt="The Relay UI/UX case study board" loading="lazy"></a>
+        <div class="cap"><span class="badge">UI/UX CASE STUDY · PRODUCT DESIGN</span>
+        <b>The Relay — show the agent's work</b>
+        <span>A living novel by strangers: guardrails while writing, then a visible agent trace —
+          moderation, continuity, stitching, publishing — instead of a black box.</span>
+        <a href="https://github.com/Ayomikun0x/the-relay" target="_blank" rel="noopener">Repo ↗</a></div>
+      </article>
+    </div>
+  </section>
 
   <!-- WORK -->
   <section id="work">
-    <div class="sec-head"><span class="no">01</span><h2>The work, on record</h2></div>
-    <p class="sec-sub">Roles held, channels run and things built — filter by what you're hiring for.
-      Dates and numbers are as they stand; gaps are stated plainly further down.</p>
+    <div class="sec-head"><span class="no">03</span><h2>Experience on record</h2></div>
+    <p class="sec-sub">Two years continuous customer/community operations behind the creative work — structured records, follow-through and escalation with details already gathered.</p>
 
     <div class="filters" role="group" aria-label="Filter work">
       <button data-filter="all" aria-pressed="true">Everything</button>
       <button data-filter="support" aria-pressed="false">Support &amp; Ops</button>
       <button data-filter="community" aria-pressed="false">Community &amp; Social</button>
-      <button data-filter="video" aria-pressed="false">Video &amp; Design</button>
-      <button data-filter="build" aria-pressed="false">Builds &amp; Data</button>
-      <button data-filter="design" aria-pressed="false">UI/UX Design</button>
     </div>
 
     <div class="work" id="workList">
@@ -336,83 +421,6 @@ footer{margin-top:72px;border-top:1.5px solid var(--ink);padding:40px 0 56px}
           <div class="tags"><span>social media</span><span>content planning</span><span>graphics</span><span>scheduling</span></div>
         </div>
       </article>
-
-      <article class="job" data-cat="video">
-        <span class="idx">A.04</span>
-        <div>
-          <h3>The Missing Frame — faceless true-crime YouTube channel</h3>
-          <p class="meta">OWN CHANNEL · 2026 — PRESENT</p>
-          <p>Faceless true-crime films produced end to end: research, script, voice, edit and thumbnail. Real visuals only, with narration-synced image holds so every frame matches the exact line being spoken.</p>
-          <div class="tags"><span>CapCut</span><span>Premiere / After Effects</span><span>true crime</span><span>narration sync</span><span>thumbnails</span><span>faceless</span></div>
-        </div>
-        <a class="go" href="#watch">Watch ↓</a>
-      </article>
-
-      <article class="job" data-cat="build design">
-        <span class="idx">A.05</span>
-        <div>
-          <h3>Chef Padi — Nigerian recipe assistant</h3>
-          <p class="meta">OPEN SOURCE · GITHUB · UI/UX CASE STUDY ↓</p>
-          <p>Eight dishes — jollof rice, egusi, efo riro, pepper soup and more — with step-by-step
-            guidance in English and Pidgin. Structured recipe data, tested end to end. UI/UX case-study
-            board below: language first, ingredient check, one step at a time.</p>
-          <div class="tags"><span>UI/UX flow</span><span>English / Pidgin</span><span>structured data</span><span>tested</span></div>
-        </div>
-        <a class="go" href="#design">Case study ↓</a>
-      </article>
-
-      <article class="job" data-cat="build design">
-        <span class="idx">A.06</span>
-        <div>
-          <h3>Salary or Gamble? — token-salary stress test</h3>
-          <p class="meta">OPEN SOURCE · GITHUB · UI/UX CASE STUDY ↓</p>
-          <p>Paste a token-salary offer and see the median and worst month side by side — with a
-            refusal screen when denomination or vesting is missing, because a guessed verdict is
-            worse than none. UI/UX case-study board below.</p>
-          <div class="tags"><span>UI/UX flow</span><span>fintech</span><span>honest reporting</span></div>
-        </div>
-        <a class="go" href="#design">Case study ↓</a>
-      </article>
-
-      <article class="job" data-cat="build design">
-        <span class="idx">A.07</span>
-        <div>
-          <h3>Surveyor's Map of Solana — read it like land</h3>
-          <p class="meta">OPEN SOURCE · GITHUB · UI/UX CASE STUDY ↓</p>
-          <p>Tokens drawn as surveyed parcels: area is market cap, elevation is turnover, and missing
-            data is hatched "unsurveyed" instead of guessed, with a dated daily change log.
-            UI/UX case-study board below.</p>
-          <div class="tags"><span>UI/UX flow</span><span>data visualisation</span><span>GIS metaphor</span></div>
-        </div>
-        <a class="go" href="#design">Case study ↓</a>
-      </article>
-
-      <article class="job" data-cat="build design">
-        <span class="idx">A.08</span>
-        <div>
-          <h3>Honest Backtester — Solana survivorship</h3>
-          <p class="meta">DATA ANALYSIS · GITHUB · UI/UX CASE STUDY ↓</p>
-          <p>Pooled <b>2,010 token pools</b> and measured how long they actually survive — about 13%
-            were still alive at 48 hours, median lifetime around a minute. Reported with the cohort
-            caveats attached, not a single headline number. UI/UX case-study board below: median
-            before mean, bias gap shown.</p>
-          <div class="tags"><span>UI/UX flow</span><span>data analysis</span><span>backtesting</span><span>honest reporting</span></div>
-        </div>
-        <a class="go" href="#design">Case study ↓</a>
-      </article>
-
-      <article class="job" data-cat="build support design">
-        <span class="idx">A.09</span>
-        <div>
-          <h3>The Relay — hackathon build</h3>
-          <p class="meta">SUBMITTED · DEVPOST · UI/UX CASE STUDY ↓</p>
-          <p>A working product built and submitted under deadline, with a 99-second demo video
-            recorded and edited to show exactly what it does. UI/UX case-study board below:
-            guardrails while writing, then a visible agent trace instead of a black box.</p>
-          <div class="tags"><span>UI/UX flow</span><span>rapid build</span><span>demo video</span><span>deadline delivery</span></div>
-        </div>
-        <a class="go" href="#design">Case study ↓</a>
-      </article>
     </div>
 
     <div class="edu">
@@ -421,93 +429,17 @@ footer{margin-top:72px;border-top:1.5px solid var(--ink);padding:40px 0 56px}
     </div>
   </section>
 
-  <!-- WATCH -->
-  <section id="watch">
-    <div class="sec-head"><span class="no">02</span><h2>Watch the video work</h2></div>
-    <p class="sec-sub">Video projects, openable in one tap: Measure Twice, Build Once engineering Shorts, short-form reel edits and an educational lesson edit, published Facebook Reels and The Missing Frame true-crime film, plus thumbnails — hooks, captions, pacing, SFX and clean delivery throughout.</p>
-
-    <h3 style="margin:10px 0 6px">Video projects — reels, lesson edit &amp; published films</h3>
-    <p class="sec-sub">Short-form and educational editing delivered to brief and deadline, plus published engineering, story and true-crime video projects.</p>
-    <div class="showcase">
-      <article><img src="assets/measure-twice-bridge.svg" alt="Measure Twice, Build Once bridge engineering Short"><div class="cap"><b>Measure Twice, Build Once — Bridge</b><span>3D cutaway engineering Short: “2cm off and this bridge never meets.” Surveying precision, alignment and load path explained in a vertical short-form edit · Dec 2026</span><br><a href="https://www.tiktok.com/@aipaysoff/video/7721110412778835222" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Watch on TikTok ↗</a><br><a href="https://www.facebook.com/reel/1462516502617767" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Watch on Facebook ↗</a></div></article>
-      <article><img src="assets/missing-frame-jennifer-kesse.svg" alt="The Missing Frame Jennifer Kesse true-crime film"><div class="cap"><b>The Missing Frame — Jennifer Kesse</b><span>Featured faceless true-crime long-form film: real visuals only, narration-synced image holds, script, voice, edit and thumbnail produced end to end · Dec 2026</span><br><a href="https://youtu.be/NL19luDlc9A" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Watch the film on YouTube ↗</a><br><a href="https://www.youtube.com/@TheMissingFrameTrueCrime" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">The Missing Frame ↗</a></div></article>
-      <article><img src="assets/verdant-lesson12.svg" alt="Lesson 12 educational video edit"><div class="cap"><b>Educational lesson — Pollution &amp; Environmental Conservation</b><span>11:43 long-form · green-screen composite, timed infographics, corrected captions, practice questions with answer reveals · Dec 2026</span><br><a href="https://drive.google.com/drive/folders/1WF9DDkV4KCpjJVxJHDncY6w0VQ-olWyA?usp=drive_link" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Watch on Google Drive ↗</a></div></article>
-      <article><img src="assets/reel-miss-your-ex.svg" alt="Comedy reel edit with word-by-word captions"><div class="cap"><b>Instagram comedy reels — short-form edits</b><span>Word-by-word captions, zooms, SFX/music, comedic timing and hooks matched to reference edits · Dec 2026</span><br><a href="https://drive.google.com/drive/folders/13gcDC8G3-pqd6KRCzCkPGX19322N3JJC" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Watch the reels on Google Drive ↗</a></div></article>
-      <article><img src="assets/wise-well-tuesday-soup.svg" alt="Wise and Well Tuesday Soup Facebook Reel"><div class="cap"><b>Wise &amp; Well — “Tuesday Soup” (Episode 1)</b><span>Daily story Reel for a US/UK 50+ audience on Facebook: script, warm voiceover, animated scenes and synced captions · Dec 2026</span><br><a href="https://www.facebook.com/reel/29328543270122151" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Watch the Reel on Facebook ↗</a><br><a href="https://www.facebook.com/Wiseandwelldaily" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Wise &amp; Well Page ↗</a></div></article>
-      <article><img src="assets/wise-well-porch-light.svg" alt="Wise and Well The Porch Light Facebook Reel"><div class="cap"><b>Wise &amp; Well — “The Porch Light” (Episode 2)</b><span>Daily story Reel for a US/UK 50+ audience on Facebook: script, warm voiceover, animated scenes and synced captions, with a stronger first-two-seconds hook · Dec 2026</span><br><a href="https://www.facebook.com/reel/2612176665951229" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Watch the Reel on Facebook ↗</a><br><a href="https://www.facebook.com/Wiseandwelldaily" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Wise &amp; Well Page ↗</a></div></article>
-      <article><img src="assets/01-seven-ways.svg" alt="YouTube thumbnail design project"><div class="cap"><b>Thumbnails — Canva / Illustrator / Photoshop</b><span>Designed to be read at phone size, with before/after redesigns · $10 per thumbnail</span></div></article>
-    </div>
-
-    <h3 style="margin:34px 0 6px">Tools &amp; skills we work in</h3>
+  <!-- TOOLS -->
+  <section id="tools">
+    <div class="sec-head"><span class="no">04</span><h2>Tools &amp; skills</h2></div>
     <p class="sec-sub">Video: CapCut editing, hooks, captions, pacing, clipping, SFX/music, green-screen compositing and infographics. Design: UI/UX flows, wireframes, prototypes and case studies, plus Photoshop, Canva, Illustrator and CorelDRAW for thumbnails and graphics. Voice &amp; motion: ElevenLabs voiceover and Blender animation. Build &amp; test: Python, Node.js and APIs, automation, QA testing with test cases, bug reproduction and documentation. Operations: MS Office, Google Workspace, customer support, community management and structured case records.</p>
-  </section>
-
-  <!-- DESIGN / UI-UX -->
-  <section id="design">
-    <div class="sec-head"><span class="no">03</span><h2>UI/UX case studies</h2></div>
-    <p class="sec-sub">Product design case studies across fintech, food, data and community products.
-      Each board shows the problem, a three-screen flow, and the design decision
-      behind every screen. Tap a board to view it full size.</p>
-    <div class="cases">
-      <article class="case featured">
-        <a href="assets/uiux-chef-padi.svg" target="_blank" rel="noopener"><img src="assets/uiux-chef-padi.svg" alt="Chef Padi UI/UX case study board: language first, ingredient check, one step at a time" loading="lazy"></a>
-        <div class="cap"><span class="badge">UI/UX CASE STUDY · PRODUCT DESIGN</span>
-        <b>Chef Padi — WhatsApp recipe flow</b>
-        <span>Language first (English/Pidgin locked in one tap), ingredients checked before cooking,
-          one short step at a time with a voice note for busy hands. Designed for low-data phones
-          and first-time users.</span>
-        <a href="https://github.com/Ayomikun0x/chef-padi" target="_blank" rel="noopener">Repo ↗</a></div>
-      </article>
-      <article class="case">
-        <a href="assets/uiux-ratelock.svg" target="_blank" rel="noopener"><img src="assets/uiux-ratelock.svg" alt="RateLock fintech UI/UX case study board: transparent quote, recipient verification and payout tracking" loading="lazy"></a>
-        <div class="cap"><span class="badge">FINTECH UI/UX · CASE STUDY</span>
-        <b>RateLock — send money without the surprise</b>
-        <span>Transparent quote with fee, locked rate and total debit on one screen, recipient
-          name-match with a human confirmation check, and payout tracking that carries its
-          timeline into support.</span>
-        <a href="assets/ratelock-prototype.html" target="_blank" rel="noopener">Interactive prototype ↗</a></div>
-      </article>
-      <article class="case">
-        <a href="assets/uiux-salary-or-gamble.svg" target="_blank" rel="noopener"><img src="assets/uiux-salary-or-gamble.svg" alt="Salary or Gamble UI/UX case study board" loading="lazy"></a>
-        <div class="cap"><span class="badge">UI/UX CASE STUDY · PRODUCT DESIGN</span>
-        <b>Salary or Gamble? — token-salary stress test</b>
-        <span>Paste the offer, see median and worst month side by side — and a refusal screen when
-          denomination or vesting is missing, because a guessed verdict is worse than none.</span>
-        <a href="https://github.com/Ayomikun0x/salary-or-gamble" target="_blank" rel="noopener">Repo ↗</a></div>
-      </article>
-      <article class="case">
-        <a href="assets/uiux-surveyors-map.svg" target="_blank" rel="noopener"><img src="assets/uiux-surveyors-map.svg" alt="Surveyor's Map of Solana UI/UX case study board" loading="lazy"></a>
-        <div class="cap"><span class="badge">UI/UX CASE STUDY · PRODUCT DESIGN</span>
-        <b>Surveyor's Map of Solana — read it like land</b>
-        <span>Tokens as parcels: area is market cap, elevation is turnover, missing data hatched
-          "unsurveyed" instead of guessed, with a dated daily change log.</span>
-        <a href="https://github.com/Ayomikun0x/surveyors-map-of-solana" target="_blank" rel="noopener">Repo ↗</a></div>
-      </article>
-      <article class="case">
-        <a href="assets/uiux-honest-backtester.svg" target="_blank" rel="noopener"><img src="assets/uiux-honest-backtester.svg" alt="Honest Backtester UI/UX case study board" loading="lazy"></a>
-        <div class="cap"><span class="badge">UI/UX CASE STUDY · PRODUCT DESIGN</span>
-        <b>Honest Backtester — median before mean</b>
-        <span>Birth cohort frozen with dead pools kept in, results shown with and without
-          survivorship bias, and the cost mechanism explained on the result screen.</span>
-        <a href="https://github.com/Ayomikun0x/solana-survivorship" target="_blank" rel="noopener">Repo ↗</a></div>
-      </article>
-      <article class="case">
-        <a href="assets/uiux-the-relay.svg" target="_blank" rel="noopener"><img src="assets/uiux-the-relay.svg" alt="The Relay UI/UX case study board" loading="lazy"></a>
-        <div class="cap"><span class="badge">UI/UX CASE STUDY · PRODUCT DESIGN</span>
-        <b>The Relay — show the agent's work</b>
-        <span>A living novel by strangers: guardrails while writing, then a visible agent trace —
-          moderation, continuity, stitching, publishing — instead of a black box.</span>
-        <a href="https://github.com/Ayomikun0x/the-relay" target="_blank" rel="noopener">Repo ↗</a></div>
-      </article>
-    </div>
   </section>
 
   <!-- HONEST -->
   <section id="honest">
-    <div class="sec-head"><span class="no">04</span><h2>Straight about the fit</h2></div>
-    <p class="sec-sub">No inflated claims. Here's what you get, and where the edges are — so a
-      conversation starts from the truth.</p>
-    <div class="honest">
+    <div class="sec-head"><span class="no">05</span><h2>Fit &amp; contact</h2></div>
+    <p class="sec-sub">Video editor + UI/UX designer for fintech and creator teams, backed by customer/community operations. Project rates on request; paid test available.</p>
+    <div class="honest" style="grid-template-columns:1fr">
       <article>
         <h3>What you get</h3>
         <ul>
@@ -519,70 +451,33 @@ footer{margin-top:72px;border-top:1.5px solid var(--ink);padding:40px 0 56px}
           <li><b>Available now</b> — Lagos-based, remote or hybrid</li>
         </ul>
       </article>
-      <article class="limits">
-        <h3>Honest limits</h3>
-        <ul>
-          <li>Support history is <b>email, chat and messages</b> — open to phone work, not claiming past phone experience</li>
-          <li>Editing workflow covers <b>CapCut, Premiere Pro and After Effects</b>, plus Canva / Photoshop thumbnails</li>
-          <li>Video projects span <b>short-form reels, an educational lesson and published films</b> — judge the work itself</li>
-          <li>UI/UX case studies show <b>the problem, flow, decisions and prototype</b> behind each project</li>
-          <li>I create <b>behind the scenes</b>; I don't appear on camera as the face of a brand</li>
-        </ul>
-      </article>
     </div>
   </section>
 
-  <!-- RATES -->
+  <!-- CONTACT -->
   <section id="rates">
-    <div class="sec-head"><span class="no">05</span><h2>Rates &amp; a free sample</h2></div>
-    <p class="sec-sub">For freelance video and design work. Start with the free sample — judge the
-      output before any money moves. Full-time and contract roles: let's talk.</p>
-    <div class="rates">
-      <div class="rate featured">
-        <div class="price">Free</div>
-        <div class="what">First sample</div>
-        <p>One thumbnail redesign or a short sample edit of your content, before you commit.</p>
-      </div>
-      <div class="rate">
-        <div class="price">$15</div>
-        <div class="what">Per Short</div>
-        <p>Vertical edit with captions and hook, ready to post.</p>
-      </div>
-      <div class="rate">
-        <div class="price">$50</div>
-        <div class="what">Per long-form video</div>
-        <p>Full edit: structure, captions, pacing and thumbnail.</p>
-      </div>
-      <div class="rate">
-        <div class="price">$10</div>
-        <div class="what">Per thumbnail</div>
-        <p>Designed to be read at phone size, with the before/after shown.</p>
-      </div>
-    </div>
-
     <div class="sample" id="sample">
       <div>
-        <h3>Request the free sample</h3>
-        <p>Send a link to your channel or a video you think underperformed. I'll return a redesigned
-          thumbnail or sample edit with a short note on what was off and what I changed.</p>
-        <p class="steps">1 · YOU SEND THE LINK<br>2 · I RETURN THE SAMPLE<br>3 · YOU DECIDE — NO OBLIGATION</p>
+        <h3>Start a project</h3>
+        <p>Send a link to your channel, product or role. Project rates on request; paid test available
+          so quality is judged on real work.</p>
+        <p class="steps">1 · YOU SEND THE BRIEF<br>2 · WE AGREE SCOPE &amp; RATE<br>3 · PAID TEST OR PROJECT STARTS</p>
       </div>
       <form id="sampleForm">
         <label>Your name
           <input name="name" autocomplete="name" placeholder="e.g. Alex from TechDaily" required>
         </label>
-        <label>What do you want sampled?
+        <label>What do you need?
           <select name="service">
-            <option>Free thumbnail redesign</option>
-            <option>Free Short sample edit</option>
-            <option>Paid Short ($15)</option>
-            <option>Paid long-form edit ($50)</option>
+            <option>Video editing project</option>
+            <option>UI/UX design project</option>
+            <option>Thumbnail design</option>
             <option>Support / community role</option>
             <option>Something else</option>
           </select>
         </label>
-        <label>Channel or video link
-          <input name="link" type="url" placeholder="https://youtube.com/…" inputmode="url">
+        <label>Channel, product or role link
+          <input name="link" type="url" placeholder="https://…" inputmode="url">
         </label>
         <label>Anything I should know?
           <textarea name="details" placeholder="Audience, style you like, deadline…"></textarea>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<rect width="1600" height="1120" fill="#0f1f17"/>
+<text x="70" y="95" font-family="Arial" font-size="34" fill="#3ec9a7" font-weight="700">UI/UX CASE STUDY · SUPPORT OPERATIONS</text>
+<text x="70" y="165" font-family="Arial" font-size="72" fill="#e9f2ed" font-weight="900">SupportOps</text>
+<text x="70" y="220" font-family="Arial" font-size="34" fill="#a7bcb2">Every case recorded. Every follow-up visible.</text>
+<g font-family="Arial">
+<rect x="70" y="280" width="460" height="640" rx="28" fill="#f7faf8"/>
+<text x="105" y="345" font-size="30" font-weight="900" fill="#12211d">1 · Triage queue</text>
+<text x="105" y="395" font-size="24" fill="#4d6159">SLA risk first, not newest first</text>
+<rect x="105" y="435" width="390" height="92" rx="16" fill="#ffe3d6"/><text x="130" y="475" font-size="25" font-weight="700" fill="#12211d">Account access · 18m left</text><text x="130" y="508" font-size="21" fill="#4d6159">Owner Samuel · details complete</text>
+<rect x="105" y="550" width="390" height="92" rx="16" fill="#d7eae3"/><text x="130" y="590" font-size="25" font-weight="700" fill="#12211d">Payout question · 2h left</text><text x="130" y="623" font-size="21" fill="#4d6159">Waiting on user document</text>
+<rect x="105" y="665" width="390" height="92" rx="16" fill="#edf2ef"/><text x="130" y="705" font-size="25" font-weight="700" fill="#12211d">Community report · today</text><text x="130" y="738" font-size="21" fill="#4d6159">Moderation context attached</text>
+<text x="105" y="825" font-size="22" fill="#0b7563" font-weight="700">Decision: risk + completeness sort</text>
+
+<rect x="570" y="280" width="460" height="640" rx="28" fill="#f7faf8"/>
+<text x="605" y="345" font-size="30" font-weight="900" fill="#12211d">2 · Case timeline</text>
+<text x="605" y="395" font-size="24" fill="#4d6159">One record from first message to resolution</text>
+<circle cx="640" cy="465" r="13" fill="#d94f1e"/><text x="675" y="475" font-size="24" fill="#12211d">Details collected</text>
+<circle cx="640" cy="545" r="13" fill="#0b7563"/><text x="675" y="555" font-size="24" fill="#12211d">Identity check passed</text>
+<circle cx="640" cy="625" r="13" fill="#0b7563"/><text x="675" y="635" font-size="24" fill="#12211d">Escalation note added</text>
+<circle cx="640" cy="705" r="13" fill="#ffb000"/><text x="675" y="715" font-size="24" fill="#12211d">Follow-up due 16:00</text>
+<rect x="605" y="770" width="390" height="70" rx="14" fill="#12211d"/><text x="640" y="815" font-size="23" fill="#fff" font-weight="700">Next action: send update</text>
+<text x="605" y="885" font-size="22" fill="#0b7563" font-weight="700">Decision: no case without next step</text>
+
+<rect x="1070" y="280" width="460" height="640" rx="28" fill="#f7faf8"/>
+<text x="1105" y="345" font-size="30" font-weight="900" fill="#12211d">3 · Handoff + QA</text>
+<text x="1105" y="395" font-size="24" fill="#4d6159">Escalate with context, not screenshots</text>
+<rect x="1105" y="435" width="390" height="150" rx="16" fill="#edf2ef"/><text x="1130" y="480" font-size="24" font-weight="700" fill="#12211d">Handoff summary</text><text x="1130" y="520" font-size="21" fill="#4d6159">Issue · proof · user impact</text><text x="1130" y="552" font-size="21" fill="#4d6159">What was already tried</text>
+<rect x="1105" y="620" width="390" height="120" rx="16" fill="#d7eae3"/><text x="1130" y="665" font-size="24" font-weight="700" fill="#12211d">Macro with guardrails</text><text x="1130" y="705" font-size="21" fill="#4d6159">Sensitive fields flagged NEEDS HUMAN</text>
+<text x="1105" y="825" font-size="22" fill="#0b7563" font-weight="700">Decision: speed without losing care</text>
+</g>
+<text x="70" y="1015" font-family="Arial" font-size="26" fill="#a7bcb2">Built from 2,549 resolved account cases · structured records · follow-through to resolution</text>
+<text x="70" y="1060" font-family="Arial" font-size="22" fill="#3ec9a7">Illustrative project data · Samuel Ajayi</text>
+</svg>
