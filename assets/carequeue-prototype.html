@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CareQueue — interactive prototype</title>
+<style>
+:root{--bg:#f7f3ec;--ink:#122624;--teal:#0b3b39;--teal2:#0e5c56;--coral:#ff6b4a;
+--mint:#cde8d8;--sand:#eee4d2;--grey:#60706c;--line:#ded6c6;--amberbg:#fff3de}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
+font-family:"Noto Sans",system-ui,sans-serif;padding:40px 20px 64px}
+.wrap{max-width:1080px;margin:auto}
+h1{font-size:44px;color:var(--teal);margin:0 0 8px;letter-spacing:-.02em}
+.sub{color:var(--grey);max-width:640px;line-height:1.55;margin:0 0 32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+.phone{background:#fff;border:10px solid var(--ink);border-radius:48px;padding:34px 26px 30px;
+box-shadow:0 24px 48px rgba(11,59,57,.18);min-height:620px}
+.eyebrow{color:var(--grey);font-weight:700;font-size:15px}
+h2{color:var(--teal);font-size:32px;margin:6px 0 20px;letter-spacing:-.02em}
+.place{background:var(--teal);color:#fff;border-radius:28px;padding:26px}
+.place small{color:var(--mint);font-weight:700;letter-spacing:.08em}
+.big{display:flex;justify-content:space-between;align-items:baseline}
+#placeNum{font-size:96px;font-weight:800;line-height:1}
+#est{font-size:34px;font-weight:800;text-align:right}
+#ahead{color:var(--mint);text-align:right}
+.dots{display:flex;gap:12px;margin-top:18px}
+.dots i{width:22px;height:22px;border-radius:50%;background:#fff}
+.dots i.on{background:var(--coral)}
+.note{background:var(--mint);border-radius:20px;padding:18px 20px;margin-top:20px;
+font-weight:700;color:var(--teal);display:none}
+.note.show{display:block}
+.delay{background:var(--amberbg);border-radius:20px;padding:18px 20px;margin-top:20px;display:none}
+.delay.show{display:block}
+button{font:inherit;font-weight:800;border:0;border-radius:20px;padding:18px 22px;cursor:pointer;width:100%}
+button:focus-visible{outline:4px solid var(--coral);outline-offset:3px}
+.primary{background:var(--coral);color:#fff;margin-top:22px}
+.teal{background:var(--teal);color:#fff;margin-top:22px}
+.ghost{background:#fff;border:3px solid var(--line);color:var(--teal);margin-top:14px}
+.row{display:flex;align-items:center;gap:14px;background:#f8f6f1;border:2px solid var(--line);
+border-radius:20px;padding:14px 16px;margin-top:12px}
+.row.hl{background:var(--mint);border-color:transparent}
+.num{width:46px;height:46px;border-radius:50%;background:var(--sand);color:var(--teal);
+display:grid;place-items:center;font-weight:800;flex:none}
+.row.hl .num{background:var(--teal);color:#fff}
+.row b{display:block}.row span{color:var(--grey);font-size:14px}
+.state{margin-left:auto;font-weight:800;color:var(--teal2);font-size:14px;text-align:right}
+.state.risk{color:#c6342c}
+.foot{color:var(--grey);font-size:14px;margin-top:28px;line-height:1.6}
+</style></head><body><div class="wrap">
+<h1>CareQueue</h1>
+<p class="sub">Interactive prototype. Run the front desk on the right and watch the
+patient view on the left update — including the delay notice. Original design;
+names and times are fictional.</p>
+<div class="grid">
+<section class="phone" aria-label="Patient view">
+<div class="eyebrow">Good morning, Adaeze</div><h2>You're in line</h2>
+<div class="place"><small>YOUR PLACE</small>
+<div class="big"><div id="placeNum">#4</div>
+<div><div id="est">~18 min</div><div id="ahead">3 people ahead</div></div></div>
+<div class="dots" id="dots" aria-hidden="true"></div></div>
+<div class="note" id="note">You're #2. Head back now.<br>Room 2, please.</div>
+<div class="delay" id="delay"><b>We're running 25 min behind.</b><br>
+An emergency came in. Your place does not change — keep it, move to 12:30,
+or take tomorrow 9:00.</div>
+<p id="backBy" style="font-weight:800;font-size:20px">Be back by 10:42</p>
+<p style="color:var(--grey)">We'll text you when you're #2 — no need to sit and watch the door.</p>
+<button class="primary" id="checkin">I'm here — check in</button>
+<button class="ghost">Running late? Tell the desk</button>
+<p style="color:var(--grey);font-size:14px">No smartphone? The same updates arrive by SMS.</p>
+</section>
+<section class="phone" aria-label="Front desk board">
+<div class="eyebrow">Front desk · Room 2</div><h2>Today's queue</h2>
+<div id="rows"></div>
+<button class="teal" id="callNext">Call next</button>
+<button class="ghost" id="sendDelay">Send delay notice to everyone</button>
+<button class="ghost" id="reset">Reset demo</button>
+</section></div>
+<p class="foot" aria-live="polite" id="live"></p>
+</div>
+<script>
+const initial=[
+ {n:1,name:"Mr Okafor",meta:"10:00 · Review",state:"In room"},
+ {n:2,name:"Mrs Bello",meta:"10:10 · In",state:"Next"},
+ {n:3,name:"Chidi E.",meta:"10:20 · In",state:"Waiting"},
+ {n:4,name:"Adaeze N.",meta:"10:30 · En route",state:"Waiting"},
+ {n:5,name:"Funmi A.",meta:"10:40 · Absent",state:"Late risk"}];
+let queue, delayed=false;
+const $=id=>document.getElementById(id);
+function render(){
+ $("rows").innerHTML=queue.map(p=>
+  `<div class="row ${p.state==="In room"?"hl":""}"><div class="num">${p.n}</div>
+   <div><b>${p.name}</b><span>${p.meta}</span></div>
+   <div class="state ${p.state==="Late risk"?"risk":""}">${p.state}</div></div>`).join("");
+ const me=queue.find(p=>p.name.startsWith("Adaeze"));
+ const ahead=queue.filter(p=>p.n<me.n&&p.state!=="Done").length;
+ const place=ahead+1, est=place===1?0:place*6-6;
+ $("placeNum").textContent="#"+place;
+ $("est").textContent=place===1?"Now":"~"+est+" min";
+ $("ahead").textContent=ahead===0?"You're next":ahead+(ahead===1?" person ahead":" people ahead");
+ $("dots").innerHTML=Array.from({length:7},(_,i)=>
+   `<i class="${i<7-place?"on":""}"></i>`).join("");
+ $("note").classList.toggle("show",place===2&&!delayed);
+ $("backBy").textContent=delayed?"New time about 11:05":"Be back by 10:42";
+ const next=queue.find(p=>p.state==="Next");
+ $("callNext").textContent=next?"Call next: "+next.name:"Queue clear";
+ $("callNext").disabled=!next;
+}
+function reset(){queue=JSON.parse(JSON.stringify(initial));delayed=false;
+ $("delay").classList.remove("show");$("live").textContent="Demo reset.";render();}
+$("callNext").onclick=()=>{
+ const inRoom=queue.find(p=>p.state==="In room");
+ if(inRoom)inRoom.state="Done";
+ const next=queue.find(p=>p.state==="Next");
+ if(next){next.state="In room";
+  const w=queue.find(p=>p.state==="Waiting"); if(w)w.state="Next";
+  $("live").textContent=next.name+" called into Room 2.";}
+ render();};
+$("sendDelay").onclick=()=>{delayed=true;$("delay").classList.add("show");
+ $("live").textContent="Delay notice sent to every patient. Places kept.";render();};
+$("checkin").onclick=e=>{e.target.textContent="Checked in ✓";
+ $("live").textContent="Adaeze checked in at the desk.";};
+$("reset").onclick=reset;
+reset();
+</script></body></html>
