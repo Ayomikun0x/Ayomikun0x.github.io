@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ParcelDesk — interactive prototype</title>
+<style>
+:root{--navy:#14213d;--amber:#f5a623;--sky:#cbdcf0;--bg:#f4f1ea;--grey:#646c7a;--line:#e0dbcd;--green:#168c5a}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--navy)}
+main{max-width:1060px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:40px;margin:0 0 8px}h2{font-size:22px;margin:0 0 4px}
+.sub{color:var(--grey);max-width:640px;line-height:1.55}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:28px}
+.card{background:#fff;border:1px solid var(--line);border-radius:28px;padding:26px;box-shadow:0 14px 34px rgba(20,33,61,.10)}
+.tag{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--grey);text-transform:uppercase}
+.big{font-size:44px;font-weight:800;margin:14px 0 2px}
+.eta{background:var(--navy);color:#fff;border-radius:20px;padding:18px 20px;margin:16px 0}
+.eta small{color:var(--sky);font-weight:700;letter-spacing:.06em}
+.eta b{display:block;font-size:30px;margin-top:4px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 14px;border:1px solid var(--line);border-radius:16px;margin:10px 0;background:#faf8f2}
+.row.hl{background:var(--sky);border-color:transparent}
+.state{font-weight:700;font-size:14px;white-space:nowrap}
+.ok{color:var(--green)}.warn{color:#b8740a}.bad{color:#c6342c}
+button{font:inherit;font-weight:700;border:0;border-radius:16px;padding:15px 18px;cursor:pointer;width:100%;margin-top:14px}
+.primary{background:var(--amber);color:var(--navy)}.dark{background:var(--navy);color:#fff}
+button:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.choice{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px;margin:10px 0;cursor:pointer;font:inherit}
+.choice[aria-checked="true"]{background:var(--sky);border-color:var(--navy)}
+.choice small{display:block;color:var(--grey);margin-top:2px}
+.note{background:#fdf0d6;border-radius:16px;padding:14px 16px;line-height:1.5}
+.status{margin-top:22px;font-weight:700}
+footer{color:var(--grey);margin-top:36px;line-height:1.55;max-width:680px}
+</style></head><body><main>
+<p class="tag">UI/UX case study · Logistics operations</p>
+<h1>ParcelDesk — your parcel, without the guessing.</h1>
+<p class="sub">Try it: advance the rider on the customer view, reassign the stuck parcel on the dispatch board, and pick what happens after a missed delivery. Every state is labelled in words, not colour alone.</p>
+<div class="grid">
+<section class="card" aria-labelledby="cust">
+<p class="tag">Customer tracking · Parcel PD-2481</p>
+<h2 id="cust">Arriving today</h2>
+<p class="big" id="stops">3 stops away</p>
+<p class="sub" id="riderLine">Rider: Tunde A. · Bike KJA-482. He calls one stop away.</p>
+<div class="eta"><small>ARRIVAL WINDOW</small><b id="eta">2:40–3:10 pm</b></div>
+<button class="primary" id="advance">Simulate: rider completes a stop</button>
+</section>
+<section class="card" aria-labelledby="disp">
+<p class="tag">Dispatch · Surulere hub</p>
+<h2 id="disp">Today's routes</h2>
+<p class="sub" id="tally">38 of 52 delivered · 2 at risk</p>
+<div class="row hl"><span><b>Tunde A.</b><br><small>14 parcels · Route 4</small></span><span class="state ok">On route</span></div>
+<div class="row"><span><b>Segun M.</b><br><small>9 parcels · Route 7</small></span><span class="state warn">Delayed</span></div>
+<div class="row"><span><b>PD-2477</b><br><small>Unassigned · Ikeja</small></span><span class="state bad" id="stuckState">Needs fix</span></div>
+<button class="dark" id="reassign">Reassign PD-2477 to Blessing O.</button>
+</section>
+<section class="card" aria-labelledby="missed">
+<p class="tag">Parcel PD-2481</p>
+<h2 id="missed">We missed you at 2:52 pm</h2>
+<p class="note">The rider waited 5 minutes and called twice. Your parcel is safe at the hub — no extra fee today.</p>
+<div role="radiogroup" aria-label="What happens next">
+<button class="choice" role="radio" aria-checked="true" data-choice="Retry today, 5–7 pm"><span><b>Retry today, 5–7 pm</b><small>Same rider, evening</small></span></button>
+<button class="choice" role="radio" aria-checked="false" data-choice="Tomorrow morning, 8–10 am"><span><b>Tomorrow morning</b><small>First route out, 8–10 am</small></span></button>
+<button class="choice" role="radio" aria-checked="false" data-choice="Pick up at the hub"><span><b>Pick up at the hub</b><small>Open till 8 pm</small></span></button>
+</div>
+<button class="primary" id="confirm">Confirm — no fee today</button>
+</section>
+</div>
+<p class="status" id="status" aria-live="polite">Prototype ready. Nothing here is a live delivery — names, parcels and times are designed examples.</p>
+<button class="dark" id="reset" style="max-width:280px">Reset prototype</button>
+<footer>Design targets, not measured results. Next step: test with one dispatch desk and five riders, then a real-device and screen-reader pass.</footer>
+</main>
+<script>
+const stopsEl=document.getElementById('stops'),etaEl=document.getElementById('eta'),
+riderEl=document.getElementById('riderLine'),statusEl=document.getElementById('status');
+let stops=3;
+const eta={3:'2:40–3:10 pm',2:'2:45–3:05 pm',1:'About 10 minutes',0:'Delivered'};
+document.getElementById('advance').addEventListener('click',()=>{
+  if(stops>0)stops--;
+  stopsEl.textContent=stops===0?'Delivered':stops+(stops===1?' stop away':' stops away');
+  etaEl.textContent=eta[stops];
+  riderEl.textContent=stops===1?'One stop away — Tunde is calling. Bike KJA-482, blue box.'
+    :stops===0?'Signed for at the gate. Proof of delivery saved.'
+    :'Rider: Tunde A. · Bike KJA-482. He calls one stop away.';
+  statusEl.textContent=stops===0?'Customer view: delivered, with proof saved.':'Customer view updated: '+stopsEl.textContent+', window '+eta[stops]+'.';
+});
+document.getElementById('reassign').addEventListener('click',e=>{
+  document.getElementById('stuckState').textContent='Reassigned';
+  document.getElementById('stuckState').className='state ok';
+  document.getElementById('tally').textContent='38 of 52 delivered · 1 at risk';
+  e.target.disabled=true;e.target.textContent='PD-2477 reassigned to Blessing O.';
+  statusEl.textContent='Dispatch: PD-2477 reassigned, at-risk count dropped to 1.';
+});
+let chosen='Retry today, 5–7 pm';
+document.querySelectorAll('.choice').forEach(c=>c.addEventListener('click',()=>{
+  document.querySelectorAll('.choice').forEach(x=>x.setAttribute('aria-checked','false'));
+  c.setAttribute('aria-checked','true');chosen=c.dataset.choice;
+}));
+document.getElementById('confirm').addEventListener('click',()=>{
+  statusEl.textContent='Missed-delivery fix confirmed: '+chosen+'. The customer chose it — no support call needed.';
+});
+document.getElementById('reset').addEventListener('click',()=>location.reload());
+</script></body></html>
