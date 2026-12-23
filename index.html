@@ -65,6 +65,7 @@ footer{border-top:1px solid #ffffff22;padding:28px 0 44px;color:#a9beb2;font-fam
 
 /* approved clean video list */
 .vpanel{background:linear-gradient(160deg,#EDF3F7,#DFEAF1 55%,#F6F1E9);color:#0F1F2E;border-radius:30px;padding:clamp(18px,3vw,34px);box-shadow:0 24px 60px #0009}
+.vchips{display:flex;flex-wrap:wrap;gap:8px;padding:4px 4px 18px}.vchip{border:1px solid rgba(58,97,126,.45);background:rgba(255,255,255,.45);color:#0F1F2E;border-radius:999px;padding:8px 15px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:.25s}.vchip:hover{border-color:#0F1F2E}.vchip.on{background:#0F1F2E;color:#EDF3F7;border-color:#0F1F2E}.vchip:focus-visible{outline:3px solid #ffb000;outline-offset:2px}.vrow[hidden]{display:none}
 .vlist{border-top:1px solid rgba(15,31,46,.14)}
 .vrow{display:grid;grid-template-columns:44px 132px 1fr auto;gap:20px;align-items:center;width:100%;padding:16px 10px;border:0;border-bottom:1px solid rgba(15,31,46,.14);background:transparent;text-align:left;cursor:pointer;color:inherit;font:inherit;transition:background .25s}
 .vrow:hover,.vrow:focus-visible{background:rgba(255,255,255,.55);outline:none}
@@ -120,7 +121,7 @@ dialog.vdlg::backdrop{background:rgba(8,18,28,.82);backdrop-filter:blur(10px)}
 <section id="watch"><div class="wrap">
 <p class="sec-no">01 — WATCH</p><h2>Video work,<br>one clean list.</h2>
 <p class="sub">Every film in one place. Tap any title and it opens in the player — no heavy grid, no clutter.</p>
-<div class="vpanel"><div class="vlist" id="vlist"></div></div>
+<div class="vpanel"><div class="vchips" id="vchips" role="group" aria-label="Filter videos by category"></div><div class="vlist" id="vlist"></div></div>
 </div></section>
 
 <dialog class="vdlg" id="vdlg" aria-labelledby="vptitle"><div class="vplayer">
@@ -215,20 +216,21 @@ const n=document.querySelector('[data-n]'),target=+n.dataset.n;let t0;
 const step=t=>{t0??=t;const p=Math.min((t-t0)/1400,1);n.textContent=Math.round(target*(1-Math.pow(1-p,3))).toLocaleString();if(p<1)requestAnimationFrame(step)};
 new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){requestAnimationFrame(step);o.disconnect()}}).observe(n);
 const V=[
-{t:"Lagos railway — glossy 3D motion film",tag:"Motion Design Showcase · Dec 2026",d:"Blue and Red lines in glossy 3D: hero train, Marina boarding, interior, lagoon route map.",dur:"0:36",poster:"assets/lagos-railway-poster.svg",b64:"assets/lagos-railway-video.b64.txt",vert:1},
-{t:"Mobile FPS gaming edit",tag:"Gaming Edit · Client Work · Dec 2026",d:"HUD, killfeed, hitmarkers and clutch pacing, captions synced.",dur:"0:30",poster:"assets/codm-gaming-poster.svg",b64:"assets/codm-gaming-video.b64.txt",vert:1},
-{t:"Jennifer Kesse — missing, no one charged",tag:"Faceless True-Crime Film · Client Work · Dec 2026",d:"Long-form film, real visuals synced to every narration line.",dur:"Film",poster:"assets/kesse-frame.svg",yt:"NL19luDlc9A",ext:[["Watch on YouTube ↗","https://youtu.be/NL19luDlc9A"]]},
-{t:"The Call Came After the Shot",tag:"Faceless True-Crime Film · Client Work · Dec 2026",d:"Olivia Kim Quinn case — a corrected police timeline, told end to end.",dur:"Film",poster:"assets/missing-frame-olivia-quinn.svg",yt:"m3cOq3K1_bQ",ext:[["Watch on YouTube ↗","https://www.youtube.com/watch?v=m3cOq3K1_bQ"]]},
-{t:"“2cm off and this bridge never meets”",tag:"3D Cutaway Short · My Project · Jul 2026 – Present",d:"Surveying precision and load path in a vertical engineering Short.",dur:"Short",poster:"assets/bridge-frame2.svg",ext:[["Watch on TikTok ↗","https://www.tiktok.com/@aipaysoff/video/7721110412778835222"],["Watch on Facebook ↗","https://www.facebook.com/reel/1462516502617767"]]},
-{t:"Pollution & Environmental Conservation",tag:"Educational Lesson Edit · Client Work · May–Jun 2026",d:"Green-screen composite, timed infographics, corrected captions.",dur:"11:43",poster:"assets/lesson-frame.svg",ext:[["Watch lesson on Google Drive ↗","https://drive.google.com/drive/folders/1WF9DDkV4KCpjJVxJHDncY6w0VQ-olWyA?usp=drive_link"]]},
-{t:"Comedy reels, cut to the reference",tag:"Short-Form Reel Edits · Client Work · Mar–Apr 2026",d:"Word-by-word captions, zooms and comedic timing matched frame-for-frame.",dur:"Reels",poster:"assets/reel-frame.svg",ext:[["Watch reels on Google Drive ↗","https://drive.google.com/drive/folders/13gcDC8G3-pqd6KRCzCkPGX19322N3JJC"]]},
-{t:"Silent Transfer — product film",tag:"Product Film · Client Work · Sep 2026",d:"Transparent quote, name confirmation and live tracking in 30 seconds.",dur:"0:30",poster:"assets/silent-transfer-poster.svg",b64:"assets/silent-transfer-video.b64.txt",vert:1},
-{t:"CareQueue — product film",tag:"Product Film · Client Work · 2026",d:"Know your turn, keep your day — a clinic queue patients can actually read.",dur:"0:24",poster:"assets/carequeue-poster.svg",b64:"assets/carequeue-film.b64.txt",vert:1},
-{t:"ParcelDesk — product film",tag:"Product Film · Client Work · 2026",d:"Your parcel, without the guessing — live stop count and an honest arrival window.",dur:"0:24",poster:"assets/parceldesk-poster.svg",b64:"assets/parceldesk-film.b64.txt",vert:1},
-{t:"Football documentary — edited to the brief",tag:"Documentary Edit · Client Work · Nov 2026",d:"Centre titles, Spanish + English subtitles timed word by word.",dur:"0:54",poster:"assets/football-doc-poster.svg",b64:"assets/football-doc-video.b64.txt",vert:1},
-{t:"Podcast clip — talking-head edit",tag:"Podcast / Talking-Head · Client Work · Oct 2026",d:"Hook-first pacing, word-timed captions, graphic cards with sound.",dur:"0:30",poster:"assets/zenerix-podcast-poster.svg",b64:"assets/zenerix-podcast-video.b64.txt",vert:1}
+{t:"Lagos railway — glossy 3D motion film",cat:"Motion",tag:"Motion Design Showcase · Dec 2026",d:"Blue and Red lines in glossy 3D: hero train, Marina boarding, interior, lagoon route map.",dur:"0:36",poster:"assets/lagos-railway-poster.svg",b64:"assets/lagos-railway-video.b64.txt",vert:1},
+{t:"Mobile FPS gaming edit",cat:"Gaming",tag:"Gaming Edit · Client Work · Dec 2026",d:"HUD, killfeed, hitmarkers and clutch pacing, captions synced.",dur:"0:30",poster:"assets/codm-gaming-poster.svg",b64:"assets/codm-gaming-video.b64.txt",vert:1},
+{t:"Jennifer Kesse — missing, no one charged",cat:"True Crime",tag:"Faceless True-Crime Film · Client Work · Dec 2026",d:"Long-form film, real visuals synced to every narration line.",dur:"Film",poster:"assets/kesse-frame.svg",yt:"NL19luDlc9A",ext:[["Watch on YouTube ↗","https://youtu.be/NL19luDlc9A"]]},
+{t:"The Call Came After the Shot",cat:"True Crime",tag:"Faceless True-Crime Film · Client Work · Dec 2026",d:"Olivia Kim Quinn case — a corrected police timeline, told end to end.",dur:"Film",poster:"assets/missing-frame-olivia-quinn.svg",yt:"m3cOq3K1_bQ",ext:[["Watch on YouTube ↗","https://www.youtube.com/watch?v=m3cOq3K1_bQ"]]},
+{t:"“2cm off and this bridge never meets”",cat:"Educational",tag:"3D Cutaway Short · My Project · Jul 2026 – Present",d:"Surveying precision and load path in a vertical engineering Short.",dur:"Short",poster:"assets/bridge-frame2.svg",ext:[["Watch on TikTok ↗","https://www.tiktok.com/@aipaysoff/video/7721110412778835222"],["Watch on Facebook ↗","https://www.facebook.com/reel/1462516502617767"]]},
+{t:"Pollution & Environmental Conservation",cat:"Educational",tag:"Educational Lesson Edit · Client Work · May–Jun 2026",d:"Green-screen composite, timed infographics, corrected captions.",dur:"11:43",poster:"assets/lesson-frame.svg",ext:[["Watch lesson on Google Drive ↗","https://drive.google.com/drive/folders/1WF9DDkV4KCpjJVxJHDncY6w0VQ-olWyA?usp=drive_link"]]},
+{t:"Comedy reels, cut to the reference",cat:"Reels",tag:"Short-Form Reel Edits · Client Work · Mar–Apr 2026",d:"Word-by-word captions, zooms and comedic timing matched frame-for-frame.",dur:"Reels",poster:"assets/reel-frame.svg",ext:[["Watch reels on Google Drive ↗","https://drive.google.com/drive/folders/13gcDC8G3-pqd6KRCzCkPGX19322N3JJC"]]},
+{t:"Silent Transfer — product film",cat:"Product",tag:"Product Film · Client Work · Sep 2026",d:"Transparent quote, name confirmation and live tracking in 30 seconds.",dur:"0:30",poster:"assets/silent-transfer-poster.svg",b64:"assets/silent-transfer-video.b64.txt",vert:1},
+{t:"CareQueue — product film",cat:"Product",tag:"Product Film · Client Work · 2026",d:"Know your turn, keep your day — a clinic queue patients can actually read.",dur:"0:24",poster:"assets/carequeue-poster.svg",b64:"assets/carequeue-film.b64.txt",vert:1},
+{t:"ParcelDesk — product film",cat:"Product",tag:"Product Film · Client Work · 2026",d:"Your parcel, without the guessing — live stop count and an honest arrival window.",dur:"0:24",poster:"assets/parceldesk-poster.svg",b64:"assets/parceldesk-film.b64.txt",vert:1},
+{t:"Football documentary — edited to the brief",cat:"Documentary/Podcast",tag:"Documentary Edit · Client Work · Nov 2026",d:"Centre titles, Spanish + English subtitles timed word by word.",dur:"0:54",poster:"assets/football-doc-poster.svg",b64:"assets/football-doc-video.b64.txt",vert:1},
+{t:"Podcast clip — talking-head edit",cat:"Documentary/Podcast",tag:"Podcast / Talking-Head · Client Work · Oct 2026",d:"Hook-first pacing, word-timed captions, graphic cards with sound.",dur:"0:30",poster:"assets/zenerix-podcast-poster.svg",b64:"assets/zenerix-podcast-video.b64.txt",vert:1}
 ];
 const vlist=document.getElementById('vlist'),vdlg=document.getElementById('vdlg'),vstage=document.getElementById('vstage');
+const CATS=['All','Motion','Gaming','True Crime','Educational','Reels','Product','Documentary/Podcast'];const vchips=document.getElementById('vchips');
 V.forEach((v,i)=>{
  const b=document.createElement('button');b.type='button';b.className='vrow';b.setAttribute('aria-label','Play '+v.t);
  const num=document.createElement('span');num.className='vnum';num.textContent=String(i+1).padStart(2,'0');
@@ -242,8 +244,9 @@ V.forEach((v,i)=>{
  const dur=document.createElement('span');dur.className='vdur';dur.textContent=v.dur;
  const play=document.createElement('span');play.className='vplay';play.textContent='▶';
  meta.append(dur,play);b.append(num,thumb,mid,meta);
- b.addEventListener('click',()=>openVideo(v));vlist.append(b);
+ b.dataset.cat=v.cat;b.addEventListener('click',()=>openVideo(v));vlist.append(b);
 });
+CATS.forEach((c,i)=>{const ch=document.createElement('button');ch.type='button';ch.className='vchip'+(i===0?' on':'');ch.textContent=c;ch.setAttribute('aria-pressed',i===0?'true':'false');ch.addEventListener('click',()=>{vchips.querySelectorAll('.vchip').forEach(x=>{x.classList.toggle('on',x===ch);x.setAttribute('aria-pressed',x===ch?'true':'false')});let n=0;vlist.querySelectorAll('.vrow').forEach(r=>{const show=c==='All'||r.dataset.cat===c;r.hidden=!show;if(show){n++;r.querySelector('.vnum').textContent=String(n).padStart(2,'0')}})});vchips.append(ch)});
 let vurl=null;
 async function openVideo(v){
  document.getElementById('vptag').textContent=v.tag;
