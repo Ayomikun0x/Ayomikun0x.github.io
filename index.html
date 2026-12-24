@@ -112,7 +112,7 @@ dialog.vdlg::backdrop{background:rgba(8,18,28,.82);backdrop-filter:blur(10px)}
 <div class="proof">
 <div><b><span data-n="2549">0</span></b><span>user account issues resolved at IXS Swap</span></div>
 <div><b>2<sup>yrs</sup></b><span>continuous customer &amp; community work</span></div>
-<div><b>23</b><span>video projects — film, engineering, lessons, Reels, gaming, motion design</span></div>
+<div><b>24</b><span>video projects — film, engineering, lessons, Reels, gaming, motion design</span></div>
 <div><b>8</b><span>UI/UX case studies — food, support, data, finance, logistics</span></div>
 </div></div>
 
@@ -216,6 +216,7 @@ const n=document.querySelector('[data-n]'),target=+n.dataset.n;let t0;
 const step=t=>{t0??=t;const p=Math.min((t-t0)/1400,1);n.textContent=Math.round(target*(1-Math.pow(1-p,3))).toLocaleString();if(p<1)requestAnimationFrame(step)};
 new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){requestAnimationFrame(step);o.disconnect()}}).observe(n);
 const V=[
+{t:"Three Drops — glossy serum product film",cat:"Motion",tag:"Motion Film · Client Work · Dec 2026",d:"Ten steps? Three drops: macro texture, press ritual and one quiet minute in a glossy vertical product film.",dur:"0:22",poster:"assets/three-drops-poster.jpg",mp4:"assets/three-drops-serum-film.mp4",vert:1},
 {t:"Lagos railway — glossy 3D motion film",cat:"Motion",tag:"Motion Design Showcase · Dec 2026",d:"Blue and Red lines in glossy 3D: hero train, Marina boarding, interior, lagoon route map.",dur:"0:36",poster:"assets/lagos-railway-poster.jpg",mp4:"assets/lagos-railway-motion.mp4",vert:1},
 {t:"Jupiter Swap — route-agent demo",cat:"Motion",tag:"Motion Design Showcase · Simulation · Dec 2026",d:"717 quotes scanned, 42 routes compared, one best receive: a simulated route-agent dashboard with funnel and decision log. Example only, not a trade.",dur:"0:38",poster:"assets/jupiter-swap-poster.jpg",mp4:"assets/jupiter-swap-demo.mp4",vert:1},
 {t:"Food delivery — glossy 3D motion film",cat:"Motion",tag:"Motion Design Showcase · Dec 2026",d:"Order in seconds, live rider tracking and a hot arrival in glossy 3D.",dur:"0:12",poster:"assets/food-delivery-poster.jpg",mp4:"assets/food-delivery-motion.mp4",vert:1},
