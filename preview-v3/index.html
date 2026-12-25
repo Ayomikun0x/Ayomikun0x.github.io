@@ -1,0 +1,276 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video Editor for Reels &amp; Brands — Samuel Ajayi</title>
+<meta name="description" content="Short-form edits that hold attention. Paid trial Reel from $15, 24–48h turnaround, revisions included.">
+<meta property="og:title" content="Video Editor for Reels &amp; Brands — Samuel Ajayi">
+<meta property="og:description" content="Hook-first Reels, educational video and faceless YouTube. Book a paid trial edit.">
+<meta property="og:image" content="assets/three-drops-poster.jpg">
+<style>
+/* WHOLE-SITE COLOUR EDIT — one palette drives EVERY section, card, button,
+   border, chip, form, footer and sticky bar. Switch: ?theme=pine (default,
+   recommended) | champagne | bordeaux. Derived tints are mixed on body so
+   they recompute per theme. No fifth colour anywhere. */
+body{--bg:#E8EFEA;--surface:#8FA89B;--accent:#1E4D45;--ink:#0B1F1C;--radius:18px}
+body[data-theme="champagne"]{--bg:#F9F5EB;--surface:#E2D4B7;--accent:#8B8780;--ink:#242321}
+body[data-theme="bordeaux"]{--bg:#F6ECEE;--surface:#D5A7B1;--accent:#7E3546;--ink:#2A0E16}
+body{--bg-soft:color-mix(in srgb,var(--bg) 70%,var(--surface));
+--card:color-mix(in srgb,var(--bg) 90%,#fff);
+--line:color-mix(in srgb,var(--surface) 70%,var(--bg));
+--muted:color-mix(in srgb,var(--ink) 68%,var(--bg));
+--accent-soft:color-mix(in srgb,var(--accent) 13%,var(--bg))}
+/* Champagne accent fails small-text/button contrast (3.28:1): ink carries
+   text + buttons there, accent stays decorative (gradients, borders). */
+body[data-theme="champagne"] .btn{background:var(--ink);border-color:var(--ink)}
+body[data-theme="champagne"] .btn.ghost{background:transparent;color:var(--ink)}
+body[data-theme="champagne"] .eyebrow,body[data-theme="champagne"] .tag,
+body[data-theme="champagne"] .rc,body[data-theme="champagne"] .micro b,
+body[data-theme="champagne"] h1 em,body[data-theme="champagne"] .brand span,
+body[data-theme="champagne"] a:not(.btn){color:var(--ink)}
+body[data-theme="champagne"] .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink)}
+body[data-theme="champagne"] .step b{background:var(--ink)}
+body[data-theme="champagne"] .sticky .e{background:var(--ink)}
+body.shot .sticky{display:none} /* screenshot mode only */
+/* colour switcher pills */
+.switch{display:flex;gap:6px;align-items:center}
+.switch a{border:1.5px solid var(--surface);border-radius:999px;padding:5px 11px;
+ font-size:.78rem;font-weight:700;color:var(--ink);text-decoration:none}
+.switch a.on{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+body[data-theme="champagne"] .switch a.on{background:var(--ink);border-color:var(--ink)}
+@media(max-width:860px){.switch a{padding:4px 8px;font-size:.72rem}.nav{gap:10px}.brand{white-space:nowrap;font-size:.95rem}.nav{flex-wrap:wrap}.switch{margin-left:auto}.nav nav{display:none}}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);
+background:linear-gradient(160deg,var(--bg) 0%,var(--bg-soft) 55%,var(--surface) 140%);line-height:1.55}
+::selection{background:var(--accent);color:var(--bg)}
+a{color:var(--accent)}:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+/* top bar */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:26px;padding:14px 0}
+.brand{font-weight:800;letter-spacing:.02em;color:var(--ink);text-decoration:none;font-size:1.05rem}
+.brand span{color:var(--accent)}
+.nav nav{margin-left:auto;display:flex;gap:22px;align-items:center}
+.nav nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);text-decoration:none;font-weight:700;
+padding:12px 22px;border-radius:999px;border:2px solid var(--accent)}
+.btn:hover{background:var(--ink);border-color:var(--ink)}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn.ghost:hover{background:var(--accent-soft);color:var(--ink)}
+.nav .btn{padding:9px 18px}
+/* hero */
+.hero{padding:72px 0 56px;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;font-weight:800;color:var(--accent)}
+h1{font-size:clamp(2.4rem,5.2vw,4rem);line-height:1.05;letter-spacing:-.02em;margin:14px 0 18px}
+h1 em{font-style:normal;color:var(--accent)}
+.lede{font-size:1.13rem;color:var(--muted);max-width:34em}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;margin:28px 0 16px}
+.micro{font-size:.92rem;color:var(--muted)}.micro b{color:var(--accent)}
+.hero-media{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+box-shadow:0 24px 60px color-mix(in srgb,var(--ink) 28%,transparent);background:var(--ink)}
+.hero-media img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:4/5}
+.hero-cap{padding:12px 16px;color:var(--bg);background:linear-gradient(135deg,var(--accent),var(--ink));
+font-size:.9rem;font-weight:600}
+/* proof strip */
+.proof{background:linear-gradient(135deg,var(--accent),var(--ink));color:var(--bg);border-radius:var(--radius);
+display:grid;grid-template-columns:repeat(4,1fr);padding:26px 10px;text-align:center;margin-bottom:64px}
+.proof b{display:block;font-size:1.7rem;letter-spacing:-.01em}
+.proof span{color:color-mix(in srgb,var(--bg) 78%,var(--surface));font-size:.9rem}
+/* sections */
+section{padding:8px 0 64px}
+h2{font-size:clamp(1.7rem,3.4vw,2.4rem);letter-spacing:-.015em;margin:10px 0 10px}
+.sub{color:var(--muted);max-width:42em;margin-bottom:28px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.card .pad{padding:18px}
+.tag{display:inline-block;background:var(--accent-soft);color:var(--accent);font-weight:700;
+font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.card h3{margin:12px 0 6px;font-size:1.12rem}
+.card p{color:var(--muted);font-size:.96rem}
+/* pricing */
+.price-card{padding:26px;display:flex;flex-direction:column;gap:8px}
+.price-card .tag{align-self:flex-start} .price-card.featured{background:linear-gradient(160deg,var(--accent),var(--ink));color:var(--bg);border-color:var(--accent)}
+.price-card.featured p,.price-card.featured li{color:color-mix(in srgb,var(--bg) 85%,var(--surface))}
+.card p.price{font-size:2.3rem;color:var(--ink)} .price{font-size:2.3rem;font-weight:800;letter-spacing:-.02em}
+.price small{font-size:.95rem;font-weight:600;color:var(--muted)}
+.featured p.price{color:var(--bg)} .featured .price small{color:color-mix(in srgb,var(--bg) 80%,var(--surface))}
+.price-card ul{list-style:none;padding:0;margin:8px 0 18px;display:grid;gap:7px;color:var(--muted)}
+.price-card li::before{content:"✓ ";color:var(--accent);font-weight:800}
+.featured li::before{color:var(--surface)}
+.price-card .btn{margin-top:auto;text-align:center}
+.featured .btn{background:var(--bg);color:var(--ink);border-color:var(--bg)}
+/* work list */
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.chip{border:2px solid var(--surface);background:transparent;color:var(--ink);font:inherit;font-weight:700;
+padding:7px 16px;border-radius:999px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.list{list-style:none;padding:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.row{display:grid;grid-template-columns:44px 1fr auto 64px;gap:14px;align-items:center;
+padding:13px 18px;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}.row:hover{background:var(--accent-soft)}
+.num{font-weight:800;color:var(--surface)}.rt{font-weight:600}
+.rc{color:var(--accent);font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.rd{color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.step b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;
+background:var(--accent);color:var(--bg);margin-bottom:12px}
+.step h3{font-size:1rem;margin-bottom:5px}.step p{color:var(--muted);font-size:.92rem}
+.trust{margin-top:20px;background:var(--accent-soft);border:1px solid var(--line);
+border-radius:var(--radius);padding:20px 24px;display:flex;gap:12px 34px;flex-wrap:wrap;font-weight:600}
+.trust span::before{content:"✓ ";color:var(--accent);font-weight:800}
+/* brief form */
+.brief{background:linear-gradient(160deg,var(--accent),var(--ink));color:var(--bg);
+border-radius:calc(var(--radius) + 6px);padding:44px;display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.brief .sub{color:color-mix(in srgb,var(--bg) 82%,var(--surface))}
+form{display:grid;gap:14px}
+label{font-weight:700;font-size:.92rem;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:12px 14px;border-radius:12px;border:2px solid var(--surface);
+background:var(--bg);color:var(--ink);width:100%}
+form .btn{background:var(--bg);color:var(--ink);border-color:var(--bg);cursor:pointer;font:inherit}
+footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--muted);
+display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
+footer a{font-weight:700}
+/* sticky mobile CTA */
+.sticky{display:none}
+@media(max-width:860px){
+ .nav nav a:not(.btn){display:none}
+ .hero{grid-template-columns:1fr;padding-top:44px}
+ .grid3,.steps,.brief{grid-template-columns:1fr}
+ .proof{grid-template-columns:repeat(2,1fr);gap:20px 0}
+ .row{grid-template-columns:36px 1fr 52px}.rc{display:none}
+ .brief{padding:28px 22px}
+ .sticky{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;
+ background:color-mix(in srgb,var(--ink) 92%,transparent);padding:10px;border-radius:18px}
+ .sticky a{text-align:center;text-decoration:none;font-weight:800;padding:13px;border-radius:12px}
+ .sticky .t{background:var(--bg);color:var(--ink)}
+ .sticky .e{background:var(--accent);color:var(--bg)}
+}
+
+/* whole-site colour fixes (end of sheet so they win) */
+.nav nav a.btn{color:var(--bg)}
+body[data-theme="champagne"] .switch a.on{color:var(--bg)}
+@media(max-width:860px){.nav nav{display:none}}
+</style></head><body>
+<header><div class="wrap nav">
+<a class="brand" href="#top">Samuel <span>Ajayi</span></a>
+<span class="switch" id="switch"><a data-t="pine" href="?theme=pine">Pine</a><a data-t="champagne" href="?theme=champagne">Champagne</a><a data-t="bordeaux" href="?theme=bordeaux">Bordeaux</a></span>
+<nav><a href="#work">Work</a><a href="#services">Services</a><a href="#pricing">Pricing</a>
+<a class="btn" href="#brief">Book a trial</a></nav></div></header>
+
+<main class="wrap" id="top">
+<div class="hero"><div>
+<p class="eyebrow">Video editor · Reels, educational, faceless YouTube</p>
+<h1>Short-form edits that <em>hold attention.</em></h1>
+<p class="lede">I edit top quality videos: Instagram Reels, educational videos, faceless YouTube.
+Hook-first cuts, captions timed to the voice, clean colour and sound design — delivered in 24–48 hours.</p>
+<div class="cta-row"><a class="btn" href="#brief">Book a paid trial edit — $15</a>
+<a class="btn ghost" href="#work">Watch the work</a></div>
+<p class="micro">Start with <b>one paid trial Reel</b>. Judge the edit, then decide on volume. No long contract.</p>
+</div>
+<figure class="hero-media"><img src="assets/three-drops-poster.jpg" alt="Three Drops glossy serum product film">
+<figcaption class="hero-cap">Three Drops — glossy serum product film · 0:22</figcaption></figure>
+</div>
+
+<div class="proof">
+<div><b>25</b><span>video projects</span></div>
+<div><b>24–48h</b><span>turnaround per Reel</span></div>
+<div><b>2 rounds</b><span>of revisions included</span></div>
+<div><b>Solar + backup</b><span>power &amp; internet, Lagos WAT</span></div>
+</div>
+
+<section id="work"><p class="eyebrow">Best proof first</p>
+<h2>Three pieces, three promises kept</h2>
+<p class="sub">Each one proves something a buyer is actually paying for — not just that a video exists.</p>
+<div class="grid3">
+<article class="card"><img src="assets/three-drops-poster.jpg" alt="Three Drops poster"><div class="pad">
+<span class="tag">Motion film</span><h3>Three Drops — serum film</h3>
+<p><b>Proves:</b> a product can feel premium in 22 seconds — macro texture, ritual, one quiet minute.</p></div></article>
+<article class="card"><img src="assets/lagos-railway-poster.jpg" alt="Lagos railway poster"><div class="pad">
+<span class="tag">Motion showcase</span><h3>Lagos railway — 3D motion</h3>
+<p><b>Proves:</b> complex systems made simple and glossy — routes, boarding, interior, one message per scene.</p></div></article>
+<article class="card"><img src="assets/dam-3d-poster.jpg" alt="Dam 3D explainer poster"><div class="pad">
+<span class="tag">Educational 3D</span><h3>Why a lake doesn't push a dam over</h3>
+<p><b>Proves:</b> hard ideas explained beat by beat, captions word-timed, nothing covered, nothing rushed.</p></div></article>
+</div></section>
+
+<section id="services"><p class="eyebrow">Services &amp; pricing</p>
+<h2 id="pricing">Pick a starting point</h2>
+<p class="sub">Clear prices, paid trial first, payment by wire, Wise or Payoneer — confirmed in writing before work starts.</p>
+<div class="grid3">
+<article class="card price-card"><span class="tag">Start here</span><h3>Paid Trial Reel</h3>
+<p class="price">$15 <small>/ finished Reel</small></p>
+<ul><li>Your footage, hook-first edit</li><li>Word-timed captions, colour, sound</li><li>24–48h delivery, 2 revision rounds</li></ul>
+<a class="btn" href="#brief">Book the trial</a></article>
+<article class="card price-card featured"><span class="tag">Steady volume</span><h3>12 Reels / month</h3>
+<p class="price">$400 <small>/ month</small></p>
+<ul><li>12 finished Reels monthly</li><li>Priority 24–48h turnaround</li><li>Revisions + organised file delivery</li></ul>
+<a class="btn" href="#brief">Start monthly</a></article>
+<article class="card price-card"><span class="tag">Clicks</span><h3>Thumbnails</h3>
+<p class="price">$10 <small>/ thumbnail</small></p>
+<ul><li>One clear idea, readable on mobile</li><li>Finance, tech &amp; documentary styles</li><li>Monthly pack rate on volume</li></ul>
+<a class="btn ghost" href="#brief">Order thumbnails</a></article>
+</div></section>
+
+<section><p class="eyebrow">All work</p><h2>25 projects, one list</h2>
+<p class="sub">Motion, educational, Reels, product, true crime and documentary — filter by what you need.</p>
+<div class="chips" role="group" aria-label="Filter work">
+<button class="chip" data-f="All" aria-pressed="true">All 25</button>
+<button class="chip" data-f="Motion" aria-pressed="false">Motion</button>
+<button class="chip" data-f="Educational" aria-pressed="false">Educational</button>
+<button class="chip" data-f="Reels" aria-pressed="false">Reels</button>
+<button class="chip" data-f="Product" aria-pressed="false">Product</button>
+<button class="chip" data-f="True Crime" aria-pressed="false">True Crime</button>
+</div>
+<ul class="list" id="worklist"><li class="row" data-cat="Motion"><span class="num">01</span><span class="rt">Three Drops — glossy serum product film</span><span class="rc">Motion</span><span class="rd">0:22</span></li><li class="row" data-cat="Motion"><span class="num">02</span><span class="rt">Lagos railway — glossy 3D motion film</span><span class="rc">Motion</span><span class="rd">0:36</span></li><li class="row" data-cat="Motion"><span class="num">03</span><span class="rt">Jupiter Swap — route-agent demo</span><span class="rc">Motion</span><span class="rd">0:38</span></li><li class="row" data-cat="Motion"><span class="num">04</span><span class="rt">Food delivery — glossy 3D motion film</span><span class="rc">Motion</span><span class="rd">0:12</span></li><li class="row" data-cat="Motion"><span class="num">05</span><span class="rt">Fintech card — glossy 3D motion film</span><span class="rc">Motion</span><span class="rd">0:30</span></li><li class="row" data-cat="Motion"><span class="num">06</span><span class="rt">Airline booking — glossy 3D motion film</span><span class="rc">Motion</span><span class="rd">0:21</span></li><li class="row" data-cat="Gaming"><span class="num">07</span><span class="rt">Mobile FPS gaming edit</span><span class="rc">Gaming</span><span class="rd">0:30</span></li><li class="row" data-cat="True Crime"><span class="num">08</span><span class="rt">52 Years Without a Name | Linda Jane Rhodes</span><span class="rc">True Crime</span><span class="rd">5:58</span></li><li class="row" data-cat="True Crime"><span class="num">09</span><span class="rt">At 4:14 the Camera Saw Him | Trevor Deely</span><span class="rc">True Crime</span><span class="rd">6:05</span></li><li class="row" data-cat="True Crime"><span class="num">10</span><span class="rt">Students Found Her in 90 Minutes | Gabrielle Becker</span><span class="rc">True Crime</span><span class="rd">8:30</span></li><li class="row" data-cat="True Crime"><span class="num">11</span><span class="rt">The Call Came After the Shot</span><span class="rc">True Crime</span><span class="rd">Film</span></li><li class="row" data-cat="True Crime"><span class="num">12</span><span class="rt">Jennifer Kesse — missing, no one charged</span><span class="rc">True Crime</span><span class="rd">Film</span></li><li class="row" data-cat="Educational"><span class="num">13</span><span class="rt">Why doesn&#x27;t a whole lake push a dam over? — 3D explainer</span><span class="rc">Educational</span><span class="rd">0:43</span></li><li class="row" data-cat="Educational"><span class="num">14</span><span class="rt">Why doesn&#x27;t a mine cave in?</span><span class="rc">Educational</span><span class="rd">Short</span></li><li class="row" data-cat="Educational"><span class="num">15</span><span class="rt">Why doesn&#x27;t a skyscraper fall over?</span><span class="rc">Educational</span><span class="rd">Short</span></li><li class="row" data-cat="Educational"><span class="num">16</span><span class="rt">Why doesn&#x27;t a whole lake push a dam over?</span><span class="rc">Educational</span><span class="rd">Short</span></li><li class="row" data-cat="Educational"><span class="num">17</span><span class="rt">How do you tunnel under a river without flooding it?</span><span class="rc">Educational</span><span class="rd">Short</span></li><li class="row" data-cat="Educational"><span class="num">18</span><span class="rt">“2cm off and this bridge never meets”</span><span class="rc">Educational</span><span class="rd">Short</span></li><li class="row" data-cat="Educational"><span class="num">19</span><span class="rt">Pollution &amp; Environmental Conservation</span><span class="rc">Educational</span><span class="rd">11:43</span></li><li class="row" data-cat="Reels"><span class="num">20</span><span class="rt">Comedy reels, cut to the reference</span><span class="rc">Reels</span><span class="rd">Reels</span></li><li class="row" data-cat="Product"><span class="num">21</span><span class="rt">Silent Transfer — product film</span><span class="rc">Product</span><span class="rd">0:30</span></li><li class="row" data-cat="Product"><span class="num">22</span><span class="rt">CareQueue — product film</span><span class="rc">Product</span><span class="rd">0:24</span></li><li class="row" data-cat="Product"><span class="num">23</span><span class="rt">ParcelDesk — product film</span><span class="rc">Product</span><span class="rd">0:24</span></li><li class="row" data-cat="Documentary"><span class="num">24</span><span class="rt">Football documentary — edited to the brief</span><span class="rc">Documentary</span><span class="rd">0:54</span></li><li class="row" data-cat="Documentary"><span class="num">25</span><span class="rt">Podcast clip — talking-head edit</span><span class="rc">Documentary</span><span class="rd">0:30</span></li></ul></section>
+
+<section><p class="eyebrow">Process</p><h2>Brief to export, no surprises</h2>
+<p class="sub">The same discipline on every video, so quality does not depend on the day.</p>
+<div class="steps">
+<div class="step"><b>1</b><h3>Brief</h3><p>Footage, style reference, deadline and one clear goal.</p></div>
+<div class="step"><b>2</b><h3>Hook cut</h3><p>Strongest moment first, structure before decoration.</p></div>
+<div class="step"><b>3</b><h3>Captions &amp; sound</h3><p>Word-timed captions, music and sound design that carry pacing.</p></div>
+<div class="step"><b>4</b><h3>Revision</h3><p>Timestamped notes, small changes turned around same day.</p></div>
+<div class="step"><b>5</b><h3>Export</h3><p>Right size per platform, full watch-through before sending.</p></div>
+</div>
+<div class="trust"><span>24–48h turnaround</span><span>Revisions included</span>
+<span>Wire / Wise / Payoneer</span><span>Solar + backup internet</span><span>Start immediately</span></div>
+</section>
+
+<section id="brief"><div class="brief"><div>
+<p class="eyebrow" style="color:var(--surface)">Send the brief</p>
+<h2>One trial edit tells you everything</h2>
+<p class="sub">Tell me what you are making and when you need it. I reply with the trial plan and confirm price, volume and payment route in writing before anything starts.</p>
+<p class="sub">Prefer email? <a href="mailto:ajayisamueltomiwa@yahoo.com" style="color:var(--bg);font-weight:700">ajayisamueltomiwa@yahoo.com</a></p>
+</div>
+<form action="mailto:ajayisamueltomiwa@yahoo.com" method="post" enctype="text/plain">
+<label>Your name<input name="name" required autocomplete="name"></label>
+<label>Email<input name="email" type="email" required autocomplete="email"></label>
+<label>Video type<select name="type"><option>Paid trial Reel — $15</option>
+<option>12 Reels / month — $400</option><option>Thumbnails — $10 each</option>
+<option>Educational / faceless YouTube</option><option>Something else</option></select></label>
+<label>Deadline<input name="deadline" type="date"></label>
+<label>Brief<textarea name="brief" rows="4" placeholder="Footage link, style reference, volume…"></textarea></label>
+<button class="btn" type="submit">Send brief</button>
+</form></div></section>
+</main>
+
+<footer class="wrap"><span>Samuel Ajayi — video editor, Lagos (WAT)</span>
+<span><a href="mailto:ajayisamueltomiwa@yahoo.com">Email</a> · <a href="#work">Work</a> · <a href="#pricing">Pricing</a></span></footer>
+
+<div class="sticky"><a class="t" href="#brief">Book trial — $15</a>
+<a class="e" href="mailto:ajayisamueltomiwa@yahoo.com">Email</a></div>
+
+<script>
+const _t=new URLSearchParams(location.search).get('theme')||'pine';
+document.body.dataset.theme=_t;
+if(new URLSearchParams(location.search).has('shot'))document.body.classList.add('shot');
+document.querySelectorAll('#switch a').forEach(a=>a.classList.toggle('on',a.dataset.t===_t));
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
+document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed','false'));
+c.setAttribute('aria-pressed','true');const f=c.dataset.f;let n=0;
+document.querySelectorAll('#worklist .row').forEach(r=>{
+const show=f==='All'||r.dataset.cat===f;r.hidden=!show;
+if(show)r.querySelector('.num').textContent=String(++n).padStart(2,'0');});}));
+</script></body></html>
