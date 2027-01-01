@@ -1,9 +1,22 @@
 [
   {
-    "title": "Stitched \u2014 every stitch counts", "cat": "Motion", "tag": "Motion Film \u00b7 Client Work \u00b7 Jan 2027", "desc": "A tailor's craft film: fabric, measure and needlework cut into a quiet, cinematic client piece where every stitch counts.", "dur": "0:20", "poster": "assets/stitched-poster.jpg", "mp4": "assets/stitched-tailor-film.mp4", "yt": null, "n": 1, "ext": [], "group": "Motion / Product"}, {"title": "IXS Swap \u2014 liquidity for tokenized real-world assets",
+    "title": "Stitched — every stitch counts",
     "cat": "Motion",
-    "tag": "Motion Design Showcase \u00b7 Dec 2026",
-    "desc": "Locked capital, tokenized: a dark 3D product film \u2014 spinning coin, vault opening, assets streaming into a liquidity pool and a swap, simplified.",
+    "tag": "Motion Film · Client Work · Jan 2027",
+    "desc": "A tailor's craft film: fabric, measure and needlework cut into a quiet, cinematic client piece where every stitch counts.",
+    "dur": "0:20",
+    "poster": "assets/stitched-poster.jpg",
+    "mp4": "assets/stitched-tailor-film.mp4",
+    "yt": null,
+    "n": 1,
+    "ext": [],
+    "group": "Motion / Product"
+  },
+  {
+    "title": "IXS Swap — liquidity for tokenized real-world assets",
+    "cat": "Motion",
+    "tag": "Motion Design Showcase · Dec 2026",
+    "desc": "Locked capital, tokenized: a dark 3D product film — spinning coin, vault opening, assets streaming into a liquidity pool and a swap, simplified.",
     "dur": "0:24",
     "poster": "assets/ixs-swap-poster.jpg",
     "mp4": "assets/ixs-swap-film.mp4",
@@ -13,9 +26,9 @@
     "group": "Motion / Product"
   },
   {
-    "title": "Three Drops \u2014 glossy serum product film",
+    "title": "Three Drops — glossy serum product film",
     "cat": "Motion",
-    "tag": "Motion Film \u00b7 Client Work \u00b7 Dec 2026",
+    "tag": "Motion Film · Client Work · Dec 2026",
     "desc": "Ten steps? Three drops: macro texture, press ritual and one quiet minute in a glossy vertical product film.",
     "dur": "0:22",
     "poster": "assets/three-drops-poster.jpg",
@@ -26,9 +39,9 @@
     "group": "Motion / Product"
   },
   {
-    "title": "Lagos railway \u2014 glossy 3D motion film",
+    "title": "Lagos railway — glossy 3D motion film",
     "cat": "Motion",
-    "tag": "Motion Design Showcase \u00b7 Dec 2026",
+    "tag": "Motion Design Showcase · Dec 2026",
     "desc": "Blue and Red lines in glossy 3D: hero train, Marina boarding, interior, lagoon route map.",
     "dur": "0:36",
     "poster": "assets/lagos-railway-poster.jpg",
@@ -39,9 +52,9 @@
     "group": "Motion / Product"
   },
   {
-    "title": "Jupiter Swap \u2014 route-agent demo",
+    "title": "Jupiter Swap — route-agent demo",
     "cat": "Motion",
-    "tag": "Motion Design Showcase \u00b7 Simulation \u00b7 Dec 2026",
+    "tag": "Motion Design Showcase · Simulation · Dec 2026",
     "desc": "717 quotes scanned, 42 routes compared, one best receive: a simulated route-agent dashboard with funnel and decision log. Example only, not a trade.",
     "dur": "0:38",
     "poster": "assets/jupiter-swap-poster.jpg",
@@ -52,9 +65,9 @@
     "group": "Motion / Product"
   },
   {
-    "title": "Fintech card \u2014 glossy 3D motion film",
+    "title": "Fintech card — glossy 3D motion film",
     "cat": "Motion",
-    "tag": "Motion Film \u00b7 Client Work \u00b7 Dec 2026",
+    "tag": "Motion Film · Client Work · Dec 2026",
     "desc": "One card, everywhere you go: contactless, no hidden fees, salary and FX in glossy glass 3D.",
     "dur": "0:30",
     "poster": "assets/fintech-card-poster.jpg",
@@ -65,9 +78,9 @@
     "group": "Motion / Product"
   },
   {
-    "title": "Airline booking \u2014 glossy 3D motion film",
+    "title": "Airline booking — glossy 3D motion film",
     "cat": "Motion",
-    "tag": "Motion Film \u00b7 Client Work \u00b7 Dec 2026",
+    "tag": "Motion Film · Client Work · Dec 2026",
     "desc": "Lagos to London in glossy 3D: fare, date, seat and boarding pass, one clear message per scene.",
     "dur": "0:21",
     "poster": "assets/airline-booking-poster.jpg",
@@ -78,9 +91,9 @@
     "group": "Motion / Product"
   },
   {
-    "title": "Silent Transfer \u2014 product film",
+    "title": "Silent Transfer — product film",
     "cat": "Product",
-    "tag": "Product Film \u00b7 Client Work \u00b7 Sep 2026",
+    "tag": "Product Film · Client Work · Sep 2026",
     "desc": "Transparent quote, name confirmation and live tracking in 30 seconds.",
     "dur": "0:30",
     "poster": "assets/silent-transfer-poster.svg",
@@ -91,10 +104,10 @@
     "group": "Motion / Product"
   },
   {
-    "title": "CareQueue \u2014 product film",
+    "title": "CareQueue — product film",
     "cat": "Product",
-    "tag": "Product Film \u00b7 Client Work \u00b7 2026",
-    "desc": "Know your turn, keep your day \u2014 a clinic queue patients can actually read.",
+    "tag": "Product Film · Client Work · 2026",
+    "desc": "Know your turn, keep your day — a clinic queue patients can actually read.",
     "dur": "0:24",
     "poster": "assets/carequeue-poster.png",
     "mp4": "assets/carequeue-product-film.mp4",
@@ -104,10 +117,10 @@
     "group": "Motion / Product"
   },
   {
-    "title": "Halden \u2014 time, cut to the second",
+    "title": "Halden — time, cut to the second",
     "cat": "Motion",
-    "tag": "Motion Design Showcase \u00b7 Dec 2026",
-    "desc": "A twenty-second vertical luxury watch film \u2014 working movement, gears and balance, second hand and date at ten past ten, with a glass sweep, tick and piano. Made for Reels and TikTok.",
+    "tag": "Motion Design Showcase · Dec 2026",
+    "desc": "A twenty-second vertical luxury watch film — working movement, gears and balance, second hand and date at ten past ten, with a glass sweep, tick and piano. Made for Reels and TikTok.",
     "dur": "0:20",
     "poster": "assets/halden-poster.png",
     "mp4": "assets/halden-watch-film.mp4",
@@ -117,9 +130,22 @@
     "group": "Motion / Product"
   },
   {
+    "title": "A Very Bad Day — he made them happy",
+    "cat": "Reels",
+    "tag": "Reel Edit · Client Work · Jan 2027",
+    "desc": "Hook-first vertical story edit with word-by-word synced captions, B-roll cutaways and a well-graded filmic look. Raw footage: Cinestudy / Sonnyboo, credited practice material (#CINESTUDY #SONNYBOO #SABOROSS); complete credits on screen at the end.",
+    "dur": "1:05",
+    "poster": "assets/cinestudy-very-bad-day-poster.jpg",
+    "mp4": "assets/cinestudy-very-bad-day-reel.mp4",
+    "yt": null,
+    "ext": [],
+    "group": "Reels / Creator",
+    "url": "assets/cinestudy-very-bad-day-reel.mp4"
+  },
+  {
     "title": "Comedy reels, cut to the reference",
     "cat": "Reels",
-    "tag": "Short-Form Reel Edits \u00b7 Client Work \u00b7 Mar\u2013Apr 2026",
+    "tag": "Short-Form Reel Edits · Client Work · Mar–Apr 2026",
     "desc": "Word-by-word captions, zooms and comedic timing matched frame-for-frame.",
     "dur": "Reels",
     "poster": "assets/reel-frame.svg",
@@ -132,9 +158,9 @@
     "group": "Reels / Creator"
   },
   {
-    "title": "Football documentary \u2014 edited to the brief",
+    "title": "Football documentary — edited to the brief",
     "cat": "Documentary/Podcast",
-    "tag": "Documentary Edit \u00b7 Client Work \u00b7 Nov 2026",
+    "tag": "Documentary Edit · Client Work · Nov 2026",
     "desc": "Centre titles, Spanish + English subtitles timed word by word.",
     "dur": "0:54",
     "poster": "assets/football-doc-poster.svg",
@@ -145,9 +171,9 @@
     "group": "Documentary / Podcast"
   },
   {
-    "title": "Podcast clip \u2014 talking-head edit",
+    "title": "Podcast clip — talking-head edit",
     "cat": "Documentary/Podcast",
-    "tag": "Podcast / Talking-Head \u00b7 Client Work \u00b7 Oct 2026",
+    "tag": "Podcast / Talking-Head · Client Work · Oct 2026",
     "desc": "Hook-first pacing, word-timed captions, graphic cards with sound.",
     "dur": "0:30",
     "poster": "assets/zenerix-podcast-poster.svg",
@@ -160,7 +186,7 @@
   {
     "title": "How do you build a house on Mars?",
     "group": "Educational",
-    "tag": "Educational 3D Explainer \u00b7 Dec 2026",
+    "tag": "Educational 3D Explainer · Dec 2026",
     "desc": "Robots survey first, a printer builds walls from Martian soil, a pressure liner holds the air, soil shields the roof, and ice becomes water and oxygen.",
     "dur": "1:14",
     "poster": "assets/house-on-mars-poster.jpg",
@@ -170,7 +196,7 @@
   {
     "title": "What holds a cable car in the air?",
     "cat": "Educational",
-    "tag": "Educational 3D Explainer \u00b7 Client Work \u00b7 Dec 2026",
+    "tag": "Educational 3D Explainer · Client Work · Dec 2026",
     "desc": "Grip, sag and clearance: the cabin hangs from one steel cable, weight pulls the middle down, and a surveyor measures the gap to the rock.",
     "dur": "0:34",
     "poster": "assets/cable-car-poster.jpg",
@@ -181,9 +207,9 @@
     "group": "Educational"
   },
   {
-    "title": "Why doesn't a whole lake push a dam over? \u2014 3D explainer",
+    "title": "Why doesn't a whole lake push a dam over? — 3D explainer",
     "cat": "Educational",
-    "tag": "Educational 3D Explainer \u00b7 Measure Twice, Build Once \u00b7 Dec 2026",
+    "tag": "Educational 3D Explainer · Measure Twice, Build Once · Dec 2026",
     "desc": "Curved, heavy, rooted: water pressure grows with depth, the arc squeezes into the hills and grout seals the bedrock, shown beat by beat.",
     "dur": "0:43",
     "poster": "assets/dam-3d-poster.jpg",
@@ -196,7 +222,7 @@
   {
     "title": "Pollution & Environmental Conservation",
     "cat": "Educational",
-    "tag": "Educational Lesson Edit \u00b7 Client Work \u00b7 May\u2013Jun 2026",
+    "tag": "Educational Lesson Edit · Client Work · May–Jun 2026",
     "desc": "Green-screen composite, timed infographics, corrected captions.",
     "dur": "11:43",
     "poster": "assets/lesson-frame.svg",
