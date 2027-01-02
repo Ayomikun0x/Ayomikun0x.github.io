@@ -247,5 +247,19 @@
       "https://ayomikun0x.github.io/assets/held-case-study-board.png"
     ],
     "group": "UI/UX & Website Design"
+  },
+  {
+    "title": "Sable — Fintech Website Design",
+    "cat": "UI/UX",
+    "tag": "UI/UX · Client Work · Jan 2027",
+    "desc": "Full fintech website design for Nigerian freelancers receiving USD, EUR and GBP: homepage, Receive, Convert, Payout, Pricing, About, Contact, auth and dashboard, responsive desktop and mobile with a developer handoff — transparent fee and rate before same-day naira settlement, shown in a 51-second walkthrough.",
+    "dur": "0:51",
+    "poster": "assets/sable-case-study-board.png",
+    "mp4": "assets/sable-website-walkthrough.mp4",
+    "yt": null,
+    "ext": [
+      "https://ayomikun0x.github.io/assets/sable-case-study-board.png"
+    ],
+    "group": "UI/UX & Website Design"
   }
 ]
