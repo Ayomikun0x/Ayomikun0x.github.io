@@ -233,5 +233,19 @@
       "https://drive.google.com/drive/folders/1WF9DDkV4KCpjJVxJHDncY6w0VQ-olWyA?usp=drive_link"
     ],
     "group": "Educational"
+  },
+  {
+    "title": "Held — Protected Payment for Social Commerce",
+    "cat": "UI/UX",
+    "tag": "UI/UX · Client Work · Jan 2027",
+    "desc": "Protected payment for social commerce: the buyer's money stays locked and visible to both sides, every fee shown before confirmation, released only when the parcel is in hand — five screens from protected link to dispute freeze, with a 20-second product film.",
+    "dur": "0:20",
+    "poster": "assets/held-case-study-board.png",
+    "mp4": "assets/held-product-film.mp4",
+    "yt": null,
+    "ext": [
+      "https://ayomikun0x.github.io/assets/held-case-study-board.png"
+    ],
+    "group": "UI/UX & Website Design"
   }
 ]
